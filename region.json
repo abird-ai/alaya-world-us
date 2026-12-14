@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "kind": "region-source",
+  "id": "earth/us",
+  "name": "United States",
+  "countryCode": "US",
+  "repository": "https://github.com/abird-ai/alaya-world-us",
+  "path": ".",
+  "branch": "main",
+  "stage": "planned",
+  "coordinateSystem": "WGS84"
+}
