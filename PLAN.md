@@ -1,28 +1,25 @@
 # United States plan
 
 Owner: Ālaya maintainers and future regional contributors.
-Date: 2026-12-14. Stage: planned source seed.
+Stage: local San Francisco pilot. Registry: planned, not published.
 
 ## Scope and priority
 
-The United States repository is reserved for future community development.
-No first city, neighborhood, bounds or entry anchor has been selected.
-
-Select a bounded outdoor pilot with local contributors and assess exact data
-rights, resolution, terrain and pedestrian access before modeling. Treat
-Alaska, Hawaii, islands and territories explicitly when defining source scope;
-country bounding boxes and one national rendering frame are inadequate.
+The first outdoor city is [San Francisco](districts/san-francisco/README.md)
+(`earth/us/sf`). Select mainland streets and bay islands, with a narrow
+extension to the northern Golden Gate landing. Exclude the wider Bay Area
+and the Farallon Islands. Use a city frame, not a national projection.
 
 Geographic coverage, published content and automatic-arrival catchments stay
-independent. No pilot or location-based arrival is implied by this seed.
+independent. No automatic arrival or national coverage.
 
 ## Ordered work
 
 - [x] Seed region identity, candidate sources and Git-first asset conventions.
-- [ ] Complete the application destination/optional-region foundation.
-- [ ] Choose the pilot polygon, coordinate frame and public entry anchors.
-- [ ] Review exact source licenses, attribution, coverage, dates and confidence.
-- [ ] Import a pinned minimal geographic sample and preserve its provenance.
+- [x] Choose the city boundary, coordinate frame and local entry anchors.
+- [x] Review the exact OSM and USGS inputs and document attribution.
+- [x] Compile pinned street, context, detail and terrain selections.
+- [ ] Qualify the independently published regional entry path.
 - [ ] Author one original modular asset and a text-composed local layout.
 - [ ] Compile render, compact support/collision/navigation and semantic data
   from one source of physical truth.
@@ -45,5 +42,8 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
-Only source metadata and planning exist. There is no imported geographic
-coverage, rendered pilot, measured density budget or live endpoint yet.
+The four files total 26,452,775 uncompressed bytes. The local application
+reader opened 49 starts, including the Golden Gate east sidewalk. Full
+two-way sidewalk movement was simulated through 31 windows each way.
+Not an audit of access to every street, device qualification, public
+contributor preview or regional publication.

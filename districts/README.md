@@ -12,4 +12,4 @@ Use real geographic identity for observed features; record any deliberate
 fictional additions separately. A model's artistic fidelity and confidence in
 its factual reconstruction are distinct.
 
-No selected district geometry or playable area is present in this seed.
+[San Francisco](san-francisco/README.md) owns the initial citywide street and elevation selection.

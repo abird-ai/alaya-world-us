@@ -3,24 +3,6 @@
   "kind": "candidate-sources",
   "sources": [
     {
-      "id": "osm",
-      "name": "OpenStreetMap",
-      "url": "https://www.openstreetmap.org/copyright",
-      "notes": "Candidate geographic source; pilot and exact data scope remain unselected.",
-      "status": "candidate",
-      "imported": false,
-      "licenseReview": "pending"
-    },
-    {
-      "id": "usgs-3dep",
-      "name": "USGS 3D Elevation Program",
-      "url": "https://www.usgs.gov/3d-elevation-program",
-      "notes": "Elevation research candidate; qualify exact product, coverage, datum, resolution and distribution terms.",
-      "status": "candidate",
-      "imported": false,
-      "licenseReview": "pending"
-    },
-    {
       "id": "overture",
       "name": "Overture Maps",
       "url": "https://docs.overturemaps.org/attribution/",
