@@ -19,6 +19,17 @@ in [compile.py](compile.py) bind the moving URLs to the reviewed bytes.
 python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 ```
 
+## City selection
+
+- [City](city.json): local grid, road and relief identities, map display
+  order and original suspension tower and cable design parameters.
+- [Places](places.json): city entrance via Ferry Building and 49 stops.
+  Coordinates follow the street selection below. Preserve its ODbL terms.
+  Framing, editorial labels and bridge styling are Ālaya interpretations,
+  not survey data or a grant to publish new art.
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.7)
+  writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
+
 ## Selection
 
 - `sf-streets-v1`: WGS84 local east/south centimetres.

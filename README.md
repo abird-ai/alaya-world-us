@@ -11,6 +11,7 @@ or automatic arrivals.
 
 - [region.json](region.json): logical source identity and development owner.
 - [sources.json](sources.json): unselected candidates only; reviewed OSM and USGS inputs live with the city compiler.
+- [City selection](districts/san-francisco/README.md#city-selection): places, guide, map and landmark inputs.
 - [PLAN.md](PLAN.md): ordered regional work and qualification.
 - [library/](library/README.md): reusable model-source conventions.
 - [districts/](districts/README.md): place and layout conventions.

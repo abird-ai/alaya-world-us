@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "san-francisco",
+  "region": "earth/us",
+  "key": "sf",
+  "walkFrame": "sf/tangent-122.44w-37.77n-walk-v2",
+  "timeZone": "America/Los_Angeles",
+  "arrival": "sf-ferry-building",
+  "chart": {"x":200,"z":0,"width":18600,"height":17500},
+  "canonical": "/us/sf",
+  "center": {
+    "lat": 37.775,
+    "lon": -122.419
+  },
+  "bounds": {
+    "south": 37.708,
+    "north": 37.837,
+    "west": -122.53,
+    "east": -122.332
+  },
+  "grid": {
+    "frame": "sf-streets-v1",
+    "projection": "tangent",
+    "x": -122.44,
+    "z": 37.77,
+    "east": 88100,
+    "south": 111000
+  },
+  "traffic": "right",
+  "speed": "mph",
+  "packs": {
+    "roads": {
+      "bytes": 6852164,
+      "sha256": "03fee41323ebd078ff9a1c8197d0f3e7916171e2e9fcce5abc162de263f8ea9c"
+    },
+    "context": {
+      "bytes": 17742609,
+      "sha256": "642fe3dca5619f6af0033063f7f00c241b915604f611b24559c7bfe858f21e80"
+    },
+    "detail": {
+      "bytes": 537516,
+      "sha256": "27726170f4d6771fd3e0fc215dbf17d6e5128947b648ce770cf878fe89bb2d26"
+    },
+    "relief": {
+      "bytes": 1320486,
+      "sha256": "1de7980340a8ba8fa1acfc3b8744b9182480592dc565bbeb295f71706ad4c5c0"
+    }
+  },
+  "highlights": [
+    "sf-golden-gate-bridge",
+    "sf-painted-ladies",
+    "sf-golden-gate-park",
+    "sf-ferry-building",
+    "sf-fishermans-wharf",
+    "sf-chinatown",
+    "sf-presidio",
+    "sf-palace-of-fine-arts",
+    "sf-coit-tower",
+    "sf-twin-peaks",
+    "sf-ocean-beach",
+    "sf-dolores-park"
+  ],
+  "prominent": [
+    "sf-golden-gate-bridge",
+    "sf-golden-gate-park",
+    "sf-ferry-building",
+    "sf-painted-ladies"
+  ],
+  "featured": [],
+  "labelScale": 0,
+  "roadLabels": [],
+  "walks": [],
+  "art": {
+    "suspension": {
+      "oxide": "#992e1d",
+      "orange": "#e95a32",
+      "red": "#c84021",
+      "shadow": "#70291e",
+      "steel": "#677780",
+      "shaft": [
+        [12,61,5,8],
+        [61,141,2.95,5.35],
+        [141,190,2.77,5],
+        [190,219,2.54,4.5],
+        [219,227,2.25,3.85]
+      ],
+      "portals": [22,40,57,113,147,175,196,212,222],
+      "cableOffset": 14.55,
+      "cableLow": 83,
+      "cableHigh": 226
+    }
+  }
+}
