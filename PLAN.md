@@ -42,8 +42,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
-The four files total 26,452,775 uncompressed bytes. The local application
-reader opened 49 starts, including the Golden Gate east sidewalk. Full
-two-way sidewalk movement was simulated through 31 windows each way.
+The four files total 26,452,775 uncompressed bytes. Local SDK dev.13
+compiles shoreline, crossings, harbor and frontages in one peninsula layout.
+The app matched all 24 building footprints and both sidewalk landings.
+Meshes and ground checks matched across 49 starts and four extra views;
+seven stops reopened offline. Full two-way sidewalk movement was simulated
+through 31 windows each way.
 Not an audit of access to every street, device qualification, public
 contributor preview or regional publication.

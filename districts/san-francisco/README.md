@@ -23,19 +23,23 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 
 - [City](city.json): local grid, road and relief identities, map display
   order and original suspension tower and cable design parameters.
-- [Layout](layout.json): the bridge deck, east walk and approaches,
-  toll apron, terrain samples, skyline and frontage placements. Districts
-  locate the pier and wharf signs, Dragon Gate, cable car and track,
-  column, flags, planting clearings, café and overlook. Match approach
-  rails to the selected sidewalk before changing either end. Grade rows
-  are x, z (metres), elevation (decimetres) on the selected relief grid.
-  `portalKerbs` are local node indices where the approach geometry already
-  supplies the kerb. Way IDs and derived positions follow the ODbL notice above.
+- [Layout](layout.json): `peninsula.terrain` binds the relief grid, beach
+  edges, Pacific swell, northern survey cuts and distant parks. Grade rows
+  are x, z (metres), elevation (decimetres) on that grid.
+- `span` follows the Golden Gate east sidewalk. Match each portal node
+  and its rail to the approach. `groups.gateDeck` covers the other deck
+  ways, not pedestrian access. Keep the toll replacements separate from
+  nearby roofs. `bay` places the scenic Bay Bridge.
+- `districts` and `harbor` place signs, street furniture, boats, floats
+  and planting limits. `frontages` selects the shopping streets and the
+  seven Steiner houses in north-to-south order. Match each footprint by
+  first vertex and ring size. Way IDs, footprints and derived positions
+  follow the ODbL notice above; boat formations and colors are illustrative.
 - [Places](places.json): city entrance via Ferry Building and 49 stops.
   Coordinates follow the street selection below. Preserve its ODbL terms.
   Framing, editorial labels and bridge styling are Ālaya interpretations,
   not survey data or a grant to publish new art.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.9)
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.13)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
