@@ -3,6 +3,7 @@
   "frame": "sf-streets-v1",
   "ways": {"lombard":402111597},
   "groups": {
+    "portalKerbs": [46315,99283],
     "bayBridge": [8921938,661905446,23874736],
     "highway": [26968360,867886311,1560010118,717919507,255330055],
     "tollLanes": [

@@ -26,7 +26,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - [Layout](layout.json): the bridge deck, east walk and approaches,
   toll apron, terrain samples, skyline and frontage placements. Grade rows
   are x, z (metres), elevation (decimetres) on the selected relief grid.
-  Way IDs and derived positions follow the ODbL notice above.
+  `portalKerbs` are local node indices where the approach geometry already
+  supplies the kerb. Way IDs and derived positions follow the ODbL notice above.
 - [Places](places.json): city entrance via Ferry Building and 49 stops.
   Coordinates follow the street selection below. Preserve its ODbL terms.
   Framing, editorial labels and bridge styling are Ālaya interpretations,
