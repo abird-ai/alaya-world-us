@@ -29,6 +29,28 @@
     "merge": {"x":-3112.03,"z":-4090.55},
     "grade": [[-3220,-4240,528],[-3580,-6920,741],[-3560,-6920,744]]
   },
+  "districts": {
+    "pier": {"center":{"x":2631,"z":-4327},"angle":-0.18,"width":10.5,"bottom":5.85,"text":"PIER 39"},
+    "wharf": {"center":{"x":1955,"z":-4267},"angle":-0.151,"width":9.5,"bottom":4.25,"text":"FISHERMAN’S WHARF"},
+    "gate": {"focus":{"x":3031,"z":-2296},"center":{"x":3031.2,"z":-2296.33},"angle":-0.159},
+    "tram": {"focus":{"x":2834,"z":-2015},"center":{"x":2832,"z":-1713},"angle":-0.158,"track":12,"bays":54,"radius":5.5},
+    "column": {"center":{"x":2854,"z":-1993},"angle":0.26},
+    "flags": {"focus":{"x":427,"z":830},"poles":[{"x":428.052,"z":802},{"x":430.18,"z":830},{"x":432.688,"z":863},
+      {"x":435.576,"z":901},{"x":437.932,"z":932},{"x":440.592,"z":967}]},
+    "bends": {"x":1867,"z":-3563},
+    "clearings": [
+      {"center":{"x":-1780,"z":-233},"halfWidth":64,"halfDepth":85},
+      {"center":{"x":570,"z":-712},"halfWidth":94,"halfDepth":96},
+      {"center":{"x":1932,"z":-1030},"halfWidth":119,"halfDepth":100},
+      {"center":{"x":-546,"z":1660},"halfWidth":155,"halfDepth":105},
+      {"center":{"x":2854,"z":-1993},"halfWidth":78,"halfDepth":90}
+    ],
+    "forest": {"westOf":-1500,"northOf":-2250,"belt":510},
+    "overlook": {"focus":{"x":-3529,"z":-6916},"center":{"x":-3528.6,"z":-6916.42},"angle":0.24},
+    "cafe": {"center":{"x":-3143.03,"z":-4194.1},"radius":9.5,"angle":1.83},
+    "rails": {"north":{"x":-3583.8,"z":-6921.95},"south":{"x":-3209.28,"z":-4235.34}},
+    "approaches": {"north":-6500,"south":-4530}
+  },
   "skyline": {
     "pyramid": {"way":24222973,"center":{"x":3278.5,"z":-2793.5},"angle":-0.159},
     "tapered": {"way":431972186,"center":{"x":3795,"z":-2195},"sections":[[48,1],[145,0.965],[221,0.89],[262,0.81],[296,0.73],[314,0.656],[326,0.57]]},

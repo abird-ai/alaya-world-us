@@ -24,7 +24,10 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - [City](city.json): local grid, road and relief identities, map display
   order and original suspension tower and cable design parameters.
 - [Layout](layout.json): the bridge deck, east walk and approaches,
-  toll apron, terrain samples, skyline and frontage placements. Grade rows
+  toll apron, terrain samples, skyline and frontage placements. Districts
+  locate the pier and wharf signs, Dragon Gate, cable car and track,
+  column, flags, planting clearings, café and overlook. Match approach
+  rails to the selected sidewalk before changing either end. Grade rows
   are x, z (metres), elevation (decimetres) on the selected relief grid.
   `portalKerbs` are local node indices where the approach geometry already
   supplies the kerb. Way IDs and derived positions follow the ODbL notice above.
@@ -32,7 +35,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   Coordinates follow the street selection below. Preserve its ODbL terms.
   Framing, editorial labels and bridge styling are Ālaya interpretations,
   not survey data or a grant to publish new art.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.8)
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.9)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
