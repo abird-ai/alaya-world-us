@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "layout": "layout.json",
   "id": "san-francisco",
   "region": "earth/us",
   "key": "sf",
