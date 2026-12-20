@@ -42,6 +42,13 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.36 selects [31 directed walls and 33 ways](districts/san-francisco/layout.json)
+for the shared relief, district, harbor, frontage and crossing providers.
+Both landings and all eight pairs of toll lanes join by node. All 50
+starts and 72 extra windows matched prior meshes and sampled movement
+and camera results. Eight GPU visits, seven offline. City 1: 262,548
+bytes. No access, street pack, relief or publication change.
+
 SDK dev.23 compiled Golden Gate towers, anchorages and cables and
 the scenic Bay Bridge to Span 1. Local meshes, prop bounds and sampled
 walking and camera results matched at 50 entrances and 12 crossing

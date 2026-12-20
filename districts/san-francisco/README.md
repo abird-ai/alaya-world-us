@@ -26,6 +26,11 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - [Layout](layout.json): `peninsula.terrain` binds the relief grid, beach
   edges, Pacific swell, northern survey cuts and distant parks. Grade rows
   are x, z (metres), elevation (decimetres) on that grid.
+- `peninsula.survey` comes from the selected SGC2 and SGR1 databases
+  (ODbL above). Match all 31 directed walls and original heights before
+  replacement. Keep 33 whole ways in sidewalk, plaza, vista, toll and
+  Lombard order, including the unused end of the vista way. Pair the
+  eight split and merge runs by booth. Check junctions before splicing.
 - `span` follows the Golden Gate east sidewalk. Match each portal node
   and its rail to the approach. `groups.gateDeck` covers the other deck
   ways, not pedestrian access. Keep the toll replacements separate from
@@ -38,16 +43,17 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   that divides the deck and each half-run. No new walkable connection.
 - `districts` and `harbor` place signs, street furniture, boats, floats
   and planting limits. `frontages` selects the shopping streets and the
-  seven Steiner houses in north-to-south order. Match each footprint by
-  first vertex and ring size. Way IDs, footprints and derived positions
+  seven Steiner houses in north-to-south order. The Z corridor follows
+  Mission (murals), the X corridor Haight (solid awnings). `mass` controls
+  distant silhouettes only. Way IDs, footprints and derived positions
   follow the ODbL notice above; boat formations and colors are illustrative.
 - Edit `city.json → art.palettes` for the toll plaza, districts, storefronts,
   skyline and wharf. Use `#RRGGBB` values; keep the size and order of the
   rainbow, pastel and awning sets.
 - Use `art.facades` for the rotated box tiers and stepped oval arena.
   Check full widths, level joins and the mapped building way.
-- `peninsula.skyline`: eight profiles compile to Structure 1. Match each
-  SGC2 first point and ring count, including the two sites without IDs.
+- `peninsula.skyline`: eight profiles compile to Structure 1. Check full
+  SGC2 rings and original heights, including the two sites without IDs.
   Check the mast braces, Ferry Building bays and City Hall portico with
   their heights. Pyramid paints belong in `art.palettes.skyline`.
   These are exterior models, not access or walkable roofs.
@@ -56,7 +62,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   Coordinates follow the street selection below. Preserve its ODbL terms.
   Framing, editorial labels and bridge styling are Ālaya interpretations,
   not survey data or a grant to publish new art.
-- `city.json` → `visit`: open panorama, 8,600 m range, ocean and\n  trail following. Match the terrain pack to this same selection.
+- `city.json` → `visit`: open panorama, 8,600 m range, ocean and
+  trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
 - `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.23)
