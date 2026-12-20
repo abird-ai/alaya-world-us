@@ -39,8 +39,12 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   skyline and wharf. Use `#RRGGBB` values; keep the size and order of the
   rainbow, pastel and awning sets.
 - Use `art.facades` for the rotated box tiers and stepped oval arena.
-  Check full widths, level joins and the mapped building way. The pyramid
-  and lookout profiles stay in `peninsula.skyline`. None grant access.
+  Check full widths, level joins and the mapped building way.
+- `peninsula.skyline`: eight profiles compile to Structure 1. Match each
+  SGC2 first point and ring count, including the two sites without IDs.
+  Check the mast braces, Ferry Building bays and City Hall portico with
+  their heights. Pyramid paints belong in `art.palettes.skyline`.
+  These are exterior models, not access or walkable roofs.
 - [Places](places.json): city entrance via Ferry Building and 49 stops.
   Put alternate names in `search`, durable old URLs in `aliases`.
   Coordinates follow the street selection below. Preserve its ODbL terms.
@@ -49,7 +53,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `city.json` → `visit`: open panorama, 8,600 m range, ocean and\n  trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.21)
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.22)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection

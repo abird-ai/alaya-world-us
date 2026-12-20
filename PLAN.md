@@ -42,6 +42,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.22 compiled eight skyline profiles to Structure 1. Local meshes
+and sampled walking and camera results matched all 50 entrances plus
+close views of the eight sites. No publication or access change.
+
 SDK dev.21 selects open views, ocean and trail following.
 Local browser: Ferry Building opened with only its own city body;
 the two-city journey and offline address return passed.
