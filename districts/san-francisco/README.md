@@ -23,6 +23,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 
 - [City](city.json): local grid, road and relief identities, map display
   order and original suspension tower and cable design parameters.
+- `scene: relief`: `peninsula.span.place` selects the deck caption.
+  `span.traffic` selects three scenic lanes per direction and the
+  visibility margins. Keep the grade and public walk separate.
 - [Layout](layout.json): `peninsula.terrain` binds the relief grid, beach
   edges, Pacific swell, northern survey cuts and distant parks. Grade rows
   are x, z (metres), elevation (decimetres) on that grid.
@@ -66,7 +69,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.23)
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.37)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection

@@ -42,6 +42,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.37 selects the relief assembly, bridge label and scenic
+lane spacing, speed and offsets. All 50 starts and 63 extra windows
+matched the previous meshes, flows and 25,425 movement and camera
+samples. City 1: 262,761 bytes. No driving or publication change.
+
 SDK dev.36 selects [31 directed walls and 33 ways](districts/san-francisco/layout.json)
 for the shared relief, district, harbor, frontage and crossing providers.
 Both landings and all eight pairs of toll lanes join by node. All 50
