@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "scene": "san-francisco",
   "layout": "layout.json",
   "id": "san-francisco",
   "region": "earth/us",
@@ -72,6 +73,17 @@
   "roadLabels": [],
   "walks": [],
   "art": {
+    "facades": [
+      {"way":28695389,"center":{"x":-2340,"z":20},"tiers":[
+        {"form":"footprint","base":-1,"rise":11,"material":"weave","color":"#997553","rows":2},
+        {"form":"box","width":28,"depth":22,"angle":-0.65,"base":10,"rise":4,"count":9,
+         "widthStep":0.65,"depthStep":0.8,"turn":0.075,"material":"weave","color":"#b68965"}
+      ]},
+      {"way":579646390,"center":{"x":4632,"z":234},"tiers":[
+        {"form":"oval","width":154,"depth":150,"base":0,"rise":6.7,"count":6,
+         "widthStep":-2,"depthStep":-2,"material":"glass","color":"#f2eee7"}
+      ]}
+    ],
     "suspension": {
       "oxide": "#992e1d",
       "orange": "#e95a32",

@@ -42,6 +42,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.17 selects local search terms, pyramid and lookout profiles, and
+two buildings via shared facade tiers. Meshes and sampled walking checks
+matched at all 50 directory entries and both facade sites.
+
 The four files total 26,452,775 uncompressed bytes. Local SDK dev.13
 compiles shoreline, crossings, harbor and frontages in one peninsula layout.
 The app matched all 24 building footprints and both sidewalk landings.

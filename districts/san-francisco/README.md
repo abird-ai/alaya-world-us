@@ -35,11 +35,15 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   seven Steiner houses in north-to-south order. Match each footprint by
   first vertex and ring size. Way IDs, footprints and derived positions
   follow the ODbL notice above; boat formations and colors are illustrative.
+- Use `art.facades` for the rotated box tiers and stepped oval arena.
+  Check full widths, level joins and the mapped building way. The pyramid
+  and lookout profiles stay in `peninsula.skyline`. None grant access.
 - [Places](places.json): city entrance via Ferry Building and 49 stops.
+  Put alternate names in `search`, durable old URLs in `aliases`.
   Coordinates follow the street selection below. Preserve its ODbL terms.
   Framing, editorial labels and bridge styling are Ālaya interpretations,
   not survey data or a grant to publish new art.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.13)
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.17)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection

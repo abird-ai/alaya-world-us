@@ -181,18 +181,37 @@
       ]
     },
     "skyline": {
-      "pyramid": {"way":24222973,"center":{"x":3278.5,"z":-2793.5},"angle":-0.159},
+      "pyramid": {"way":24222973,"center":{"x":3278.5,"z":-2793.5},"angle":-0.159,
+        "base": 27,
+        "shoulder": 4.7,
+        "tip": 0.25,
+        "arcade": 12,
+        "crown": 196,
+        "height": 260,
+        "levels": 48,
+        "bays": 19,
+        "wings": {"offset":9,"width":5,"depth":13,"base":80,"top":181},
+        "palette": {"plinth":"#b9a890","stone":"#f3e9d5","wing":"#e8dfca","cap":"#f5f1e3","rib":"#c9c1ac"}
+      },
       "tapered": {
         "way": 431972186,
         "center": {"x":3795,"z":-2195},
         "sections": [[48,1],[145,0.965],[221,0.89],[262,0.81],[296,0.73],[314,0.656],[326,0.57]]
       },
-      "lookout": {"way":28824850,"center":{"x":3010,"z":-3594}},
+      "lookout": {"way":28824850,"center":{"x":3010,"z":-3594},
+        "pedestal": {"radius":10,"height":5},
+        "shaft": {"base":7.4,"top":5.26,"height":52},
+        "flutes": [
+          {"base":7.42,"top":5.3,"fromHeight":5,"toHeight":53,"radius":0.31,"color":"#e6cfad"},
+          {"base":6.34,"top":5.38,"fromHeight":28,"toHeight":50,"radius":0.14,"color":"#ba9f81"}
+        ],
+        "cornice": {"radius":6.35,"depth":0.8,"heights":[51,52.2,60,62]},
+        "lantern": {"radius":5.46,"width":1.85,"depth":1.22,"base":52,"top":61,"spring":57.8,"arch":60.25},
+        "cap": {"radius":5.86,"base":62,"height":64}
+      },
       "clock": {"way":558731934,"center":{"x":4101,"z":-2834},"angle":0.94,"height":78},
       "rotunda": {"way":288371295,"center":{"x":-738.6,"z":-3654}},
       "glasshouse": {"way":30675038,"center":{"x":-1781.4,"z":-289.8},"angle":0.083},
-      "twisted": {"way":28695389,"center":{"x":-2340,"z":20},"angle":-0.65},
-      "arena": {"way":579646390,"center":{"x":4632,"z":234}},
       "steeple": {"way":29902626,"center":{"x":2619,"z":-3507},"angle":-0.158},
       "hall": {"foot":{"x":1776.71,"z":-1080.5,"count":86},"center":{"x":1830,"z":-1030},"angle":-0.159,"height":95},
       "radio": {
