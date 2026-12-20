@@ -42,6 +42,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.19 compiled 40 colors in five site palettes into a standalone City 1
+body. The local client matched the previous meshes, including colors,
+at all 50 directory entries. No public selection changed.
+
 SDK dev.17 selects local search terms, pyramid and lookout profiles, and
 two buildings via shared facade tiers. Meshes and sampled walking checks
 matched at all 50 directory entries and both facade sites.
