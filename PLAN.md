@@ -42,6 +42,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.23 compiled Golden Gate towers, anchorages and cables and
+the scenic Bay Bridge to Span 1. Local meshes, prop bounds and sampled
+walking and camera results matched at 50 entrances and 12 crossing
+views. The travelled deck and highway remain separate.
+
 SDK dev.22 compiled eight skyline profiles to Structure 1. Local meshes
 and sampled walking and camera results matched all 50 entrances plus
 close views of the eight sites. No publication or access change.

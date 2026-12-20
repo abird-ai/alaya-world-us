@@ -29,7 +29,13 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `span` follows the Golden Gate east sidewalk. Match each portal node
   and its rail to the approach. `groups.gateDeck` covers the other deck
   ways, not pedestrian access. Keep the toll replacements separate from
-  nearby roofs. `bay` places the scenic Bay Bridge.
+  nearby roofs. The tower positions also orient the Span 1 assembly.
+- `art.suspension` in the city sets the leg offset, clearance, splice
+  heights, brackets, cable profile and hangers. Keep the two tower
+  bypasses unobstructed. Review clearance with the camera, not as paint.
+- `bay` places the scenic Bay Bridge. Half-runs meet at the anchorage;
+  keep both deck levels below the cable and repeat trusses at a pitch
+  that divides the deck and each half-run. No new walkable connection.
 - `districts` and `harbor` place signs, street furniture, boats, floats
   and planting limits. `frontages` selects the shopping streets and the
   seven Steiner houses in north-to-south order. Match each footprint by
@@ -53,7 +59,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `city.json` → `visit`: open panorama, 8,600 m range, ocean and\n  trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.22)
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.23)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection

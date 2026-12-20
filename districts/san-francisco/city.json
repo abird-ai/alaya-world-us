@@ -109,7 +109,15 @@
       "portals": [22,40,57,113,147,175,196,212,222],
       "cableOffset": 14.55,
       "cableLow": 83,
-      "cableHigh": 226
+      "cableHigh": 226,
+      "visibility": 7800,
+      "tower": {"offset":12.65,"detail":155,"clearance":[-3.1,61,-5.52,3.1,141,5.52],
+        "splices":[0.58,2.35,4.12],"brackets":[-7,-3.5,0,3.5,7]},
+      "cable": {"mainCount":84,"sideCount":23,"radius":0.46,"anchorLift":4.2,"blend":0.54,
+        "collar":{"half":0.34,"radius":0.55},
+        "hanger":{"range":340,"offset":0.13,"radius":0.047,"farRadius":0.095,"drop":1.2},
+        "socket":{"width":0.36,"depth":0.64,"below":1.24,"above":0.9},
+        "tie":{"offset":11,"radius":0.29}}
     }
   }
 }
