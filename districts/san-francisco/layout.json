@@ -33,6 +33,9 @@
       "presidio": {"x":-1400,"z":-2100}
     },
     "span": {
+      "walk":{"count":53,"halfWidth":1.5,"margin":0.03,"lip":0.54,"landing":2,"through":1.6},
+      "mouth":{"offset":13.55,"width":12.04,"first":9,"last":-4},"carriageway":{"offset":12.05,"drop":0.19},
+      "labels":{"start":"Round House Café","end":"Vista Point","plaza":"Golden Gate Bridge Plaza","trail":"Vista Point Trail"},
       "center": {"x":-3400,"z":-5570},
       "name": "Golden Gate Bridge",
       "south": {"x":-3338.05,"z":-4887},

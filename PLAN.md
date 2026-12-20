@@ -42,6 +42,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.20 compiled the east span to Deck 1. The local client matched
+meshes and sampled walking and camera checks at all 50 entries.
+
 SDK dev.19 compiled 40 colors in five site palettes into a standalone City 1
 body. The local client matched the previous meshes, including colors,
 at all 50 directory entries. No public selection changed.

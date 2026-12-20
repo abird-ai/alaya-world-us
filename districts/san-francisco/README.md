@@ -46,7 +46,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   Coordinates follow the street selection below. Preserve its ODbL terms.
   Framing, editorial labels and bridge styling are Ālaya interpretations,
   not survey data or a grant to publish new art.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.19)
+- The east walk binds 53 points in portal order. Keep the open landing,
+  approach mouths, rail clearance and carriageway offset together.
+- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.20)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
