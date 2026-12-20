@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "visit": {"range":8600,"panorama":"open","trails":"follow","waters":"ocean"},
   "scene": "san-francisco",
   "layout": "layout.json",
   "id": "san-francisco",

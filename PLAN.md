@@ -42,6 +42,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.21 selects open views, ocean and trail following.
+Local browser: Ferry Building opened with only its own city body;
+the two-city journey and offline address return passed.
+
 SDK dev.20 compiled the east span to Deck 1. The local client matched
 meshes and sampled walking and camera checks at all 50 entries.
 
