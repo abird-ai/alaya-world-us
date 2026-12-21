@@ -42,6 +42,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.57: the 50 arrivals matched earlier meshes, fixtures and
+ground samples. The 127,984-byte root and all three areas fit 512 KiB.
+
 World dev.55: [Peninsula drawings](districts/san-francisco/drawings.json):
 Golden Gate, Downtown, wharf and shared coastal finishes.
 
