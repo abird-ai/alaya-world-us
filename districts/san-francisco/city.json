@@ -1,9 +1,13 @@
 {
   "schema": 1,
   "areas": {
-    "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline"],
-    "golden-gate": ["art.suspension", "layout.peninsula.span"],
-    "waterfront": ["layout.peninsula.bay", "layout.peninsula.harbor"]
+    "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.palettes.frontage",
+      "art.palettes.skyline", "art.palettes.districts", "layout.peninsula.districts",
+      "art.drawings.victorians", "art.palettes.victorians", "art.drawings.cableCar", "art.palettes.cableCar"],
+    "golden-gate": ["art.suspension", "layout.peninsula.span", "art.palettes.gatePlaza",
+      "art.drawings.viaduct", "art.drawings.toll", "art.palettes.toll"],
+    "waterfront": ["layout.peninsula.bay", "layout.peninsula.harbor", "art.palettes.wharf",
+      "art.drawings.flotilla", "art.palettes.flotilla"]
   },
   "visit": {
     "range": 8600,
@@ -98,11 +102,42 @@
   "roadLabels": [],
   "walks": [],
   "art": {
+    "drawings": "drawings.json",
     "lettering": {
       "shops": ["O R R I S", "ATELIER", "K O P I", "Paper & Ink", "G A L L E R Y"]
     },
     "details": "details.json",
     "palettes": {
+      "cableCar": {
+        "blue":"#235481","wheel":"#986536","spoke":"#9a683c","jade":"#306454","stone":"#c5bcaa",
+        "column":"#a69878","wire":"#443d37","silk":"#ef4330","rail":"#93999b","channel":"#363333",
+        "timber":"#a07755","platform":"#554734","cabin":"#9a3723","pole":"#b88245","bench":"#bb763b",
+        "enamel":"#ad3926","roof":"#392e26","base":"#e1d4bf","statue":"#60917e","wing":"#477468",
+        "leaf":"#547436","hedge":"#669242","rose":"#ebafc5","lilac":"#ac85d9"
+      },
+      "victorians": {
+        "step":"#c6b9a5","finial":"#e4ae57","ledge":"#e2cfae","spire":"#8b9597","cross":"#caa265",
+        "brick":"#c07753","wood":"#335649","arcade":"#da9368","mast":"#3d5e53","lamp":"#485b59",
+        "glass":"#81afb8","stone":"#d1c5ac","base":"#c2b598","soffit":"#d2c6a7","ring":"#80604a",
+        "roof":"#968f82","orange":"#e47737","gold":"#f7be4b","pine":"#20605f","blue":"#38889d",
+        "sun":"#ffe6a1"
+      },
+      "toll": {
+        "wall":"#aba596","shadow":"#938e82","coping":"#d3caba","road":"#515659","stripe":"#fff9ec",
+        "glass":"#31535d","door":"#487184","paving":"#c1b49a","stone":"#938275","trim":"#d5cab1",
+        "joint":"#73685c","viewer":"#386359"
+      },
+      "flotilla": {
+        "fur":"#7a543c","coat":"#654639"
+      },
+      "headlands": {
+        "hill":"#849157","park":"#6d8b54","slope":"#9eac81","roof":"#b6afa6","dune":"#c6af8b",
+        "bank":"#928670","ground":"#b4b49b","water":"#588d96","grass":"#829e5f","beach":"#ddc79d",
+        "marin":"#96a36b"
+      },
+      "ocean": {
+        "sea":"#417f92"
+      },
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
       "districts": {"gold":"#f3bf51","vermillion":"#c83921","pine":"#23766d","white":"#fff2cf","rainbow":["#e84145","#f59d35","#ffdd43","#31975d","#4575ba","#854690"],"slate":"#59616a"},
       "frontage": {"pastels":["#e8b78e","#c1cbda","#e9af9f","#8bbaaf","#d5c1db","#eacb8c","#94bcd1","#f5dfc0"],"trim":"#fff6dc","slate":"#525763","awnings":["#267d7d","#e9ae37","#be4831","#505975","#3e8659","#b63d67"]},

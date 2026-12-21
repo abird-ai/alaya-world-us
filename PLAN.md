@@ -42,6 +42,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.55: [Peninsula drawings](districts/san-francisco/drawings.json):
+Golden Gate, Downtown, wharf and shared coastal finishes.
+
 World dev.50: the area report matched all three packaged areas and
 the 129,109-byte root. Selection and reviewed geography unchanged.
 

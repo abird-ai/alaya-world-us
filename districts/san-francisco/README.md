@@ -120,7 +120,10 @@ canopy, island, signal, Round House eaves and Vista Point binoculars. One
 lantern serves both shoulders. For a first edit, change the mast radius
 from 0.095 to 0.08 m. Do not move the deck or the post stations.
 
-Use World dev.50 and the matching portable Solo host:
+Pair [drawing profiles](drawings.json) with the [area and paint map](city.json).
+Keep the bridge deck, relief grid and survey contacts on their layout.
+
+Use World dev.55 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -132,7 +135,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.50 CLI from outside the proposed checkout:
+Run the trusted World dev.55 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
