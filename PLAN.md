@@ -42,6 +42,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.41: [shop signs](districts/san-francisco/city.json) in the
+local source. City 1: 268,633 bytes. Five shop tiles matched on the local
+GPU; no borrowed airport or monument lettering. Checked all 118 highway
+lamp mounts with the original and a full-width replacement on both shoulders.
+
 World dev.40: six [local models](districts/san-francisco/details.json).
 Tower and both approaches matched prior meshes and contacts. Added a lamp
 brace in an isolated source copy: different mesh, same contacts and camera

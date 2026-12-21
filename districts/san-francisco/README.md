@@ -50,6 +50,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   Mission (murals), the X corridor Haight (solid awnings). `mass` controls
   distant silhouettes only. Way IDs, footprints and derived positions
   follow the ODbL notice above; boat formations and colors are illustrative.
+- `city.json → art.lettering.shops`: five illustrative storefront names
+  in boutique, salon, cafe, books and gallery order. Edit in place.
 - Edit `city.json → art.palettes` for the toll plaza, districts, storefronts,
   skyline and wharf. Use `#RRGGBB` values; keep the size and order of the
   rainbow, pastel and awning sets.
@@ -108,7 +110,7 @@ canopy, island, signal, Round House eaves and Vista Point binoculars. One
 lantern serves both shoulders. For a first edit, change the mast radius
 from 0.095 to 0.08 m. Do not move the deck or the post stations.
 
-Use World dev.40 and the matching portable Solo host:
+Use World dev.41 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -120,7 +122,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.40 CLI from outside the proposed checkout:
+Run the trusted World dev.41 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

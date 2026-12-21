@@ -93,6 +93,9 @@
   "roadLabels": [],
   "walks": [],
   "art": {
+    "lettering": {
+      "shops": ["O R R I S", "ATELIER", "K O P I", "Paper & Ink", "G A L L E R Y"]
+    },
     "details": "details.json",
     "palettes": {
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
