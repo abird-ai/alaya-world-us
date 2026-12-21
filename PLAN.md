@@ -42,6 +42,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.42: seven of eight skyline models benefited from indexing.
+City 1: 216,186 bytes, down 52,447 with no coordinate rounding. The
+eight local skyline windows matched previous meshes, contacts and camera
+props. No source profile or geography change.
+
 World dev.41: [shop signs](districts/san-francisco/city.json) in the
 local source. City 1: 268,633 bytes. Five shop tiles matched on the local
 GPU; no borrowed airport or monument lettering. Checked all 118 highway

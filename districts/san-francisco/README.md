@@ -61,6 +61,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   SGC2 rings and original heights, including the two sites without IDs.
   Check the mast braces, Ferry Building bays and City Hall portico with
   their heights. Pyramid paints belong in `art.palettes.skyline`.
+  Keep complete source profiles. World indexes shared points only when
+  the resulting mapped model is smaller.
   These are exterior models, not access or walkable roofs.
 - [Places](places.json): city entrance via Ferry Building and 49 stops.
   Put alternate names in `search`, durable old URLs in `aliases`.
@@ -110,7 +112,7 @@ canopy, island, signal, Round House eaves and Vista Point binoculars. One
 lantern serves both shoulders. For a first edit, change the mast radius
 from 0.095 to 0.08 m. Do not move the deck or the post stations.
 
-Use World dev.41 and the matching portable Solo host:
+Use World dev.42 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -122,7 +124,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.41 CLI from outside the proposed checkout:
+Run the trusted World dev.42 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
