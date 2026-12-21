@@ -42,6 +42,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.39 assembles the local guide captures and all four packs.
+[Golden Gate](districts/san-francisco/golden-gate.json) owns the span and
+finishing sections. Tower and both approach windows matched the previous
+meshes and contacts. The isolated city reached the bridge online and
+offline in local Chromium. Not a new Live grant.
+
 SDK dev.37 selects the relief assembly, bridge label and scenic
 lane spacing, speed and offsets. All 50 starts and 63 extra windows
 matched the previous meshes, flows and 25,425 movement and camera

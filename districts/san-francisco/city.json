@@ -1,6 +1,20 @@
 {
   "schema": 1,
-  "visit": {"range":8600,"panorama":"open","trails":"follow","waters":"ocean"},
+  "visit": {
+    "range": 8600,
+    "panorama": "open",
+    "trails": "follow",
+    "waters": "ocean",
+    "climate": {"cloud": [0.41, -0.09], "mist": [0.09, 0.23], "warm": 0.12, "evergreen": 0},
+    "playlist": [
+      {"score": "first-light", "place": "Ferry Building"},
+      {"score": "window-seat", "place": "Market Street"},
+      {"score": "rain-trees", "place": "Golden Gate Park"},
+      {"score": "lantern-walk", "place": "Chinatown"},
+      {"score": "sea-glass", "place": "Ocean Beach"},
+      {"score": "night-ferry", "place": "Bay Bridge"}
+    ]
+  },
   "scene": "relief",
   "layout": "layout.json",
   "id": "san-francisco",

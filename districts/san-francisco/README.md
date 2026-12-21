@@ -92,6 +92,15 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   row-major signed decimetres. 891 × 741, 20 m pitch. Bilinear resampling,
   sea floor clamped at zero. Visual slopes and bridge profiles are estimates.
 
+## Landmark and visit design
+
+[Golden Gate](golden-gate.json) owns the survey, road and walk profiles,
+approach structures and finishing sections. Edit paint, lane stripes,
+lamps, truss and arch, walk detail or railing under finish. The declared
+walk deck still owns height, width and landings: reducing visible detail
+does not change clearance. The suspension design binds to the survey
+from city → art. Seasonal haze and the local playlist live under city → visit.
+
 ## Assemble a local city
 
 Run the trusted World dev.39 CLI from outside the proposed checkout:
