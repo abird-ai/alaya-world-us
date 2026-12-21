@@ -42,6 +42,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.40: six [local models](districts/san-francisco/details.json).
+Tower and both approaches matched prior meshes and contacts. Added a lamp
+brace in an isolated source copy: different mesh, same contacts and camera
+bounds. Golden Gate opened online and offline in portable Solo. Local
+preparation and rollback passed. No publication.
+
 World dev.39 assembles the local guide captures and all four packs.
 [Golden Gate](districts/san-francisco/golden-gate.json) owns the span and
 finishing sections. Tower and both approach windows matched the previous

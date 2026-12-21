@@ -93,6 +93,7 @@
   "roadLabels": [],
   "walks": [],
   "art": {
+    "details": "details.json",
     "palettes": {
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
       "districts": {"gold":"#f3bf51","vermillion":"#c83921","pine":"#23766d","white":"#fff2cf","rainbow":["#e84145","#f59d35","#ffdd43","#31975d","#4575ba","#854690"],"slate":"#59616a"},

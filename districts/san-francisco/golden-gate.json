@@ -40,7 +40,7 @@
   "approaches": {"north":-6500,"south":-4530},
   "toll": {
     "apron":{"entry":81.87,"exit":45.65,"before":20,"after":12,"hold":9,"half":17.6,"end":5.125,"shift":1.88},
-    "booths":{"pairs":4,"pitch":4.25,"roof":60.62},
+    "booths":{"canopy":"toll-canopy","island":"toll-island","signal":"lane-signal","pairs":4,"pitch":4.25,"roof":60.62},
     "plaza": {"x":-3143.06,"z":-4124.08},
     "split": {"x":-3194.71,"z":-4187.63},
     "merge": {"x":-3112.03,"z":-4090.55},
@@ -56,14 +56,14 @@
       {"x":-3154.76,"z":-4116.65,"count":4}
     ]
   },
-  "cafe": {"foot":{"x":-3152.16,"z":-4193.71,"count":34},"center":{"x":-3143.03,"z":-4194.1},"angle":1.83},
-  "overlook": {"focus":{"x":-3529,"z":-6916},"center":{"x":-3528.6,"z":-6916.42},"angle":0.24},
+  "cafe": {"eaves":"round-house-eaves","foot":{"x":-3152.16,"z":-4193.71,"count":34},"center":{"x":-3143.03,"z":-4194.1},"angle":1.83},
+  "overlook": {"viewer":"vista-glasses","focus":{"x":-3529,"z":-6916},"center":{"x":-3528.6,"z":-6916.42},"angle":0.24},
   "vistaRoofs": {"feet":[{"x":-3574.76,"z":-6982.98,"count":4},{"x":-3561.98,"z":-6965.8,"count":8}],"height":3.6},
   "finish": {
     "range": 7800,
     "road": { "half": 13.55, "approach": 10.57, "asphalt": "#535359", "divider": "#d4cebc", "kerb": "#aaa294" },
     "lines": { "offsets": [0.6,3.4,6.37,9.37], "half": 0.073, "dash": 3.6, "median": "#f3bd46", "lane": "#eeeadd" },
-    "lamp": { "post": 9.75, "top": 8.1, "arm": 7.05, "bracket": 8.35, "source": 7.2, "glow": "#ffdda1" },
+    "lamp": { "post": 9.75, "model": "highway-lantern", "glow": "#ffdda1" },
     "truss": { "offset": 12, "depth": 7.5, "clearance": 3, "trestleEvery": 4, "leg": 9, "brace": 12 },
     "arch": { "offset": 11, "crest": 46, "fall": 32, "steps": 8, "radius": 0.91, "foot": "#a39888" },
     "walk": { "detail": [180,95], "camera": 120, "paving": "#a5a29c", "joints": "#6f655c" },

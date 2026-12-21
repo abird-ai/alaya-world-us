@@ -96,14 +96,31 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 
 [Golden Gate](golden-gate.json) owns the survey, road and walk profiles,
 approach structures and finishing sections. Edit paint, lane stripes,
-lamps, truss and arch, walk detail or railing under finish. The declared
+lamp stations, truss and arch, walk detail or railing under finish. The declared
 walk deck still owns height, width and landings: reducing visible detail
 does not change clearance. The suspension design binds to the survey
 from city → art. Seasonal haze and the local playlist live under city → visit.
 
+## Edit a mounted model
+
+[Local details](details.json) contains our original highway lantern, toll
+canopy, island, signal, Round House eaves and Vista Point binoculars. One
+lantern serves both shoulders. For a first edit, change the mast radius
+from 0.095 to 0.08 m. Do not move the deck or the post stations.
+
+Use World dev.40 and the matching portable Solo host:
+
+    alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
+    bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
+
+Follow the printed loopback link. For model-only edits keep the model key,
+place, bounds, slots, budget and placement unchanged. Check the result from
+the east walk and both approaches. New placements and physical changes
+need a new selection.
+
 ## Assemble a local city
 
-Run the trusted World dev.39 CLI from outside the proposed checkout:
+Run the trusted World dev.40 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
