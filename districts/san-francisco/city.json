@@ -31,6 +31,11 @@
   },
   "traffic": "right",
   "speed": "mph",
+  "images": {
+    "sf-golden-gate-bridge": {"bytes": 76658, "sha256": "2547306b912fef0d3988765f42c64b72c412f1c97d4df7aab3e8364dfa5e2359"},
+    "sf-golden-gate-park": {"bytes": 81107, "sha256": "103c21b3b1421bf448ad162e5e8a8aae1706093d7fb0a75133cc3f02a8826edd"},
+    "sf-painted-ladies": {"bytes": 90143, "sha256": "4168f17c83acd8481b8f713422d4bc16821f4d55fdaa66fa08bbdfc699f84694"}
+  },
   "packs": {
     "roads": {
       "bytes": 6852164,
