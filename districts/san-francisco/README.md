@@ -1,5 +1,11 @@
 # San Francisco · earth/us/sf
 
+[Area 1](city.json): `areas` assigns whole groups to stable
+`<city-key>/<lowercase-hyphenated-place>` names. Keep the shared root
+and each area within 512 KiB of compact UTF-8 including metadata. Split
+by neighborhood, never by array index. Review ownership changes as a new
+selection; preserve routes, frame and the single owner of each crossing.
+
 Outdoor streets, not a legal access or routing service. Compiler adapted
 from the MIT Ālaya street writer. Use explicit local inputs, Python 3.13,
 pyosmium 4.3.1, Shapely 2.1.2, NumPy and Pillow with libtiff. Input checks
@@ -112,7 +118,7 @@ canopy, island, signal, Round House eaves and Vista Point binoculars. One
 lantern serves both shoulders. For a first edit, change the mast radius
 from 0.095 to 0.08 m. Do not move the deck or the post stations.
 
-Use World dev.45 and the matching portable Solo host:
+Use World dev.46 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -124,7 +130,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.45 CLI from outside the proposed checkout:
+Run the trusted World dev.46 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

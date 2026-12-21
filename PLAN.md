@@ -42,6 +42,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.46: [area ownership](districts/san-francisco/city.json) for
+downtown, Golden Gate and the waterfront.
+All parts fit 512 KiB; reassembly preserved the prior city and walk data.
+
 World dev.42: seven of eight skyline models benefited from indexing.
 City 1: 216,186 bytes, down 52,447 with no coordinate rounding. The
 eight local skyline windows matched previous meshes, contacts and camera

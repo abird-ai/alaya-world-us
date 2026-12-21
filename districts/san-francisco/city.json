@@ -1,5 +1,10 @@
 {
   "schema": 1,
+  "areas": {
+    "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline"],
+    "golden-gate": ["art.suspension", "layout.peninsula.span"],
+    "waterfront": ["layout.peninsula.bay", "layout.peninsula.harbor"]
+  },
   "visit": {
     "range": 8600,
     "panorama": "open",
