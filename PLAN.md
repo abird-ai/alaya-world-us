@@ -42,6 +42,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.50: the area report matched all three packaged areas and
+the 129,109-byte root. Selection and reviewed geography unchanged.
+
 World dev.46: [area ownership](districts/san-francisco/city.json) for
 downtown, Golden Gate and the waterfront.
 All parts fit 512 KiB; reassembly preserved the prior city and walk data.
