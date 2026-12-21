@@ -29,7 +29,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - [Layout](layout.json): `peninsula.terrain` binds the relief grid, beach
   edges, Pacific swell, northern survey cuts and distant parks. Grade rows
   are x, z (metres), elevation (decimetres) on that grid.
-- `peninsula.survey` comes from the selected SGC2 and SGR1 databases
+- [Peninsula survey](peninsula-survey.json) comes from the selected SGC2 and SGR1 databases
   (ODbL above). Match all 31 directed walls and original heights before
   replacement. Keep 33 whole ways in sidewalk, plaza, vista, toll and
   Lombard order, including the unused end of the vista way. Pair the
