@@ -68,11 +68,15 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `bay` places the scenic Bay Bridge. Half-runs meet at the anchorage;
   keep both deck levels below the cable and repeat trusses at a pitch
   that divides the deck and each half-run. No new walkable connection.
-- `districts` places signs, street furniture and planting limits. `frontages` selects the shopping streets and the
-  compound. The Z corridor follows
-  Mission (murals), the X corridor Haight (solid awnings). `mass` controls
-  distant silhouettes only. Way IDs, footprints and derived positions
-  follow the ODbL notice above; boat formations and colors are illustrative.
+- `districts` places signs, street furniture and planting limits.
+  `frontages.compound` selects the island masonry. `mass` controls distant
+  silhouettes only. Way IDs, footprints and derived positions follow the
+  ODbL notice above; boat formations and colors are illustrative.
+- [Street rows](art/rows.json): for unclaimed low-rise walls, pick a shop
+  by retail use, box or corridor. Mission (Z) gets intermittent sunburst
+  murals; Haight (X) gets solid awnings. Other homes may have projecting
+  bays. Keep these rules together in the resident `rows` area. Change
+  paint in place, not the selected uses or widths.
 - `city.json → art.lettering.shops`: five illustrative storefront names
   in boutique, salon, cafe, books and gallery order. Edit in place.
 - Edit `city.json → art.palettes` for the toll plaza, districts, storefronts,
@@ -96,7 +100,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.69)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.70)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -158,7 +162,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.69 and the matching portable Solo host:
+Use World dev.70 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -170,7 +174,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.69 CLI from outside the proposed checkout:
+Run the trusted World dev.70 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

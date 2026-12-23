@@ -113,15 +113,6 @@
     "soffit": 1.35,
     "ridge": 1.46,
     "rings": 9,
-    "taper": 0.06,
-    "ray": 1.45,
-    "sky": 3.54,
-    "hill": 1.42,
-    "wave": 0.64,
-    "sun": 0.81,
-    "center": 2.36,
-    "stripe": 0.65,
-    "reach": 1.08,
-    "edge": 2.97
+    "taper": 0.06
   }
 }

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "uses": ["yes","house","residential","commercial","retail","apartments","terrace","detached"],
+  "retail": ["retail"],
+  "shops": [
+    {"west":1500,"north":-4690,"east":3000,"south":-4070},
+    {"west":374,"north":800,"east":476,"south":1130},
+    {"west":2620,"north":-3500,"east":3200,"south":-2100}
+  ],
+  "corridors": [
+    {"axis":"z","from":360,"to":2320,"origin":{"x":1830,"z":1080},"slope":0.077,"half":70,"murals":true,"solid":false},
+    {"axis":"x","from":-1230,"to":20,"origin":{"x":-620,"z":0},"slope":-0.16,"half":45,"murals":false,"solid":true}
+  ],
+  "course": {"min":4,"max":24,"floor":3.23,"bay":2.6,"base":3.57,"shop":5.5,"detail":119},
+  "paint": {
+    "homes": ["#e8b78e","#c1cbda","#e9af9f","#8bbaaf","#d5c1db","#eacb8c","#94bcd1","#f5dfc0"],
+    "stores": ["#e8b78e","#c1cbda","#e9af9f","#8bbaaf","#d5c1db","#eacb8c","#94bcd1"],
+    "awnings": ["#267d7d","#e9ae37","#be4831","#505975","#3e8659","#b63d67"],
+    "trim": "#fff6dc",
+    "slate": "#525763",
+    "roof": "#968f82"
+  },
+  "shade": {"stripe":0.65,"reach":1.08,"edge":2.97},
+  "oriel": {"low":6,"min":4.5,"max":12,"depth":0.61},
+  "mural": {"min":6,"every":3,"ray":1.45,"sky":3.54,"hill":1.42,"wave":0.64,"sun":0.81,"center":2.36,"colors":["#e47737","#f7be4b","#20605f","#38889d","#ffe6a1"]}
+}
