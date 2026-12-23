@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "sites": [{
+    "model":"powell-car",
+    "center":{"x":2832,"z":-1713}, "angle":-0.158,
+    "focus":{"x":2834,"z":-2015}, "range":730,
+    "contact":[2.43,8.24,3.74],
+    "pad":{"radius":5.5,"lo":-0.05,"hi":0.036,"sides":32,"color":"timber"},
+    "inlay":{
+      "pitch":12,"count":54,"y":0.008,
+      "strips":[
+        {"offset":-2.11,"half":0.064,"color":"rail"},
+        {"offset":-1.58,"half":0.064,"color":"channel"},
+        {"offset":-1.05,"half":0.064,"color":"rail"},
+        {"offset":1.05,"half":0.064,"color":"rail"},
+        {"offset":1.58,"half":0.064,"color":"channel"},
+        {"offset":2.11,"half":0.064,"color":"rail"}
+      ]
+    },
+    "paint":{
+      "rail":"#93999b","channel":"#363333","timber":"#a07755","platform":"#554734",
+      "cabin":"#9a3723","pole":"#b88245","bench":"#bb763b","enamel":"#ad3926",
+      "gold":"#f3bf51","white":"#fff2cf","pine":"#23766d","roof":"#392e26"
+    }
+  }]
+}

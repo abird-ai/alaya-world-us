@@ -32,15 +32,6 @@
       "pier": {"center":{"x":2631,"z":-4327},"angle":-0.18,"width":10.5,"bottom":5.85,"text":"PIER 39"},
       "wharf": {"center":{"x":1955,"z":-4267},"angle":-0.151,"width":9.5,"bottom":4.25,"text":"FISHERMAN’S WHARF"},
       "gate": {"focus":{"x":3031,"z":-2296},"center":{"x":3031.2,"z":-2296.33},"angle":-0.159},
-      "tram": {
-        "range":730,"offset":1.58,"gauge":0.53,
-        "focus": {"x":2834,"z":-2015},
-        "center": {"x":2832,"z":-1713},
-        "angle": -0.158,
-        "track": 12,
-        "bays": 54,
-        "radius": 5.5
-      },
       "column": {"center":{"x":2854,"z":-1993},"angle":0.26},
       "flags": {
         "focus": {"x":427,"z":830},

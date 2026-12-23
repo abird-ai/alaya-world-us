@@ -4,7 +4,8 @@
     "rows": ["art.rows"],
     "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
       "art.palettes.skyline", "art.palettes.districts", "layout.peninsula.districts",
-      "art.drawings.cableCar", "art.palettes.cableCar"],
+      "art.drawings.festival", "art.palettes.festival"],
+    "powell": ["art.stands", "art.details.powell-car"],
     "steiner": ["art.walls", "art.details.row-shell", "art.details.row-corner", "art.details.row-gable",
       "art.details.row-belt", "art.details.row-bay", "art.details.row-dentils", "art.details.row-turret"],
     "golden-gate": ["art.suspension", "layout.peninsula.span", "art.palettes.gatePlaza",
@@ -112,12 +113,11 @@
     "details": "art/details.json",
     "walls": "peninsula/steiner.json",
     "rows": "art/rows.json",
+    "stands": "art/turnaround.json",
     "palettes": {
-      "cableCar": {
+      "festival": {
         "blue":"#235481","wheel":"#986536","spoke":"#9a683c","jade":"#306454","stone":"#c5bcaa",
-        "column":"#a69878","wire":"#443d37","silk":"#ef4330","rail":"#93999b","channel":"#363333",
-        "timber":"#a07755","platform":"#554734","cabin":"#9a3723","pole":"#b88245","bench":"#bb763b",
-        "enamel":"#ad3926","roof":"#392e26","base":"#e1d4bf","statue":"#60917e","wing":"#477468",
+        "column":"#a69878","wire":"#443d37","silk":"#ef4330","base":"#e1d4bf","statue":"#60917e","wing":"#477468",
         "leaf":"#547436","hedge":"#669242","rose":"#ebafc5","lilac":"#ac85d9"
       },
       "frontage": {

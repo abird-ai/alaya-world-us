@@ -1,4 +1,36 @@
 {
+  "powell-car": {
+    "place": "sf-powell-street",
+    "model": {
+      "schema":4, "bounds":[-1.35,0,-4.46,1.35,3.74,4.46], "budget":128,
+      "slots":["platform","cabin","pole","bench","enamel","gold","white","pine","roof"],
+      "parts":[
+        {"kind":"box","a":[-1.215,0.36,-4.12],"b":[1.215,0.88,4.12],"color":"platform"},
+        {"kind":"face","a":[-1.07,0.79,-2.5],"b":[1.07,2.84,-2.5],"finish":"house","bays":1,"color":"cabin"},
+        {"kind":"face","a":[1.07,0.79,-2.5],"b":[1.07,2.84,2.5],"finish":"house","bays":2,"color":"cabin"},
+        {"kind":"face","a":[1.07,0.79,2.5],"b":[-1.07,2.84,2.5],"finish":"house","bays":1,"color":"cabin"},
+        {"kind":"face","a":[-1.07,0.79,2.5],"b":[-1.07,2.84,-2.5],"finish":"house","bays":2,"color":"cabin"},
+        {"kind":"quad","a":[-1.07,2.84,-2.5],"b":[1.07,2.84,-2.5],"c":[1.07,2.84,2.5],"d":[-1.07,2.84,2.5],"glow":false,"color":"cabin"},
+        {"count":9,"step":[0,0,0.961],"members":[{"kind":"rod","a":[-1.07,0.74,-3.844],"b":[-1.07,3.18,-3.844],"radius":0.069,"color":"pole"}]},
+        {"kind":"box","a":[-1.04,0.84,-4.03],"b":[-0.32,1.19,-2.93],"color":"bench"},
+        {"kind":"box","a":[-1.04,0.84,2.93],"b":[-0.32,1.19,4.03],"color":"bench"},
+        {"kind":"box","a":[-1.17,0.81,-3.94],"b":[-1.03,1.61,3.94],"color":"enamel"},
+        {"kind":"box","a":[-1.1775,1.47,-4],"b":[-1.0225,1.59,4],"color":"gold"},
+        {"kind":"box","a":[-1.12,0.84,-4.05],"b":[1.12,1.84,-3.95],"color":"enamel"},
+        {"kind":"rod","a":[0,1.47,-4],"b":[0,1.47,-4.22],"radius":0.24,"color":"white"},
+        {"count":9,"step":[0,0,0.961],"members":[{"kind":"rod","a":[1.07,0.74,-3.844],"b":[1.07,3.18,-3.844],"radius":0.069,"color":"pole"}]},
+        {"kind":"box","a":[0.32,0.84,-4.03],"b":[1.04,1.19,-2.93],"color":"bench"},
+        {"kind":"box","a":[0.32,0.84,2.93],"b":[1.04,1.19,4.03],"color":"bench"},
+        {"kind":"box","a":[1.03,0.81,-3.94],"b":[1.17,1.61,3.94],"color":"enamel"},
+        {"kind":"box","a":[1.0225,1.47,-4],"b":[1.1775,1.59,4],"color":"gold"},
+        {"kind":"box","a":[-1.12,0.84,3.95],"b":[1.12,1.84,4.05],"color":"enamel"},
+        {"kind":"rod","a":[0,1.47,4],"b":[0,1.47,4.22],"radius":0.24,"color":"white"},
+        {"kind":"box","a":[-1.325,2.98,-4.365],"b":[1.325,3.24,4.365],"color":"white"},
+        {"kind":"box","a":[-0.73,3.24,-3.98],"b":[0.73,3.56,3.98],"color":"pine"},
+        {"kind":"box","a":[-0.81,3.56,-4.09],"b":[0.81,3.68,4.09],"color":"roof"}
+      ]
+    }
+  },
   "row-shell": {"place":"sf-painted-ladies","model":"library/painted-row/shell.json"},
   "row-corner": {"place":"sf-painted-ladies","model":"library/painted-row/corner.json"},
   "row-gable": {"place":"sf-painted-ladies","model":"library/painted-row/gable.json"},

@@ -96,6 +96,12 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   - Pagoda: keep source height zero and the 30 m local override separate.
     Never promote the local height into the distant skyline.
   - These are exterior drawings, not entrances or walkable roofs.
+- [Powell turnaround](art/turnaround.json) owns the 648 m double track
+  and cable slots, 5.5 m turntable radius and 2.43 × 8.24 m contact.
+  The [stationary car](art/details.json) is a replaceable Detail 4
+  drawing, adapted from the MIT Ālaya street model. Keep both in
+  `powell`. Only the model parts and existing paint values are editable
+  without a new selection. No boarding or road traffic changes.
 - [Places](places.json): city entrance via Ferry Building and 49 stops.
   Put alternate names in `search`, durable old URLs in `aliases`.
   Coordinates follow the street selection below. Preserve its ODbL terms.
@@ -105,7 +111,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.71)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.72)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -167,7 +173,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.71 and the matching portable Solo host:
+Use World dev.72 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -179,7 +185,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.71 CLI from outside the proposed checkout:
+Run the trusted World dev.72 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
