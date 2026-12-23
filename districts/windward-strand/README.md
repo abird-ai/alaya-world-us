@@ -24,6 +24,10 @@ not observed features or a claim about access. Do not combine overlapping select
   Edit the lettering or colors without moving the sign, wall or door.
   This is an exterior only. Remove the area, `art.rotundas` and the
   `wind-rose` Detail together to restore the mapped exterior.
+- [Wind Rose outbuilding](heights.json): a 4.2 m local roof beside the
+  pavilion. The four-point SGC2 outline (ODbL below) has no measured
+  height. The estimate is fictional. Omit `roofs` and `art.localHeights`
+  together to restore the default height without touching the pavilion.
 - [Breakwater](breakwater.json): a copper-colored twin span behind
   the sails, 963 m west of the main view. Look southwest from North sand
   and northwest from South sand to see the beacons. Place one terminal
@@ -37,7 +41,7 @@ not observed features or a claim about access. Do not combine overlapping select
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
   USGS 3DEP N38W123: US public domain, approximate elevation.
-- From this regional root, use World dev.89 and approved San Francisco packs:
+- From this regional root, use World dev.90 and approved San Francisco packs:
   `alaya-world --workspace . assemble windward-strand "$inputs" "$new"`.
   Keep the four identities and grid together. No default or hosted changes.
 

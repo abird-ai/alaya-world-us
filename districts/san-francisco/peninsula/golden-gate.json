@@ -72,7 +72,6 @@
       {"x":-3154.76,"z":-4116.65,"count":4}
     ]
   },
-  "vistaRoofs": {"feet":[{"x":-3574.76,"z":-6982.98,"count":4},{"x":-3561.98,"z":-6965.8,"count":8}],"height":3.6},
   "finish": {
     "range": 7800,
     "road": { "half": 13.55, "approach": 10.57, "asphalt": "#535359", "divider": "#d4cebc", "kerb": "#aaa294" },

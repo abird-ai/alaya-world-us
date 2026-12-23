@@ -11,6 +11,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 | San Francisco streets, terrain and rights | [Input notes](districts/san-francisco/README.md) and [geography compiler](districts/san-francisco/compile.py) |
 | Guides, routes, shore, grades and areas | [Places](districts/san-francisco/places.json), [layout](districts/san-francisco/layout.json) and [city](districts/san-francisco/city.json) |
 | Golden Gate and its approaches | [Crossing](districts/san-francisco/peninsula/golden-gate.json) and [survey](districts/san-francisco/peninsula/survey.json) |
+| Local heights | [Vista Point](districts/san-francisco/art/heights.json) and [Wind Rose outbuilding](districts/windward-strand/heights.json) |
 | Rotundas | [Round House Café](districts/san-francisco/art/round-house.json) and [Wind Rose](districts/windward-strand/wind-rose.json) |
 | Overlooks | [Vista Point](districts/san-francisco/art/vista.json) and [North sand](districts/windward-strand/overlook.json) |
 | Scenic spans | [Bay Bridge](districts/san-francisco/art/bay-bridge.json) and [Windward breakwater](districts/windward-strand/breakwater.json) |
@@ -37,7 +38,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 ## Development
 
-With Bun 1.4.5 and the trusted local World dev.89 CLI, set `tool` to
+With Bun 1.4.5 and the trusted local World dev.90 CLI, set `tool` to
 the standalone `alaya-world.js` and `region` to this checkout's absolute
 path. No package has been published.
 
