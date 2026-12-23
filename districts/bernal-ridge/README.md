@@ -1,0 +1,28 @@
+# Bernal Ridge
+
+Local Solo study over Bernal Heights in San Francisco. Three folded paper
+kites and one graded rise are fictional, not observed features, a public
+walk or a claim about access. Do not select alongside another district
+covering these coordinates.
+
+- [City](city.json): `sf-streets-v1`, metres east/south. Plain streets with
+  [Elevation 1](layout.json), not a bridge or waterfront selection.
+  Raise the node at (2240, 3000) from 129.6 to 130.8 m for this study.
+  The three [kites](details.json) use absolute mount heights, not offsets
+  from that grid. Keep both tails clear of the hill. No physical contacts.
+- [Places](places.json): from `/ridge/rise`, face 200° and walk uphill
+  about 65 m to the crest. `/ridge/crest` looks back at the flight;
+  `/ridge/east` shows the hill in profile.
+- Original drawing, composition and text: Ālaya contributors, MIT.
+  [Survey sources, dates and terms](../san-francisco/README.md): streets,
+  context, detail and derived geography © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
+  [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
+  Keep attribution and offer the databases under the same terms.
+  Relief: USGS 3DEP N38W123, US public domain. Approximate heights.
+- From the regional root with World dev.64 and approved inputs:
+  `alaya-world --workspace . assemble bernal-ridge "$inputs" "$new"`.
+  Keep the frame and all four pack identities together.
+
+Local verification: direct assembly matched sector rejoin. Desktop GPU
+Solo verified all starts, the continuous climb and three map/Back cycles.
+No registration, device qualification, Live grant or publication.

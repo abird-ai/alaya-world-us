@@ -16,3 +16,6 @@ its factual reconstruction are distinct.
 
 [Cypress Gallery](cypress-gallery/README.md) is a fictional walk-in hall
 and roof lift on the San Francisco street grid. Local study only.
+
+[Bernal Ridge](bernal-ridge/README.md) pairs the USGS relief grid with
+a fictional kite display on ordinary streets. Local study only.

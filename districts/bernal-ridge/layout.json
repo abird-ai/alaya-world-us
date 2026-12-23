@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "frame": "sf-streets-v1",
+  "ways": {},
+  "groups": {},
+  "elevation": {
+    "schema": 1,
+    "grid": {"west":-8000,"north":-7600,"pitch":20,"columns":891,"rows":741},
+    "grade": [[2240,3000,1308]],
+    "paint": {"land":13483153,"park":11122553,"water":7450535,"bank":11507064,"sea":5740706}
+  }
+}
