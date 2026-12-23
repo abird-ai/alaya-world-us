@@ -10,6 +10,7 @@
       1560010151,1560010152,1560010154,1560010155
     ]
   },
+  "parkland": "parkland.json",
   "peninsula": {
     "survey": "peninsula/survey.json",
     "mass": {"sky":[1300,47,7900],"cell":60,"half":12,"growth":2.8,"cap":25,"high":46,"low":9,"min":550,"facade":1350,"middle":2800,"far":5300,"land":6200},
@@ -44,15 +45,7 @@
           {"x":440.592,"z":967}
         ]
       },
-      "bends": {"x":1867,"z":-3563},
-      "clearings": [
-        {"center":{"x":-1780,"z":-233},"halfWidth":64,"halfDepth":85},
-        {"center":{"x":570,"z":-712},"halfWidth":94,"halfDepth":96},
-        {"center":{"x":1932,"z":-1030},"halfWidth":119,"halfDepth":100},
-        {"center":{"x":-546,"z":1660},"halfWidth":155,"halfDepth":105},
-        {"center":{"x":2854,"z":-1993},"halfWidth":78,"halfDepth":90}
-      ],
-      "forest": {"westOf":-1500,"northOf":-2250,"belt":510,"step":15,"jitter":5,"range":365,"threshold":0.71}
+      "bends": {"x":1867,"z":-3563}
     },
     "frontages": {"compound":{"west":1259.8,"north":-6514.2,"east":1859.8,"south":-5974.2}},
     "skyline": {

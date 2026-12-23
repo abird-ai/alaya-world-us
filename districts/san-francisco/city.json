@@ -2,6 +2,7 @@
   "schema": 1,
   "areas": {
     "rows": ["art.rows"],
+    "parkland": ["layout.parkland"],
     "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
       "art.palettes.skyline", "art.palettes.districts", "layout.peninsula.districts",
       "art.drawings.festival", "art.palettes.festival"],

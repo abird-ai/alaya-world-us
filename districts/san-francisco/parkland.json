@@ -1,0 +1,18 @@
+{
+  "schema": 1, "seed": 0, "step": 15, "jitter": 5, "range": 365, "detail": 105, "minBoundsArea": 2800,
+  "zones": [
+    {"boxes":[
+      {"west":-40000,"north":-510,"east":-1500,"south":510},
+      {"west":-40000,"north":-40000,"east":-1500,"south":-2250}
+    ],"height":14,"variation":5,"threshold":-1,"forms":[2,0,0]},
+    {"boxes":[{"west":-40000,"north":-40000,"east":40000,"south":40000}],
+      "height":9.5,"variation":1.4,"threshold":0.71,"forms":[2,0,0]}
+  ],
+  "clearings": [
+    {"center":{"x":-1780,"z":-233},"halfWidth":64,"halfDepth":85},
+    {"center":{"x":570,"z":-712},"halfWidth":94,"halfDepth":96},
+    {"center":{"x":1932,"z":-1030},"halfWidth":119,"halfDepth":100},
+    {"center":{"x":-546,"z":1660},"halfWidth":155,"halfDepth":105},
+    {"center":{"x":2854,"z":-1993},"halfWidth":78,"halfDepth":90}
+  ]
+}

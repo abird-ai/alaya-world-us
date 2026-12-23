@@ -68,7 +68,12 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `bay` places the scenic Bay Bridge. Half-runs meet at the anchorage;
   keep both deck levels below the cable and repeat trusses at a pitch
   that divides the deck and each half-run. No new walkable connection.
-- `districts` places signs, street furniture and planting limits.
+- [Parkland](parkland.json) owns the resident 15 m planting grid. Fill
+  Golden Gate Park and the northwestern belt first. Thin other mapped
+  parks. Keep the lawns and views open at the Conservatory, Alamo
+  Square, Civic Center, Twin Peaks and Union Square. Moving trunks
+  changes contacts, not just foliage. Keep the five clearings in place.
+- `districts` places signs, street furniture and Lombard borders.
   `frontages.compound` selects the island masonry. `mass` controls distant
   silhouettes only. Way IDs, footprints and derived positions follow the
   ODbL notice above; boat formations and colors are illustrative.
@@ -111,7 +116,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.72)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.73)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -173,7 +178,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.72 and the matching portable Solo host:
+Use World dev.73 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -185,7 +190,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.72 CLI from outside the proposed checkout:
+Run the trusted World dev.73 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
