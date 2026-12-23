@@ -11,9 +11,9 @@
     ]
   },
   "parkland": "parkland.json",
+  "elevation": "elevation.json",
   "peninsula": {
     "survey": "peninsula/survey.json",
-    "terrain": "peninsula/terrain.json",
     "span": "peninsula/golden-gate.json"
   }
 }

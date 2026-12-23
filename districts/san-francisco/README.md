@@ -42,9 +42,11 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   sector margin. The downtown area no longer owns a district range.
   `span.traffic` selects three scenic lanes per direction and the
   visibility margins. Keep the grade and public walk separate.
-- [Coastal survey](peninsula/terrain.json): `peninsula.terrain` binds the relief grid, beach
-  edges, Pacific swell, northern survey cuts and distant parks. Grade rows
-  are x, z (metres), elevation (decimetres) on that grid.
+- [Coastal survey](elevation.json): `layout.elevation` binds the relief
+  grid, beach edges, Pacific swell, northern survey cuts and distant
+  parks. The three grade edits are x, z (metres), elevation (decimetres)
+  on the selected grid. Keep it in the shared root, not the bridge area.
+  The survey supplies no sidewalk or bridge access.
 - [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
   (ODbL above). Match 12 crossing walls here, 12 [skyline walls](art/skyline-walls.json)
   and seven [Steiner walls](peninsula/steiner.json), including original heights.
@@ -162,7 +164,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.82)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.83)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -196,7 +198,7 @@ from city → art. Seasonal haze and the local playlist live under city → visi
 
 ## Shore and harbor
 
-- [Elevation 1](peninsula/terrain.json): the survey finish excludes trees
+- [Elevation 1](elevation.json): the survey finish excludes trees
   from Ocean and Baker beaches, shades the slopes and closes the Marin
   crop. Do not use a finish to change elevation or access.
 - [Detail 3](art/details.json): 12 fishing boats, 28 sloops and five
@@ -224,7 +226,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.82 and the matching portable Solo host:
+Use World dev.83 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -236,7 +238,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.82 CLI from outside the proposed checkout:
+Run the trusted World dev.83 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
