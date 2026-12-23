@@ -10,6 +10,11 @@ covering these coordinates.
   Raise the node at (2240, 3000) from 129.6 to 130.8 m for this study.
   The three [kites](details.json) use absolute mount heights, not offsets
   from that grid. Keep both tails clear of the hill. No physical contacts.
+- [Horizon](horizon.json): look north past the kites at `/ridge/crest`.
+  Clay roofs and pastel walls follow the graded survey in 55 m cells.
+  Keep low-rise silhouettes between 620 and 4,200 m and whole distant
+  outlines within 4,800 m. Edit the roof and five stucco colors in the
+  resident `horizon` area. No crossing, contact or access changes.
 - [Paper row](walls.json): three original kite studios on directed
   SGC2 walls (ODbL below). On `/ridge/fold`, look east across the slope.
   [Studio windows and folded signs](details.json) share the [painted
@@ -27,12 +32,13 @@ covering these coordinates.
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Keep attribution and offer the databases under the same terms.
   Relief: USGS 3DEP N38W123, US public domain. Approximate heights.
-- From the regional root with World dev.69 and approved inputs:
+- From the regional root with World dev.79 and approved inputs:
   `alaya-world --workspace . assemble bernal-ridge "$inputs" "$new"`.
   Keep the frame and all four pack identities together.
 
 Local verification: direct assembly matched sector rejoin. Desktop GPU
-Solo verified all five arrivals. The three studio drawings preserve
-grade, walking clearance and fixture contacts. Earlier checks covered
-the climb, map/Back and all eleven nodes of the mapped bend. No
-registration, device qualification, Live grant or publication.
+Solo verified all five arrivals. Horizon changes preserved grade and
+walking clearance at 38,201 distinct points. The repaint and rollback
+reopened offline. Earlier checks covered studio contacts, the climb,
+map/Back and all eleven nodes of the mapped bend. No registration,
+device qualification, Live grant or publication.

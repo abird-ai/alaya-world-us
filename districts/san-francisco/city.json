@@ -4,6 +4,7 @@
     "rows": ["art.rows"],
     "parkland": ["layout.parkland"],
     "alcatraz": ["art.masonry"],
+    "horizon": ["art.horizon"],
     "downtown": ["layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
       "art.palettes.skyline", "layout.peninsula.districts"],
     "lombard": ["layout.borders"],
@@ -119,6 +120,7 @@
     "walls": "peninsula/steiner.json",
     "rows": "art/rows.json",
     "masonry": "art/masonry.json",
+    "horizon": "art/horizon.json",
     "stands": "art/turnaround.json",
     "marquees": "art/marquees.json",
     "gateways": "art/gateways.json",
@@ -135,7 +137,6 @@
         "glass":"#31535d","door":"#487184","paving":"#c1b49a","stone":"#938275","trim":"#d5cab1",
         "joint":"#73685c","viewer":"#386359"
       },
-      "headlands": {"roof":"#b6afa6"},
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
       "skyline": {"ivory":"#f3e9d5","cream":"#e6cfad","bronze":"#579387","slate":"#50616c",
         "plinth":"#b9a890","stone":"#f3e9d5","wing":"#e8dfca","cap":"#f5f1e3","rib":"#c9c1ac"}

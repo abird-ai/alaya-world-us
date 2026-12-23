@@ -14,6 +14,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 | Pier 39 and Fisherman’s Wharf | [Signs and pennants](districts/san-francisco/art/marquees.json) |
 | Dragon Gate and Grant Avenue | [Tiled roofs and lantern wires](districts/san-francisco/art/gateways.json) |
 | Union Square and Castro | [Column, palms and flags](districts/san-francisco/art/squares.json) |
+| Distant blocks and skyline | [San Francisco](districts/san-francisco/art/horizon.json) and [Bernal Ridge](districts/bernal-ridge/horizon.json) |
 | Alcatraz Island | [Masonry and ruins](districts/san-francisco/art/masonry.json) |
 | Lombard Street | [Hairpin survey, flowers and tint](districts/san-francisco/borders.json) |
 | Park planting and view clearings | [Mapped parkland](districts/san-francisco/parkland.json) |
@@ -32,7 +33,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 ## Development
 
-With Bun 1.4.5 and the trusted local World dev.78 CLI, set `tool` to
+With Bun 1.4.5 and the trusted local World dev.79 CLI, set `tool` to
 the standalone `alaya-world.js` and `region` to this checkout's absolute
 path. No package has been published.
 

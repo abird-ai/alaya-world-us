@@ -14,7 +14,6 @@
   "parkland": "parkland.json",
   "peninsula": {
     "survey": "peninsula/survey.json",
-    "mass": {"sky":[1300,47,7900],"cell":60,"half":12,"growth":2.8,"cap":25,"high":46,"low":9,"min":550,"facade":1350,"middle":2800,"far":5300,"land":6200},
     "terrain": "peninsula/terrain.json",
     "span": "peninsula/golden-gate.json",
     "bay": {
@@ -66,7 +65,6 @@
         "shaft": [[0,115,29,12],[115,200,12,26],[200,230,26,29]]
       },
       "buildings": "art/landmarks.json"
-    },
-    "stucco": ["#d9c5ab","#c2c8c4","#ced2d3","#e0d9c6","#bca686"]
+    }
   }
 }
