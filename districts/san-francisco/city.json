@@ -3,7 +3,8 @@
   "areas": {
     "rows": ["art.rows"],
     "parkland": ["layout.parkland"],
-    "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
+    "alcatraz": ["art.masonry"],
+    "downtown": ["layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
       "art.palettes.skyline", "layout.peninsula.districts"],
     "lombard": ["layout.borders"],
     "squares": ["art.squares", "art.details.union-column", "art.details.castro-flag"],
@@ -117,6 +118,7 @@
     "details": "art/details.json",
     "walls": "peninsula/steiner.json",
     "rows": "art/rows.json",
+    "masonry": "art/masonry.json",
     "stands": "art/turnaround.json",
     "marquees": "art/marquees.json",
     "gateways": "art/gateways.json",
@@ -126,7 +128,7 @@
         "trim":"#fff6dc","slate":"#525763",
         "ledge":"#e2cfae","spire":"#8b9597","cross":"#caa265",
         "brick":"#c07753","wood":"#335649","arcade":"#da9368","mast":"#3d5e53","lamp":"#485b59",
-        "glass":"#81afb8","stone":"#d1c5ac","base":"#c2b598","soffit":"#d2c6a7","ring":"#80604a"
+        "glass":"#81afb8","base":"#c2b598","soffit":"#d2c6a7","ring":"#80604a"
       },
       "toll": {
         "wall":"#aba596","shadow":"#938e82","coping":"#d3caba","road":"#515659","stripe":"#fff9ec",

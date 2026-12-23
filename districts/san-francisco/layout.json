@@ -27,7 +27,6 @@
       "cable":{"low":78,"high":156,"end":72,"power":1.48}
     },
     "districts": {"range":480},
-    "frontages": {"compound":{"west":1259.8,"north":-6514.2,"east":1859.8,"south":-5974.2}},
     "skyline": {
       "pyramid": {"way":24222973,"foot":{"x":3247.37,"z":-2816.13,"count":10},"center":{"x":3278.5,"z":-2793.5},"angle":-0.159,
         "base": 27,
