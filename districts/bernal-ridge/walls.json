@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "layers": [{"id":"shell","y":-1.9},{"id":"gable","y":9},{"id":"belt","y":3.5},{"id":"belt","y":9},{"id":"dentils","y":9},{"id":"studio","y":0}],
+      "sites": [
+        {"sourceHeight":9,"center":{"x":2395.91,"z":3115.98},"angle":1.638996402,"paint":{"body":"#e49d77","trim":"#fff2da","accent":"#214f5c","slate":"#424362","paper":"#ffd678"},
+         "outline":[[2395.66,3119.64],[2396.55,3119.7],[2412.22,3120.55],[2412.64,3113.22],[2396.16,3112.32]]},
+        {"sourceHeight":9,"center":{"x":2396.37,"z":3108.7},"angle":1.628742433,"paint":{"body":"#437884","trim":"#f4dda6","accent":"#a3393a","slate":"#274660","paper":"#ffb443"},
+         "outline":[[2396.16,3112.32],[2412.64,3113.22],[2413.04,3105.98],[2396.58,3105.08]]}
+      ]
+    },
+    {
+      "layers": [{"id":"shell","y":-3.9},{"id":"gable","y":7},{"id":"belt","y":3.5},{"id":"belt","y":7},{"id":"dentils","y":7},{"id":"studio","y":0}],
+      "sites": [
+        {"sourceHeight":7,"center":{"x":2396.8,"z":3101.105},"angle":1.626085831,"paint":{"body":"#f1bd58","trim":"#fcf1d6","accent":"#954b67","slate":"#564665","paper":"#49bed0"},
+         "outline":[[2396.58,3105.08],[2413.04,3105.98],[2413.47,3098.03],[2397.02,3097.13]]}
+      ]
+    }
+  ]
+}

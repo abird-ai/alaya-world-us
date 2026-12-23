@@ -15,7 +15,7 @@
   "arrival": "ridge-crest",
   "walkFrame": "ridge/walk-v1",
   "walks": [],
-  "highlights": ["ridge-crest","ridge-rise","ridge-bend","ridge-east"],
+  "highlights": ["ridge-crest","ridge-rise","ridge-bend","ridge-east","ridge-fold"],
   "prominent": [],
   "featured": [],
   "roadLabels": [],
@@ -23,6 +23,7 @@
   "scene": "streets",
   "visit": {"range":4800,"panorama":"open","waters":"none","trails":"follow","climate":{"cloud":[0.41,-0.09],"mist":[0.09,0.23],"warm":0.12,"evergreen":0}},
   "layout": "layout.json",
-  "areas": {"slope":["layout.elevation"],"flight":["art.details.kite"],"path":["layout.trails"]},
-  "art": {"details":"details.json"}
+  "areas": {"slope":["layout.elevation"],"flight":["art.details.kite"],"path":["layout.trails"],
+    "workshops":["art.walls","art.details.shell","art.details.gable","art.details.belt","art.details.dentils","art.details.studio"]},
+  "art": {"details":"details.json","walls":"walls.json"}
 }

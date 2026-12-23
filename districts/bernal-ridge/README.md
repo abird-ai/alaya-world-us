@@ -1,8 +1,8 @@
 # Bernal Ridge
 
-Local Solo study over Bernal Heights in San Francisco. Three folded paper
-kites and one graded rise are fictional, not observed features, a public
-walk or a claim about access. Do not select alongside another district
+Local Solo study over Bernal Heights in San Francisco. The paper kites,
+studio fronts and graded rise are fictional, not observed features, a
+public walk or a claim about access. Do not select alongside another district
 covering these coordinates.
 
 - [City](city.json): `sf-streets-v1`, metres east/south. Plain streets with
@@ -10,6 +10,12 @@ covering these coordinates.
   Raise the node at (2240, 3000) from 129.6 to 130.8 m for this study.
   The three [kites](details.json) use absolute mount heights, not offsets
   from that grid. Keep both tails clear of the hill. No physical contacts.
+- [Paper row](walls.json): three original kite studios on directed
+  SGC2 walls (ODbL below). On `/ridge/fold`, look east across the slope.
+  [Studio windows and folded signs](details.json) share the [painted
+  row](../../library/painted-row/README.md) shell, gable, belt and
+  dentils. Mount the eaves at 9 or 7 m above each foundation. No doors,
+  walk surfaces or camera contacts added. Own all layers in `workshops`.
 - [Places](places.json): from `/ridge/rise`, face 200° and walk uphill
   about 65 m to the crest. `/ridge/crest` looks back at the flight;
   `/ridge/east` shows the hill in profile. From `/ridge/bend`, choose
@@ -21,10 +27,12 @@ covering these coordinates.
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Keep attribution and offer the databases under the same terms.
   Relief: USGS 3DEP N38W123, US public domain. Approximate heights.
-- From the regional root with World dev.65 and approved inputs:
+- From the regional root with World dev.69 and approved inputs:
   `alaya-world --workspace . assemble bernal-ridge "$inputs" "$new"`.
   Keep the frame and all four pack identities together.
 
 Local verification: direct assembly matched sector rejoin. Desktop GPU
-Solo verified the climb, map/Back and all eleven nodes of the mapped bend.
-No registration, device qualification, Live grant or publication.
+Solo verified all five arrivals. The three studio drawings preserve
+grade, walking clearance and fixture contacts. Earlier checks covered
+the climb, map/Back and all eleven nodes of the mapped bend. No
+registration, device qualification, Live grant or publication.
