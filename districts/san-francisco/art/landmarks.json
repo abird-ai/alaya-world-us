@@ -65,7 +65,7 @@
     }
   },
   {
-    "palette":"frontage","localHeight":30,
+    "palette":"frontage",
     "model": {
       "id":"peace-tiers","foot":{"x":887.2,"z":-1672.74,"count":48},"center":{"x":893.75,"z":-1672.75},
       "parts": [

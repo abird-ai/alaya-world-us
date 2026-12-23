@@ -44,8 +44,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   edges, Pacific swell, northern survey cuts and distant parks. Grade rows
   are x, z (metres), elevation (decimetres) on that grid.
 - [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
-  (ODbL above). Match 24 directed walls here and seven in the
-  [Steiner survey](peninsula/steiner.json), including original heights.
+  (ODbL above). Match 12 crossing walls here, 12 [skyline walls](art/skyline-walls.json)
+  and seven [Steiner walls](peninsula/steiner.json), including original heights.
   Keep 32 whole ways in sidewalk, plaza, vista and toll order,
   including the unused end of the vista way. Pair the
   eight split and merge runs by booth. Check junctions before splicing.
@@ -122,8 +122,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   Keep flag stripe order and the sizes of the pastel and awning sets.
 - Use `art.facades` for the rotated box tiers and stepped oval arena.
   Check full widths, level joins and the mapped building way.
-- `peninsula.skyline`: eight profiles and four [mapped buildings](art/landmarks.json)
-  share the Structure reader. Keep the compiled models in `downtown`.
+- [Skyline](art/skyline.json) (`art.landmarks`): eight profiles and
+  four [mapped buildings](art/landmarks.json) share the Structure
+  reader. Keep the compiled models and paints resident in `downtown`.
   Check all 12 directed SGC2 rings, seven way IDs and original heights.
   The twin spires, island light, ballpark and five-tier pagoda use
   `art.palettes.frontage`; the earlier profiles use `art.palettes.skyline`.
@@ -131,6 +132,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   and derived positions follow the ODbL notice above.
   - Ballpark: longer edges have a ground arcade. Place one light bank
     every sixth vertex; nine columns by three lamps, always facing 0.7 rad.
+  - City Hall: 30 m in SGC2, 95 m locally and on the horizon. Keep
+    both the hall and the radio mast whole at the local window edge.
+  - Ferry clock: 15 m in SGC2, 78 m locally.
   - Pagoda: keep source height zero and the 30 m local override separate.
     Never promote the local height into the distant skyline.
   - These are exterior drawings, not entrances or walkable roofs.
@@ -149,7 +153,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.79)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.80)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -211,7 +215,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.79 and the matching portable Solo host:
+Use World dev.80 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -223,7 +227,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.79 CLI from outside the proposed checkout:
+Run the trusted World dev.80 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

@@ -24,6 +24,6 @@
   "visit": {"range":4800,"panorama":"open","waters":"none","trails":"follow","climate":{"cloud":[0.41,-0.09],"mist":[0.09,0.23],"warm":0.12,"evergreen":0}},
   "layout": "layout.json",
   "areas": {"slope":["layout.elevation"],"horizon":["art.horizon"],"flight":["art.details.kite"],"path":["layout.trails"],
-    "workshops":["art.walls","art.details.shell","art.details.gable","art.details.belt","art.details.dentils","art.details.studio"]},
-  "art": {"details":"details.json","walls":"walls.json","horizon":"horizon.json"}
+    "fold":["art.structures"],"workshops":["art.walls","art.details.shell","art.details.gable","art.details.belt","art.details.dentils","art.details.studio"]},
+  "art": {"landmarks":"landmarks.json","details":"details.json","walls":"walls.json","horizon":"horizon.json"}
 }

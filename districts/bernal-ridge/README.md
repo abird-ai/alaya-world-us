@@ -1,9 +1,9 @@
 # Bernal Ridge
 
 Local Solo study over Bernal Heights in San Francisco. The paper kites,
-studio fronts and graded rise are fictional, not observed features, a
-public walk or a claim about access. Do not select alongside another district
-covering these coordinates.
+studio fronts, print shop and graded rise are fictional, not observed
+features, a public walk or a claim about access. Do not select alongside
+another district covering these coordinates.
 
 - [City](city.json): `sf-streets-v1`, metres east/south. Plain streets with
   [Elevation 1](layout.json), not a bridge or waterfront selection.
@@ -21,6 +21,11 @@ covering these coordinates.
   row](../../library/painted-row/README.md) shell, gable, belt and
   dentils. Mount the eaves at 9 or 7 m above each foundation. No doors,
   walk surfaces or camera contacts added. Own all layers in `workshops`.
+- [Kite Press](landmarks.json): just downhill on Chapman Street, look
+  east from `/at/37.741874,-122.412883?heading=100`. Two folded kites
+  hang against the windows. Keep the six directed vertices and 6 m
+  source height from SGC2 (ODbL below). The resident `fold` area owns
+  this Structure. No crossing, entrance or extra camera box.
 - [Places](places.json): from `/ridge/rise`, face 200° and walk uphill
   about 65 m to the crest. `/ridge/crest` looks back at the flight;
   `/ridge/east` shows the hill in profile. From `/ridge/bend`, choose
@@ -32,13 +37,14 @@ covering these coordinates.
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Keep attribution and offer the databases under the same terms.
   Relief: USGS 3DEP N38W123, US public domain. Approximate heights.
-- From the regional root with World dev.79 and approved inputs:
+- From the regional root with World dev.80 and approved inputs:
   `alaya-world --workspace . assemble bernal-ridge "$inputs" "$new"`.
   Keep the frame and all four pack identities together.
 
 Local verification: direct assembly matched sector rejoin. Desktop GPU
-Solo verified all five arrivals. Horizon changes preserved grade and
-walking clearance at 38,201 distinct points. The repaint and rollback
-reopened offline. Earlier checks covered studio contacts, the climb,
-map/Back and all eleven nodes of the mapped bend. No registration,
-device qualification, Live grant or publication.
+Solo verified the press from three angles. Grade and walking clearance
+matched at 2,091 points. Earlier checks covered all five arrivals.
+Horizon changes preserved grade and walking clearance at 38,201 distinct
+points. The repaint and rollback reopened offline. Earlier checks covered
+studio contacts, the climb, map/Back and all eleven nodes of the mapped
+bend. No registration, device qualification, Live grant or publication.
