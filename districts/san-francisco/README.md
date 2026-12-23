@@ -79,7 +79,14 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   with a red shell. Keep the shell’s camera box, post contacts and
   visibility fixed when revising lettering, paint or crest parts.
   Both signs share the `signs` area, not a bridge assembly.
-- `districts` places the gate, street furniture and Lombard borders.
+- [Dragon Gate](art/gateways.json) and the [Grant lantern](art/details.json)
+  share the `chinatown` area. Four solid columns support three tiled
+  roofs. Leave the central opening clear on Grant Avenue. Nineteen
+  wires carry nine silk lanterns each. Local checks: all four posts
+  block walking; three paths through the arch stay open. Change paint
+  and lamp parts in place, not the contacts, roofs, stationing or
+  480 m visibility range.
+- `districts` places the street furniture and Lombard borders.
   `frontages.compound` selects the island masonry. `mass` controls distant
   silhouettes only. Way IDs, footprints and derived positions follow the
   ODbL notice above; boat formations and colors are illustrative.
@@ -122,7 +129,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.74)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.75)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -184,7 +191,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.74 and the matching portable Solo host:
+Use World dev.75 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -196,7 +203,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.74 CLI from outside the proposed checkout:
+Run the trusted World dev.75 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

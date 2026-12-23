@@ -6,6 +6,7 @@
     "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
       "art.palettes.skyline", "art.palettes.districts", "layout.peninsula.districts",
       "art.drawings.festival", "art.palettes.festival"],
+    "chinatown": ["art.gateways", "art.details.grant-lantern"],
     "signs": ["art.marquees", "art.details.ships-wheel"],
     "powell": ["art.stands", "art.details.powell-car"],
     "steiner": ["art.walls", "art.details.row-shell", "art.details.row-corner", "art.details.row-gable",
@@ -117,10 +118,10 @@
     "rows": "art/rows.json",
     "stands": "art/turnaround.json",
     "marquees": "art/marquees.json",
+    "gateways": "art/gateways.json",
     "palettes": {
       "festival": {
-        "jade":"#306454","stone":"#c5bcaa",
-        "column":"#a69878","wire":"#443d37","silk":"#ef4330","base":"#e1d4bf","statue":"#60917e","wing":"#477468",
+        "base":"#e1d4bf","statue":"#60917e","wing":"#477468",
         "leaf":"#547436","hedge":"#669242","rose":"#ebafc5","lilac":"#ac85d9"
       },
       "frontage": {
@@ -136,7 +137,7 @@
       },
       "headlands": {"roof":"#b6afa6"},
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
-      "districts": {"gold":"#f3bf51","vermillion":"#c83921","pine":"#23766d","white":"#fff2cf","rainbow":["#e84145","#f59d35","#ffdd43","#31975d","#4575ba","#854690"],"slate":"#59616a"},
+      "districts": {"white":"#fff2cf","rainbow":["#e84145","#f59d35","#ffdd43","#31975d","#4575ba","#854690"],"slate":"#59616a"},
       "skyline": {"ivory":"#f3e9d5","cream":"#e6cfad","bronze":"#579387","slate":"#50616c",
         "plinth":"#b9a890","stone":"#f3e9d5","wing":"#e8dfca","cap":"#f5f1e3","rib":"#c9c1ac"}
     },

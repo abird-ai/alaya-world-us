@@ -1,15 +1,5 @@
 {
   "festival": {
-    "flare": 0.76,
-    "rise": 1.62,
-    "eave": 0.106,
-    "ridge": 0.134,
-    "base": 0.53,
-    "column": 0.36,
-    "wire": 0.032,
-    "lift": 0.32,
-    "radius": 0.41,
-    "neck": 0.21,
     "step": 0.65,
     "shaft": 0.75,
     "bronze": 0.48,

@@ -1,4 +1,18 @@
 {
+  "grant-lantern": {
+    "place":"sf-chinatown",
+    "model":{
+      "schema":1, "bounds":[-0.41,-1.31,-0.41,0.41,0.24,0.41], "budget":28,
+      "slots":["cap","silk","gold"],
+      "parts":[
+        {"kind":"drum","a":[0,-1,0],"b":[0,-0.73,0],"radius":0.21,"top":0.41,"sides":8,"cap":false,"color":"cap"},
+        {"kind":"drum","a":[0,-0.73,0],"b":[0,-0.37,0],"radius":0.41,"top":0.41,"sides":8,"cap":false,"color":"silk"},
+        {"kind":"drum","a":[0,-0.37,0],"b":[0,-0.12,0],"radius":0.41,"top":0.21,"sides":8,"cap":false,"color":"cap"},
+        {"kind":"rod","a":[0,-1.27,0],"b":[0,-0.97,0],"radius":0.037,"color":"gold"},
+        {"kind":"rod","a":[0,-0.12,0],"b":[0,0.13,0],"radius":0.11,"color":"gold"}
+      ]
+    }
+  },
   "ships-wheel": {
     "place":"sf-fishermans-wharf",
     "model":{

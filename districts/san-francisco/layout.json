@@ -27,9 +27,7 @@
     },
     "districts": {
       "range":480,
-      "lanterns":{"count":19,"pitch":19,"start":7,"pairs":4,"spacing":1.21},
       "border":{"pitch":1.24,"offset":4.95,"clear":4.6,"margin":0.55,"tint":"#b05e48"},
-      "gate": {"focus":{"x":3031,"z":-2296},"center":{"x":3031.2,"z":-2296.33},"angle":-0.159},
       "column": {"center":{"x":2854,"z":-1993},"angle":0.26},
       "flags": {
         "focus": {"x":427,"z":830},

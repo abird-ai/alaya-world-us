@@ -1,0 +1,15 @@
+{
+  "schema":1,
+  "sites":[{
+    "focus":{"x":3031,"z":-2296},"center":{"x":3031.2,"z":-2296.33},"angle":-0.159,"range":480,
+    "post":3.92,"base":0.53,"column":0.36,"beam":9.5,
+    "roof":{"half":5.36,"flare":0.76,"rise":1.62,"eave":0.106,"ridge":0.134},
+    "wings":{"post":7.4,"offset":5.83,"half":2.45,"beam":5.6,"width":4.15},
+    "paint":{"tile":"#306454","ridge":"#23766d","beam":"#c83921","trim":"#f3bf51","stone":"#c5bcaa","column":"#a69878"},
+    "lanterns":{
+      "count":19,"pitch":19,"start":7,"pairs":4,"spacing":1.21,"lift":0.32,
+      "half":6,"height":6.4,"sag":1.6,"wire":0.032,"color":"#443d37",
+      "model":"grant-lantern","paint":{"cap":"#c83921","silk":"#ef4330","gold":"#f3bf51"}
+    }
+  }]
+}
