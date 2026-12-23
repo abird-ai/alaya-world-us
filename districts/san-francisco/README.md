@@ -42,6 +42,15 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   replacement. Keep 33 whole ways in sidewalk, plaza, vista, toll and
   Lombard order, including the unused end of the vista way. Pair the
   eight split and merge runs by booth. Check junctions before splicing.
+- `span.connection`: south and north list whole ways going out from
+  each portal. A negative ID reverses the survey. Stop after the first
+  segment of the last vista way. Pair toll split and merge IDs per lane;
+  do not also supply unsigned approaches or a second lane inventory.
+  `extent`: half-width/depth about the span centre. `labels`: plaza,
+  vista and trail radii. `plaza`: replacement margin, canopy and overlook
+  ranges. `clear`: toll, approach depth and row setbacks. All in metres.
+  Keep `mass.sky` (base range, gain per metre of height, limit) separate
+  from nearby walls and contact.
 - `span` follows the Golden Gate east sidewalk. Match each portal node
   and its rail to the approach. `groups.gateDeck` covers the other deck
   ways, not pedestrian access. Keep the toll replacements separate from
