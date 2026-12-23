@@ -13,3 +13,6 @@ fictional additions separately. A model's artistic fidelity and confidence in
 its factual reconstruction are distinct.
 
 [San Francisco](san-francisco/README.md) owns the initial citywide street and elevation selection.
+
+[Cypress Gallery](cypress-gallery/README.md) is a fictional walk-in hall
+and roof lift on the San Francisco street grid. Local study only.
