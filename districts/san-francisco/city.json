@@ -6,8 +6,8 @@
       "art.drawings.victorians", "art.palettes.victorians", "art.drawings.cableCar", "art.palettes.cableCar"],
     "golden-gate": ["art.suspension", "layout.peninsula.span", "art.palettes.gatePlaza",
       "art.drawings.viaduct", "art.drawings.toll", "art.palettes.toll"],
-    "waterfront": ["layout.peninsula.bay", "layout.peninsula.harbor", "art.palettes.wharf",
-      "art.drawings.flotilla", "art.palettes.flotilla"]
+    "waterfront": ["layout.peninsula.bay", "art.details.fishing-boat", "art.details.bay-sloop",
+      "art.details.lion-raft"]
   },
   "visit": {
     "range": 8600,
@@ -127,23 +127,12 @@
         "glass":"#31535d","door":"#487184","paving":"#c1b49a","stone":"#938275","trim":"#d5cab1",
         "joint":"#73685c","viewer":"#386359"
       },
-      "flotilla": {
-        "fur":"#7a543c","coat":"#654639"
-      },
-      "headlands": {
-        "hill":"#849157","park":"#6d8b54","slope":"#9eac81","roof":"#b6afa6","dune":"#c6af8b",
-        "bank":"#928670","ground":"#b4b49b","water":"#588d96","grass":"#829e5f","beach":"#ddc79d",
-        "marin":"#96a36b"
-      },
-      "ocean": {
-        "sea":"#417f92"
-      },
+      "headlands": {"roof":"#b6afa6"},
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
       "districts": {"gold":"#f3bf51","vermillion":"#c83921","pine":"#23766d","white":"#fff2cf","rainbow":["#e84145","#f59d35","#ffdd43","#31975d","#4575ba","#854690"],"slate":"#59616a"},
       "frontage": {"pastels":["#e8b78e","#c1cbda","#e9af9f","#8bbaaf","#d5c1db","#eacb8c","#94bcd1","#f5dfc0"],"trim":"#fff6dc","slate":"#525763","awnings":["#267d7d","#e9ae37","#be4831","#505975","#3e8659","#b63d67"]},
       "skyline": {"ivory":"#f3e9d5","cream":"#e6cfad","bronze":"#579387","slate":"#50616c",
-        "plinth":"#b9a890","stone":"#f3e9d5","wing":"#e8dfca","cap":"#f5f1e3","rib":"#c9c1ac"},
-      "wharf": {"cream":"#f2eed7","navy":"#164c61","red":"#cf402c","oak":"#906044"}
+        "plinth":"#b9a890","stone":"#f3e9d5","wing":"#e8dfca","cap":"#f5f1e3","rib":"#c9c1ac"}
     },
     "facades": [
       {"way":28695389,"center":{"x":-2340,"z":20},"tiers":[

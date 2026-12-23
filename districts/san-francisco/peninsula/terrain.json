@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "grid": {"west":-8000,"north":-7600,"pitch":20,"columns":891,"rows":741},
+  "grade": [[-3220,-4240,528],[-3580,-6920,741],[-3560,-6920,744]],
+  "ocean": {"west":-4350,"east":-3200},
+  "paint": {"land":11842715,"water":5803414,"park":8560223,"bank":9602672,"sea":4292498},
+  "shore": {
+    "schema": 1, "range": 1100, "cut": 0.04, "drop": 0.4,
+    "slope": 10398849, "sand": 14534557, "dune": 13021067,
+    "beaches": [
+      {"north":-920,"south":5350,"origin":{"x":-6275,"z":0},"slope":0.094,"side":"west"},
+      {"north":-3150,"south":-2370,"origin":{"x":-3750,"z":-2810},"slope":-0.44,"side":"west"}
+    ],
+    "shades": [
+      {"west":-40000,"east":-1200,"north":-600,"south":600,"color":7179092},
+      {"west":-40000,"north":-40000,"east":-1400,"south":-2100,"color":7179092}
+    ],
+    "fill": {
+      "corner": {"x":-3300,"z":-6200}, "landTo": -3280,
+      "limits": [{"x":-3700,"z":-6243.91},{"x":-3367.13,"z":-6993}],
+      "seam": 0.12, "color": 8687959, "green": 9872235
+    }
+  }
+}

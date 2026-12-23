@@ -13,23 +13,7 @@
   "peninsula": {
     "survey": "peninsula/survey.json",
     "mass": {"sky":[1300,47,7900],"cell":60,"half":12,"growth":2.8,"cap":25,"high":46,"low":9,"min":550,"facade":1350,"middle":2800,"far":5300,"land":6200},
-    "terrain": {
-      "grid": {"west":-8000,"north":-7600,"pitch":20,"columns":891,"rows":741},
-      "grade": [[-3220,-4240,528],[-3580,-6920,741],[-3560,-6920,744]],
-      "ocean": {"west":-4350,"east":-3200},
-      "beaches": [
-        {"north":-920,"south":5350,"origin":{"x":-6275,"z":0},"slope":0.094},
-        {"north":-3150,"south":-2370,"origin":{"x":-3750,"z":-2810},"slope":-0.44}
-      ],
-      "headlands": {
-        "corner": {"x":-3300,"z":-6200},
-        "landTo": -3280,
-        "west": {"x":-3700,"z":-6243.91},
-        "east": {"x":-3367.13,"z":-6993}
-      },
-      "park": {"east":-1200,"north":-600,"south":600},
-      "presidio": {"x":-1400,"z":-2100}
-    },
+    "terrain": "peninsula/terrain.json",
     "span": "peninsula/golden-gate.json",
     "bay": {
       "start": {"x":4369.7,"z":-1831.3},
@@ -39,42 +23,6 @@
       "halfRun":700, "halfMain":352, "pitch":20, "width":32,
       "decks":[59,68], "braces":[10,32,54,88,110,132],
       "cable":{"low":78,"high":156,"end":72,"power":1.48}
-    },
-    "harbor": {
-      "range":1550,
-      "fleets": [
-        {
-          "sail": false,
-          "count": 4,
-          "turn": 0,
-          "rows": [
-            {"start":{"x":1971,"z":-4305},"step":{"x":8,"z":0},"angle":0.05,"colors":["#cf402c","#164c61"]},
-            {"start":{"x":2673,"z":-4415},"step":{"x":8,"z":2},"angle":-0.24,"colors":["#164c61","#cf402c"]},
-            {"start":{"x":2578,"z":-4466},"step":{"x":-7,"z":0},"angle":0.22,"colors":["#164c61"]}
-          ]
-        },
-        {
-          "sail": true,
-          "count": 14,
-          "turn": 0.42,
-          "rows": [
-            {
-              "start": {"x":-2816,"z":-4755},
-              "step": {"x":313,"z":0},
-              "angle": 0.24,
-              "colors": ["#cf402c","#f2eed7","#f2eed7"],
-              "sway": {"amplitude":-126,"frequency":24}
-            },
-            {
-              "start": {"x":4496,"z":-3104},
-              "step": {"x":92,"z":-65},
-              "angle": 0.19,
-              "colors": ["#f2eed7","#164c61","#164c61"]
-            }
-          ]
-        }
-      ],
-      "floats": {"range":480,"sway":4,"width":8,"depth":5,"start":{"x":2549,"z":-4361},"interval":10,"count":5,"angle":0.1}
     },
     "districts": {
       "range":480,

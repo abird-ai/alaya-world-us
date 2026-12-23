@@ -40,7 +40,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `scene: relief`: `peninsula.span.place` selects the deck caption.
   `span.traffic` selects three scenic lanes per direction and the
   visibility margins. Keep the grade and public walk separate.
-- [Layout](layout.json): `peninsula.terrain` binds the relief grid, beach
+- [Coastal survey](peninsula/terrain.json): `peninsula.terrain` binds the relief grid, beach
   edges, Pacific swell, northern survey cuts and distant parks. Grade rows
   are x, z (metres), elevation (decimetres) on that grid.
 - [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
@@ -67,8 +67,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `bay` places the scenic Bay Bridge. Half-runs meet at the anchorage;
   keep both deck levels below the cable and repeat trusses at a pitch
   that divides the deck and each half-run. No new walkable connection.
-- `districts` and `harbor` place signs, street furniture, boats, floats
-  and planting limits. `frontages` selects the shopping streets and the
+- `districts` places signs, street furniture and planting limits. `frontages` selects the shopping streets and the
   seven Steiner houses in north-to-south order. The Z corridor follows
   Mission (murals), the X corridor Haight (solid awnings). `mass` controls
   distant silhouettes only. Way IDs, footprints and derived positions
@@ -96,7 +95,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.67)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.68)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -128,6 +127,18 @@ walk deck still owns height, width and landings: reducing visible detail
 does not change clearance. The suspension design binds to the survey
 from city → art. Seasonal haze and the local playlist live under city → visit.
 
+## Shore and harbor
+
+- [Elevation 1](peninsula/terrain.json): the survey finish excludes trees
+  from Ocean and Baker beaches, shades the slopes and closes the Marin
+  crop. Do not use a finish to change elevation or access.
+- [Detail 3](art/details.json): 12 fishing boats, 28 sloops and five
+  sea-lion rafts. Each mount owns a fixed height, bearing, paint and
+  draw order. Only model parts are independently editable. Keep the
+  three whole models in the waterfront area. No new physical contacts.
+- The profiles and placements adapt the MIT Ālaya peninsula drawings.
+  The bridge, east walk and toll survey do not supply these models.
+
 ## Edit a mounted model
 
 [Local details](art/details.json) contains our original highway lantern, toll
@@ -138,7 +149,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.67 and the matching portable Solo host:
+Use World dev.68 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -150,7 +161,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.67 CLI from outside the proposed checkout:
+Run the trusted World dev.68 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
