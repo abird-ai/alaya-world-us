@@ -2,5 +2,6 @@
   {"id":"bernal-ridge","name":"Bernal Ridge","path":"","entry":"ridge-crest","icon":"leaf"},
   {"id":"ridge-crest","name":"Wind at the crest","path":"/crest","start":{"view":{"lat":37.743033,"lon":-122.414624},"heading":20},"camera":{"pitch":0.08,"lift":0.28,"distance":6},"icon":"landmark","caption":"Three paper kites over Bernal Heights"},
   {"id":"ridge-rise","name":"North slope","path":"/rise","start":{"view":{"lat":37.74358333,"lon":-122.41437162},"heading":200},"camera":{"pitch":-0.25,"lift":0.3,"distance":6},"icon":"leaf","caption":"Walk uphill beneath the tails"},
+  {"id":"ridge-bend","name":"Kite bend","path":"/bend","start":{"view":{"lat":37.74356378,"lon":-122.41448627},"heading":111},"camera":{"pitch":0.08,"lift":0.35,"distance":6},"icon":"leaf","caption":"Follow the bend below the kites"},
   {"id":"ridge-east","name":"Eastward bend","path":"/east","start":{"view":{"lat":37.74318919,"lon":-122.41323496},"heading":267},"camera":{"pitch":-0.12,"lift":0.45,"distance":6},"icon":"leaf","caption":"Look west to the hilltop"}
 ]

@@ -3,6 +3,12 @@
   "frame": "sf-streets-v1",
   "ways": {},
   "groups": {},
+  "trails": {
+    "walk": {
+      "center": {"x":2276,"z":2967}, "range": 90, "closed": false,
+      "paths": [[1018440898,1018440900]], "ends": {"from":173490,"to":73789}, "offsets": []
+    }
+  },
   "elevation": {
     "schema": 1,
     "grid": {"west":-8000,"north":-7600,"pitch":20,"columns":891,"rows":741},

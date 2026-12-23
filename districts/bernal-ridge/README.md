@@ -12,17 +12,19 @@ covering these coordinates.
   from that grid. Keep both tails clear of the hill. No physical contacts.
 - [Places](places.json): from `/ridge/rise`, face 200° and walk uphill
   about 65 m to the crest. `/ridge/crest` looks back at the flight;
-  `/ridge/east` shows the hill in profile.
+  `/ridge/east` shows the hill in profile. From `/ridge/bend`, choose
+  **Wander** to follow ways 1018440898 and 1018440900 over the slope
+  (pack nodes 173490 → 173509 → 73789). No change to physical access.
 - Original drawing, composition and text: Ālaya contributors, MIT.
   [Survey sources, dates and terms](../san-francisco/README.md): streets,
   context, detail and derived geography © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Keep attribution and offer the databases under the same terms.
   Relief: USGS 3DEP N38W123, US public domain. Approximate heights.
-- From the regional root with World dev.64 and approved inputs:
+- From the regional root with World dev.65 and approved inputs:
   `alaya-world --workspace . assemble bernal-ridge "$inputs" "$new"`.
   Keep the frame and all four pack identities together.
 
 Local verification: direct assembly matched sector rejoin. Desktop GPU
-Solo verified all starts, the continuous climb and three map/Back cycles.
+Solo verified the climb, map/Back and all eleven nodes of the mapped bend.
 No registration, device qualification, Live grant or publication.
