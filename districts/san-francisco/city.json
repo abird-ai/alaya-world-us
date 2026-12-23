@@ -16,7 +16,8 @@
       "art.details.row-belt", "art.details.row-bay", "art.details.row-dentils", "art.details.row-turret"],
     "golden-gate": ["art.suspension", "layout.peninsula.span", "art.palettes.gatePlaza",
       "art.drawings.viaduct", "art.drawings.toll", "art.palettes.toll"],
-    "waterfront": ["layout.peninsula.bay", "art.details.fishing-boat", "art.details.bay-sloop",
+    "bay-bridge": ["art.scenic"],
+    "waterfront": ["art.details.fishing-boat", "art.details.bay-sloop",
       "art.details.lion-raft"]
   },
   "visit": {
@@ -153,12 +154,12 @@
          "widthStep":-2,"depthStep":-2,"material":"glass","color":"#f2eee7"}
       ]}
     ],
+    "scenic": "art/bay-bridge.json",
     "suspension": {
       "oxide": "#992e1d",
       "orange": "#e95a32",
       "red": "#c84021",
       "shadow": "#70291e",
-      "steel": "#677780",
       "shaft": [
         [12,61,5,8],
         [61,141,2.95,5.35],

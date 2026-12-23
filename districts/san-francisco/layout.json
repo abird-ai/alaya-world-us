@@ -4,7 +4,6 @@
   "ways": {},
   "borders": "borders.json",
   "groups": {
-    "bayBridge": [8921938,661905446,23874736],
     "highway": [26968360,867886311,1560010118,717919507,255330055],
     "gateDeck": [
       368049578,537838948,595194543,1321812310,1557712986,1557712987,1560010146,1560010147,
@@ -16,15 +15,6 @@
     "survey": "peninsula/survey.json",
     "terrain": "peninsula/terrain.json",
     "span": "peninsula/golden-gate.json",
-    "bay": {
-      "start": {"x":4369.7,"z":-1831.3},
-      "end": {"x":6405.65,"z":-4226.69},
-      "length": 3140,
-      "anchor": 1500, "visibility":6900,
-      "halfRun":700, "halfMain":352, "pitch":20, "width":32,
-      "decks":[59,68], "braces":[10,32,54,88,110,132],
-      "cable":{"low":78,"high":156,"end":72,"power":1.48}
-    },
     "districts": {"range":480}
   }
 }

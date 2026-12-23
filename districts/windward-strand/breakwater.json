@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "steel": "#bd6844",
+  "terminus": {
+    "id":"beacon","center":{"x":0,"z":0},
+    "parts":[
+      {"kind":"box","center":{"x":0,"z":0},"width":40,"depth":47,"angle":0,"lo":-4,"hi":8,"color":8092529},
+      {"kind":"box","center":{"x":0,"z":0},"width":34,"depth":40,"angle":0,"lo":8,"hi":30,"color":14141344},
+      {"kind":"box","center":{"x":0,"z":0},"width":37,"depth":43,"angle":0,"lo":30,"hi":33,"color":3765618},
+      {"kind":"box","center":{"x":0,"z":0},"width":29,"depth":38,"angle":0,"lo":33,"hi":46,"color":14141344},
+      {"kind":"box","center":{"x":0,"z":0},"width":32,"depth":40,"angle":0,"lo":46,"hi":48,"color":11813930},
+      {"kind":"box","center":{"x":0,"z":0},"width":19,"depth":24,"angle":0,"lo":48,"hi":56,"color":16768894},
+      {"kind":"box","center":{"x":0,"z":0},"width":23,"depth":28,"angle":0,"lo":56,"hi":58,"color":3765618},
+      {"kind":"box","center":{"x":0,"z":0},"width":14,"depth":17,"angle":0,"lo":58,"hi":61,"color":3235169}
+    ]
+  },
+  "twin": {
+    "start": {"x":-7310,"z":-1490},
+    "end": {"x":-7310,"z":1310},
+    "length": 2800,
+    "anchor": 1400, "visibility":2400,
+    "halfRun":700, "halfMain":350, "pitch":25, "width":20,
+    "decks":[32,41], "braces":[8,30,55,77,99],
+    "cable":{"low":53,"high":125,"end":45,"power":1.6}
+  }
+}
