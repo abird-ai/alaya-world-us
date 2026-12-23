@@ -1,0 +1,107 @@
+[
+  {
+    "palette":"frontage","way":29902626,
+    "model": {
+      "id":"twin-spires","foot":{"x":2594.58,"z":-3526.6,"count":10},"center":{"x":2619,"z":-3507},
+      "parts": [
+        {"kind":"box","center":{"x":2619,"z":-3507},"width":42,"depth":43,"angle":-0.158,"lo":-1,"hi":21,"color":"trim","finish":"classic","rows":4},
+        {"kind":"box","center":{"x":2606.0314787031343,"z":-3486.7067140321547},"width":8,"depth":8,"angle":-0.158,"lo":-1,"hi":35,"color":"trim","finish":"arcade","rows":6},
+        {"kind":"box","center":{"x":2606.0314787031343,"z":-3486.7067140321547},"width":9,"depth":9,"angle":-0.158,"lo":22,"hi":22.82,"color":"ledge"},
+        {"kind":"box","center":{"x":2606.0314787031343,"z":-3486.7067140321547},"width":9,"depth":9,"angle":-0.158,"lo":29,"hi":29.82,"color":"ledge"},
+        {"kind":"box","center":{"x":2606.0314787031343,"z":-3486.7067140321547},"width":9,"depth":9,"angle":-0.158,"lo":35,"hi":35.82,"color":"ledge"},
+        {"kind":"loft","base":{"center":{"x":2606.0314787031343,"z":-3486.7067140321547},"radius":5,"sides":8},"top":{"center":{"x":2606.0314787031343,"z":-3486.7067140321547},"radius":0.14,"sides":8},"lo":35,"hi":55,"color":"spire"},
+        {"kind":"rod","a":{"x":2606.0314787031343,"z":-3486.7067140321547,"y":54},"b":{"x":2606.0314787031343,"z":-3486.7067140321547,"y":58},"radius":0.18,"color":"cross"},
+        {"kind":"box","center":{"x":2637.632884947055,"z":-3491.7417039434345},"width":8,"depth":8,"angle":-0.158,"lo":-1,"hi":35,"color":"trim","finish":"arcade","rows":6},
+        {"kind":"box","center":{"x":2637.632884947055,"z":-3491.7417039434345},"width":9,"depth":9,"angle":-0.158,"lo":22,"hi":22.82,"color":"ledge"},
+        {"kind":"box","center":{"x":2637.632884947055,"z":-3491.7417039434345},"width":9,"depth":9,"angle":-0.158,"lo":29,"hi":29.82,"color":"ledge"},
+        {"kind":"box","center":{"x":2637.632884947055,"z":-3491.7417039434345},"width":9,"depth":9,"angle":-0.158,"lo":35,"hi":35.82,"color":"ledge"},
+        {"kind":"loft","base":{"center":{"x":2637.632884947055,"z":-3491.7417039434345},"radius":5,"sides":8},"top":{"center":{"x":2637.632884947055,"z":-3491.7417039434345},"radius":0.14,"sides":8},"lo":35,"hi":55,"color":"spire"},
+        {"kind":"rod","a":{"x":2637.632884947055,"z":-3491.7417039434345,"y":54},"b":{"x":2637.632884947055,"z":-3491.7417039434345,"y":58},"radius":0.18,"color":"cross"},
+        {"kind":"face","a":{"x":2610.6110282225345,"z":-3483.3859119905746},"b":{"x":2634.312082905475,"z":-3487.1621544240343},"lo":-0.45,"hi":13,"color":"trim","finish":"arcade","bays":3},
+        {"kind":"dome","center":{"x":2619,"z":-3507},"radius":9,"lo":21,"hi":32,"color":"slate","ribs":"trim"}
+      ]
+    }
+  },
+  {
+    "palette":"frontage",
+    "model": {
+      "id":"gallery-light","foot":{"x":1557.72,"z":-6243.97,"count":19},"center":{"x":1559.8,"z":-6244.2},
+      "parts": [
+        {"kind":"loft","base":{"scale":1},"top":{"center":{"x":1559.8,"z":-6244.2},"radius":1.56,"sides":19},"lo":-0.53,"hi":22,"color":"trim"},
+        {"kind":"loft","base":{"center":{"x":1559.8,"z":-6244.2},"radius":2.44,"sides":24},"lo":21.4,"hi":22.14,"color":"slate","lid":"slate"},
+        {"kind":"loft","base":{"center":{"x":1559.8,"z":-6244.2},"radius":1.55,"sides":24},"lo":22,"hi":25,"color":"glass","lid":"glass","finish":"glass","rows":1},
+        {"kind":"dome","center":{"x":1559.8,"z":-6244.2},"radius":1.91,"lo":25,"hi":26.5,"color":"slate","ribs":"slate"},
+        {"kind":"rod","a":{"x":1559.8,"z":-6244.2,"y":26},"b":{"x":1559.8,"z":-6244.2,"y":28},"radius":0.085,"color":"slate"}
+      ]
+    }
+  },
+  {
+    "palette":"frontage",
+    "perimeter": {
+      "base": -0.16,
+      "profiles": [
+        {"above":16,"courses":[{"top":6,"color":"arcade","finish":"arcade","pitch":5,"rows":1},{"top":22.8,"color":"brick","finish":"classic","pitch":2.2,"rows":4}]},
+        {"above":0,"courses":[{"top":22.8,"color":"brick","finish":"classic","pitch":2.2,"rows":5}]}
+      ],
+      "station": {
+        "every": 6, "angle": 0.7,
+        "model": {
+          "bounds": [-5.5,21,-1.1,5.5,48,1.1], "budget": 61,
+          "slots": ["mast","lamp","trim"],
+          "parts": [
+            {"kind":"rod","a":[0,22,0],"b":[0,46,0],"radius":0.56,"color":"mast"},
+            {"kind":"box","a":[-5.5,44,-0.5],"b":[5.5,48,0.5],"color":"lamp"},
+            {"count":9,"step":[1,0,0],"members":[{"kind":"rod","a":[-4,45,-0.61],"b":[-4,45,0.61],"radius":0.39,"color":"trim"},{"kind":"rod","a":[-4,46,-0.61],"b":[-4,46,0.61],"radius":0.39,"color":"trim"},{"kind":"rod","a":[-4,47,-0.61],"b":[-4,47,0.61],"radius":0.39,"color":"trim"}]}
+          ]
+        }
+      }
+    },
+    "model": {
+      "id":"ballpark","foot":{"x":4300.96,"z":-868.46,"count":42},"center":{"x":4448.5,"z":-945},
+      "parts": [
+        {"kind":"slab","base":{"scale":1},"y":23,"color":"brick"},
+        {"kind":"edge","base":{"scale":1},"y":24,"depth":1.2,"color":"wood"}
+      ]
+    }
+  },
+  {
+    "palette":"frontage","localHeight":30,
+    "model": {
+      "id":"peace-tiers","foot":{"x":887.2,"z":-1672.74,"count":48},"center":{"x":893.75,"z":-1672.75},
+      "parts": [
+        {"kind":"loft","base":{"scale":1},"lo":-0.64,"hi":0.52,"color":"base","lid":"base"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":1.07,"sides":24},"lo":0.4,"hi":24,"color":"trim","lid":"trim"},
+        {"kind":"rod","a":{"x":896.09,"z":-1672.75,"y":0.45},"b":{"x":896.09,"z":-1672.75,"y":4.51},"radius":0.24,"color":"trim"},
+        {"kind":"rod","a":{"x":894.4730997668373,"z":-1670.5245277518693,"y":0.45},"b":{"x":894.4730997668373,"z":-1670.5245277518693,"y":4.51},"radius":0.24,"color":"trim"},
+        {"kind":"rod","a":{"x":891.8569002331626,"z":-1671.3745825096355,"y":0.45},"b":{"x":891.8569002331626,"z":-1671.3745825096355,"y":4.51},"radius":0.24,"color":"trim"},
+        {"kind":"rod","a":{"x":891.8569002331626,"z":-1674.1254174903645,"y":0.45},"b":{"x":891.8569002331626,"z":-1674.1254174903645,"y":4.51},"radius":0.24,"color":"trim"},
+        {"kind":"rod","a":{"x":894.4730997668373,"z":-1674.9754722481307,"y":0.45},"b":{"x":894.4730997668373,"z":-1674.9754722481307,"y":4.51},"radius":0.24,"color":"trim"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":1.664,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":6.4,"sides":40},"lo":3.25,"hi":4.6,"color":"soffit"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":6.4,"sides":40},"lo":4.6,"hi":4.93,"color":"trim","lid":"trim"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":6.4,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":1.46,"sides":40},"lo":4.92,"hi":5.79,"color":"slate"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":1.4768,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":5.68,"sides":40},"lo":7.13,"hi":8.48,"color":"soffit"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":5.68,"sides":40},"lo":8.48,"hi":8.81,"color":"trim","lid":"trim"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":5.68,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":1.46,"sides":40},"lo":8.8,"hi":9.67,"color":"slate"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":1.2896,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":4.96,"sides":40},"lo":11.01,"hi":12.36,"color":"soffit"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":4.96,"sides":40},"lo":12.36,"hi":12.69,"color":"trim","lid":"trim"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":4.96,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":1.46,"sides":40},"lo":12.68,"hi":13.55,"color":"slate"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":1.1024,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":4.24,"sides":40},"lo":14.89,"hi":16.24,"color":"soffit"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":4.24,"sides":40},"lo":16.24,"hi":16.57,"color":"trim","lid":"trim"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":4.24,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":1.46,"sides":40},"lo":16.56,"hi":17.43,"color":"slate"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.9152,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":3.52,"sides":40},"lo":18.77,"hi":20.12,"color":"soffit"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":3.52,"sides":40},"lo":20.12,"hi":20.45,"color":"trim","lid":"trim"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":3.52,"sides":40},"top":{"center":{"x":893.75,"z":-1672.75},"radius":1.46,"sides":40},"lo":20.44,"hi":21.31,"color":"slate"},
+        {"kind":"rod","a":{"x":893.75,"z":-1672.75,"y":23},"b":{"x":893.75,"z":-1672.75,"y":30},"radius":0.15,"color":"slate"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.83,"sides":24},"lo":23,"hi":23.25,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.77,"sides":24},"lo":23.56,"hi":23.81,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.71,"sides":24},"lo":24.12,"hi":24.37,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.65,"sides":24},"lo":24.68,"hi":24.93,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.59,"sides":24},"lo":25.24,"hi":25.49,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.53,"sides":24},"lo":25.8,"hi":26.05,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.47,"sides":24},"lo":26.36,"hi":26.61,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.41,"sides":24},"lo":26.92,"hi":27.17,"color":"ring","lid":"ring"},
+        {"kind":"loft","base":{"center":{"x":893.75,"z":-1672.75},"radius":0.35,"sides":24},"lo":27.48,"hi":27.73,"color":"ring","lid":"ring"}
+      ]
+    }
+  }
+]

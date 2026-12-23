@@ -2,9 +2,9 @@
   "schema": 1,
   "areas": {
     "rows": ["art.rows"],
-    "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.palettes.frontage",
+    "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
       "art.palettes.skyline", "art.palettes.districts", "layout.peninsula.districts",
-      "art.drawings.victorians", "art.palettes.victorians", "art.drawings.cableCar", "art.palettes.cableCar"],
+      "art.drawings.cableCar", "art.palettes.cableCar"],
     "steiner": ["art.walls", "art.details.row-shell", "art.details.row-corner", "art.details.row-gable",
       "art.details.row-belt", "art.details.row-bay", "art.details.row-dentils", "art.details.row-turret"],
     "golden-gate": ["art.suspension", "layout.peninsula.span", "art.palettes.gatePlaza",
@@ -120,7 +120,8 @@
         "enamel":"#ad3926","roof":"#392e26","base":"#e1d4bf","statue":"#60917e","wing":"#477468",
         "leaf":"#547436","hedge":"#669242","rose":"#ebafc5","lilac":"#ac85d9"
       },
-      "victorians": {
+      "frontage": {
+        "trim":"#fff6dc","slate":"#525763",
         "ledge":"#e2cfae","spire":"#8b9597","cross":"#caa265",
         "brick":"#c07753","wood":"#335649","arcade":"#da9368","mast":"#3d5e53","lamp":"#485b59",
         "glass":"#81afb8","stone":"#d1c5ac","base":"#c2b598","soffit":"#d2c6a7","ring":"#80604a"
@@ -133,7 +134,6 @@
       "headlands": {"roof":"#b6afa6"},
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
       "districts": {"gold":"#f3bf51","vermillion":"#c83921","pine":"#23766d","white":"#fff2cf","rainbow":["#e84145","#f59d35","#ffdd43","#31975d","#4575ba","#854690"],"slate":"#59616a"},
-      "frontage": {"trim":"#fff6dc","slate":"#525763"},
       "skyline": {"ivory":"#f3e9d5","cream":"#e6cfad","bronze":"#579387","slate":"#50616c",
         "plinth":"#b9a890","stone":"#f3e9d5","wing":"#e8dfca","cap":"#f5f1e3","rib":"#c9c1ac"}
     },

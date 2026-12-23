@@ -79,18 +79,23 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   paint in place, not the selected uses or widths.
 - `city.json → art.lettering.shops`: five illustrative storefront names
   in boutique, salon, cafe, books and gallery order. Edit in place.
-- Edit `city.json → art.palettes` for the toll plaza, districts, storefronts,
-  skyline and wharf. Use `#RRGGBB` values; keep the size and order of the
-  rainbow, pastel and awning sets.
+- Edit `city.json → art.palettes` for the toll plaza, districts and skyline;
+  use [street rows](art/rows.json) for shop fronts. Use `#RRGGBB` values.
+  Keep the size and order of the rainbow, pastel and awning sets.
 - Use `art.facades` for the rotated box tiers and stepped oval arena.
   Check full widths, level joins and the mapped building way.
-- `peninsula.skyline`: eight profiles compile to Structure 1. Check full
-  SGC2 rings and original heights, including the two sites without IDs.
-  Check the mast braces, Ferry Building bays and City Hall portico with
-  their heights. Pyramid paints belong in `art.palettes.skyline`.
-  Keep complete source profiles. World indexes shared points only when
-  the resulting mapped model is smaller.
-  These are exterior models, not access or walkable roofs.
+- `peninsula.skyline`: eight profiles and four [mapped buildings](art/landmarks.json)
+  share the Structure reader. Keep the compiled models in `downtown`.
+  Check all 12 directed SGC2 rings, seven way IDs and original heights.
+  The twin spires, island light, ballpark and five-tier pagoda use
+  `art.palettes.frontage`; the earlier profiles use `art.palettes.skyline`.
+  The drawings adapt the MIT Ālaya peninsula models. Survey coordinates
+  and derived positions follow the ODbL notice above.
+  - Ballpark: longer edges have a ground arcade. Place one light bank
+    every sixth vertex; nine columns by three lamps, always facing 0.7 rad.
+  - Pagoda: keep source height zero and the 30 m local override separate.
+    Never promote the local height into the distant skyline.
+  - These are exterior drawings, not entrances or walkable roofs.
 - [Places](places.json): city entrance via Ferry Building and 49 stops.
   Put alternate names in `search`, durable old URLs in `aliases`.
   Coordinates follow the street selection below. Preserve its ODbL terms.
@@ -100,7 +105,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.70)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.71)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -162,7 +167,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.70 and the matching portable Solo host:
+Use World dev.71 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -174,7 +179,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.70 CLI from outside the proposed checkout:
+Run the trusted World dev.71 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

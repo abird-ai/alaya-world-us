@@ -97,22 +97,5 @@
     "high": 1.07,
     "spacing": 2,
     "panel": 1.25
-  },
-  "victorians": {
-    "steeple": 16,
-    "spire": 55,
-    "cross": 58,
-    "stadium": 23,
-    "pole": 0.56,
-    "lamp": 0.39,
-    "gallery": 2.44,
-    "lantern": 1.55,
-    "cap": 1.91,
-    "column": 1.07,
-    "inset": 0.26,
-    "soffit": 1.35,
-    "ridge": 1.46,
-    "rings": 9,
-    "taper": 0.06
   }
 }
