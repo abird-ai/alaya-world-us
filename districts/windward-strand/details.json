@@ -1,4 +1,35 @@
 {
+  "wind-rose": {
+    "place": "strand-rose",
+    "model": {
+      "schema": 3, "bounds": [-10.2,3.6,-10.2,10.2,13,10.2], "budget": 480,
+      "slots": ["base","band","trim","copper","glass","handle"],
+      "parts": [
+        {"kind":"drum","a":[0,3.64,0],"b":[0,3.89,0],"radius":10.12,"top":10.12,"sides":24,"cap":true,"color":"band"},
+        {"kind":"drum","a":[0,3.89,0],"b":[0,4.03,0],"radius":10.2,"top":10.2,"sides":24,"cap":true,"color":"trim"},
+        {"kind":"drum","a":[0,4.03,0],"b":[0,4.72,0],"radius":9.69,"top":9.36,"sides":24,"cap":true,"color":"base"},
+        {"kind":"drum","a":[0,4.72,0],"b":[0,5.14,0],"radius":9.4,"top":9.4,"sides":24,"cap":true,"color":"band"},
+        {"kind":"drum","a":[0,5.14,0],"b":[0,7.65,0],"radius":9.44,"top":3.48,"sides":24,"cap":true,"color":"copper"},
+        {"kind":"drum","a":[0,7.65,0],"b":[0,7.94,0],"radius":3.62,"top":3.62,"sides":24,"cap":true,"color":"trim"},
+        {"kind":"drum","a":[0,7.94,0],"b":[0,9.72,0],"radius":2.74,"top":2.74,"sides":16,"cap":true,"finish":"crystal","color":"glass"},
+        {"kind":"drum","a":[0,9.72,0],"b":[0,9.98,0],"radius":3.31,"top":3.31,"sides":16,"cap":true,"color":"band"},
+        {"kind":"drum","a":[0,9.98,0],"b":[0,11.3,0],"radius":3.47,"top":0.42,"sides":16,"cap":true,"color":"copper"},
+        {"kind":"drum","a":[0,11.3,0],"b":[0,13,0],"radius":0.18,"top":0.045,"sides":8,"cap":true,"color":"handle"},
+        {"kind":"rod","a":[9.44,5.16,0],"b":[3.48,7.67,0],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[8.1753,5.16,4.72],"b":[3.0138,7.67,1.74],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[4.72,5.16,8.1753],"b":[1.74,7.67,3.0138],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[0,5.16,9.44],"b":[0,7.67,3.48],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[-4.72,5.16,8.1753],"b":[-1.74,7.67,3.0138],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[-8.1753,5.16,4.72],"b":[-3.0138,7.67,1.74],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[-9.44,5.16,0],"b":[-3.48,7.67,0],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[-8.1753,5.16,-4.72],"b":[-3.0138,7.67,-1.74],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[-4.72,5.16,-8.1753],"b":[-1.74,7.67,-3.0138],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[0,5.16,-9.44],"b":[0,7.67,-3.48],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[4.72,5.16,-8.1753],"b":[1.74,7.67,-3.0138],"radius":0.065,"color":"handle"},
+        {"kind":"rod","a":[8.1753,5.16,-4.72],"b":[3.0138,7.67,-1.74],"radius":0.065,"color":"handle"}
+      ]
+    }
+  },
   "brass-scope": {
     "place": "strand-north",
     "model": {

@@ -48,8 +48,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   on the selected grid. Keep it in the shared root, not the bridge area.
   The survey supplies no sidewalk or bridge access.
 - [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
-  (ODbL above). Match 12 crossing walls here, 12 [skyline walls](art/skyline-walls.json)
-  and seven [Steiner walls](peninsula/steiner.json), including original heights.
+  (ODbL above). Match 11 crossing walls here, the [café](art/round-house.json),
+  12 [skyline walls](art/skyline-walls.json) and seven
+  [Steiner walls](peninsula/steiner.json), including original heights.
   Keep 32 whole ways in sidewalk, plaza, vista and toll order,
   including the unused end of the vista way. Pair the
   eight split and merge runs by booth. Check junctions before splicing.
@@ -67,6 +68,12 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `art.suspension` in the city sets the leg offset, clearance, splice
   heights, brackets, cable profile and hangers. Keep the two tower
   bypasses unobstructed. Review clearance with the camera, not as paint.
+- [Round House Café](art/round-house.json): `round-house` pairs the
+  directed 34-point wall with the `round-house-eaves` Detail. Keep the
+  zero source height and 5.1 m local height. Check the sign and entry
+  from `/at/37.807824,-122.475862?heading=105`. Neither the door nor
+  the roof grants access. Omit the area, `art.rotundas` and the Detail
+  together to see the unmodified mapped building.
 - [Vista Point](art/vista.json): the `vista` area pairs a 15 m wall and
   two posts with the `vista-glasses` Detail. Check both viewers facing
   the span at `/at/37.832363,-122.480036?heading=194`. Keep the apron
@@ -188,7 +195,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   `/at/37.74356378,-122.41448627?heading=111`, check Map → City at
   1440 × 940 for both routes, then Back → Wander for the 11 surface
   nodes. No new access. Do not include Bernal Ridge as a second city.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.88)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.89)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -250,7 +257,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.88 and the matching portable Solo host:
+Use World dev.89 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -262,7 +269,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.88 CLI from outside the proposed checkout:
+Run the trusted World dev.89 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

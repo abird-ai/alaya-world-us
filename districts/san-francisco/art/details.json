@@ -190,13 +190,13 @@
   "round-house-eaves": {
     "place": "sf-golden-gate-bridge",
     "model": {
-      "bounds": [-10,3.6,-10,10,5.1,10], "budget": 432, "slots":["red","cream","oxide","metal"],
+      "bounds": [-10,3.6,-10,10,5.1,10], "budget": 432, "slots":["band","trim","base","metal"],
       "parts": [
-        {"kind":"drum", "a":[0,3.63,0], "b":[0,3.89,0], "radius":9.89, "top":9.89, "sides":36, "cap":true, "color":"red"},
-        {"kind":"drum", "a":[0,3.89,0], "b":[0,4.02,0], "radius":9.94, "top":9.94, "sides":36, "cap":true, "color":"cream"},
-        {"kind":"drum", "a":[0,4.02,0], "b":[0,4.48,0], "radius":9.65, "top":9.65, "sides":36, "cap":true, "color":"red"},
-        {"kind":"drum", "a":[0,4.48,0], "b":[0,4.63,0], "radius":9.71, "top":9.71, "sides":36, "cap":true, "color":"cream"},
-        {"kind":"drum", "a":[0,4.63,0], "b":[0,4.93,0], "radius":9.6, "top":9.6, "sides":36, "cap":true, "color":"oxide"},
+        {"kind":"drum", "a":[0,3.63,0], "b":[0,3.89,0], "radius":9.89, "top":9.89, "sides":36, "cap":true, "color":"band"},
+        {"kind":"drum", "a":[0,3.89,0], "b":[0,4.02,0], "radius":9.94, "top":9.94, "sides":36, "cap":true, "color":"trim"},
+        {"kind":"drum", "a":[0,4.02,0], "b":[0,4.48,0], "radius":9.65, "top":9.65, "sides":36, "cap":true, "color":"band"},
+        {"kind":"drum", "a":[0,4.48,0], "b":[0,4.63,0], "radius":9.71, "top":9.71, "sides":36, "cap":true, "color":"trim"},
+        {"kind":"drum", "a":[0,4.63,0], "b":[0,4.93,0], "radius":9.6, "top":9.6, "sides":36, "cap":true, "color":"base"},
         {"kind":"drum", "a":[0,4.93,0], "b":[0,5.09,0], "radius":8.81, "top":8.81, "sides":36, "cap":true, "color":"metal"}
       ]
     }

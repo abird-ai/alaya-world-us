@@ -15,7 +15,7 @@
   "arrival": "strand-sails",
   "walkFrame": "strand/walk-v1",
   "walks": [],
-  "highlights": ["strand-sails","strand-north","strand-south"],
+  "highlights": ["strand-sails","strand-north","strand-south","strand-rose"],
   "prominent": [],
   "featured": [],
   "roadLabels": [],
@@ -24,6 +24,7 @@
   "visit": {"range":3900,"panorama":"open","waters":"ocean","trails":"none","climate":{"cloud":[0.41,-0.09],"mist":[0.09,0.23],"warm":0.12,"evergreen":0}},
   "layout": "layout.json",
   "areas": {"beach":["layout.elevation"],"flotilla":["art.details.dinghy"],"breakwater":["art.scenic"],
+    "rose":["art.rotundas","art.details.wind-rose"],
     "dune":["art.overlooks","art.details.brass-scope"]},
-  "art": {"details":"details.json","overlooks":"overlook.json","scenic":"breakwater.json"}
+  "art": {"details":"details.json","rotundas":"wind-rose.json","overlooks":"overlook.json","scenic":"breakwater.json"}
 }

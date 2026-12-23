@@ -42,7 +42,7 @@
     "north": {"node":99283,"x":-3577.48,"z":-6919.8,"rail":{"x":-3583.8,"z":-6921.95}}
   },
   "profile": {"south":{"start":-4236,"height":54.4,"slope":0.022},"north":{"slope":0.0035,"bend":-6820,"extra":0.028}},
-  "signs": {"plaza":"GOLDEN GATE BRIDGE","cafe":"ROUND HOUSE","walk":"East Sidewalk","north":"Vista Point","south":"Bridge Plaza"},
+  "signs": {"plaza":"GOLDEN GATE BRIDGE","walk":"East Sidewalk","north":"Vista Point","south":"Bridge Plaza"},
   "roadway": {
     "steps":{"road":15.24,"walk":6,"return":9},
     "lamps":{"first":12,"pitch":46,"detail":720},
@@ -72,7 +72,6 @@
       {"x":-3154.76,"z":-4116.65,"count":4}
     ]
   },
-  "cafe": {"eaves":"round-house-eaves","foot":{"x":-3152.16,"z":-4193.71,"count":34},"center":{"x":-3143.03,"z":-4194.1},"angle":1.83},
   "vistaRoofs": {"feet":[{"x":-3574.76,"z":-6982.98,"count":4},{"x":-3561.98,"z":-6965.8,"count":8}],"height":3.6},
   "finish": {
     "range": 7800,
