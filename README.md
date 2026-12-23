@@ -12,7 +12,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 | Guides, routes, shore, grades and areas | [Places](districts/san-francisco/places.json), [layout](districts/san-francisco/layout.json) and [city](districts/san-francisco/city.json) |
 | Golden Gate and its approaches | [Crossing](districts/san-francisco/peninsula/golden-gate.json) and [survey](districts/san-francisco/peninsula/survey.json) |
 | Sand, survey cuts and ocean | [Coastal elevation](districts/san-francisco/peninsula/terrain.json) |
-| Models and finishes | [City art](districts/san-francisco/art/) |
+| Models and finishes | [City art](districts/san-francisco/art/), [painted row](library/painted-row/README.md) and [Steiner survey](districts/san-francisco/peninsula/steiner.json) |
 | Independent studies | [Cypress Gallery](districts/cypress-gallery/README.md), [Bernal Ridge](districts/bernal-ridge/README.md) and [Windward Strand](districts/windward-strand/README.md) |
 
 ## Geography and contribution
@@ -26,7 +26,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 ## Development
 
-With Bun 1.4.5 and the trusted local World dev.68 CLI, set `tool` to
+With Bun 1.4.5 and the trusted local World dev.69 CLI, set `tool` to
 the standalone `alaya-world.js` and `region` to this checkout's absolute
 path. No package has been published.
 

@@ -1,7 +1,7 @@
 # San Francisco · earth/us/sf
 
 Start at [city.json](city.json) and [layout.json](layout.json).
-All file references start here in `san-francisco/`.
+Component references start here. Shared drawings use [library/](../../library/painted-row/README.md) from the region root.
 [Peninsula](peninsula/) pairs the crossing with the wall and way survey.
 [Art](art/) contains the models and drawing profiles. Neither folder
 defines a delivery boundary.
@@ -44,8 +44,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   edges, Pacific swell, northern survey cuts and distant parks. Grade rows
   are x, z (metres), elevation (decimetres) on that grid.
 - [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
-  (ODbL above). Match all 31 directed walls and original heights before
-  replacement. Keep 33 whole ways in sidewalk, plaza, vista, toll and
+  (ODbL above). Match 24 directed walls here and seven in the
+  [Steiner survey](peninsula/steiner.json), including original heights.
+  Keep 33 whole ways in sidewalk, plaza, vista, toll and
   Lombard order, including the unused end of the vista way. Pair the
   eight split and merge runs by booth. Check junctions before splicing.
 - `span.connection`: south and north list whole ways going out from
@@ -68,7 +69,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   keep both deck levels below the cable and repeat trusses at a pitch
   that divides the deck and each half-run. No new walkable connection.
 - `districts` places signs, street furniture and planting limits. `frontages` selects the shopping streets and the
-  seven Steiner houses in north-to-south order. The Z corridor follows
+  compound. The Z corridor follows
   Mission (murals), the X corridor Haight (solid awnings). `mass` controls
   distant silhouettes only. Way IDs, footprints and derived positions
   follow the ODbL notice above; boat formations and colors are illustrative.
@@ -95,7 +96,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.68)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.69)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -139,6 +140,14 @@ from city → art. Seasonal haze and the local playlist live under city → visi
 - The profiles and placements adapt the MIT Ālaya peninsula drawings.
   The bridge, east walk and toll survey do not supply these models.
 
+## Painted houses
+
+The `steiner` area pairs seven directed SGC2 walls (ODbL above) with
+[shared drawings](../../library/painted-row/README.md). The corner house
+has a taller shell and turret. The six neighbors share a shorter profile.
+Adjust individual colors and poses in [the survey](peninsula/steiner.json);
+keep footprints, source heights, foundation and camera contact intact.
+
 ## Edit a mounted model
 
 [Local details](art/details.json) contains our original highway lantern, toll
@@ -149,7 +158,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.68 and the matching portable Solo host:
+Use World dev.69 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -161,7 +170,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.68 CLI from outside the proposed checkout:
+Run the trusted World dev.69 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

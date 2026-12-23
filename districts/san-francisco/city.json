@@ -4,6 +4,8 @@
     "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.palettes.frontage",
       "art.palettes.skyline", "art.palettes.districts", "layout.peninsula.districts",
       "art.drawings.victorians", "art.palettes.victorians", "art.drawings.cableCar", "art.palettes.cableCar"],
+    "steiner": ["art.walls", "art.details.row-shell", "art.details.row-corner", "art.details.row-gable",
+      "art.details.row-belt", "art.details.row-bay", "art.details.row-dentils", "art.details.row-turret"],
     "golden-gate": ["art.suspension", "layout.peninsula.span", "art.palettes.gatePlaza",
       "art.drawings.viaduct", "art.drawings.toll", "art.palettes.toll"],
     "waterfront": ["layout.peninsula.bay", "art.details.fishing-boat", "art.details.bay-sloop",
@@ -107,6 +109,7 @@
       "shops": ["O R R I S", "ATELIER", "K O P I", "Paper & Ink", "G A L L E R Y"]
     },
     "details": "art/details.json",
+    "walls": "peninsula/steiner.json",
     "palettes": {
       "cableCar": {
         "blue":"#235481","wheel":"#986536","spoke":"#9a683c","jade":"#306454","stone":"#c5bcaa",
@@ -116,7 +119,7 @@
         "leaf":"#547436","hedge":"#669242","rose":"#ebafc5","lilac":"#ac85d9"
       },
       "victorians": {
-        "step":"#c6b9a5","finial":"#e4ae57","ledge":"#e2cfae","spire":"#8b9597","cross":"#caa265",
+        "ledge":"#e2cfae","spire":"#8b9597","cross":"#caa265",
         "brick":"#c07753","wood":"#335649","arcade":"#da9368","mast":"#3d5e53","lamp":"#485b59",
         "glass":"#81afb8","stone":"#d1c5ac","base":"#c2b598","soffit":"#d2c6a7","ring":"#80604a",
         "roof":"#968f82","orange":"#e47737","gold":"#f7be4b","pine":"#20605f","blue":"#38889d",

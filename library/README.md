@@ -13,5 +13,7 @@ Prefer one reusable building family plus text parameters over thousands of
 nearly identical Blender files. Promote cross-region components into the
 central library only when reuse justifies it.
 
-No model assets are present yet. The exact asset metadata schema will be
-qualified with the first compiler slice.
+[Painted row](painted-row/README.md) is the first local family. Its
+editable Detail 4 JSON is the source, not generated mesh output. Districts
+reference each drawing by region-root path and supply their own surveys.
+This does not define a general asset interchange format.

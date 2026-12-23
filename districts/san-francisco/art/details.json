@@ -1,4 +1,11 @@
 {
+  "row-shell": {"place":"sf-painted-ladies","model":"library/painted-row/shell.json"},
+  "row-corner": {"place":"sf-painted-ladies","model":"library/painted-row/corner.json"},
+  "row-gable": {"place":"sf-painted-ladies","model":"library/painted-row/gable.json"},
+  "row-belt": {"place":"sf-painted-ladies","model":"library/painted-row/belt.json"},
+  "row-bay": {"place":"sf-painted-ladies","model":"library/painted-row/bay.json"},
+  "row-dentils": {"place":"sf-painted-ladies","model":"library/painted-row/dentils.json"},
+  "row-turret": {"place":"sf-painted-ladies","model":"library/painted-row/turret.json"},
   "highway-lantern": {
     "place": "sf-golden-gate-bridge",
     "model": {
