@@ -1,0 +1,23 @@
+{
+  "schema":1,
+  "sites":[
+    {
+      "text":"PIER 39", "center":{"x":2631,"z":-4327}, "angle":-0.18, "range":480,
+      "width":10.5, "bottom":5.85, "post":0.166,
+      "paint":{"board":"#fff2cf","pole":"#59616a","cap":"#f3bf51"},
+      "bunting":{
+        "count":10,"pitch":12,"half":6,"pennants":16,"height":5.33,"rope":0.022,"width":0.79,"tip":4.74,
+        "colors":["#fff2cf","#235481","#f3bf51","#c83921"]
+      }
+    },
+    {
+      "text":"FISHERMAN’S WHARF", "center":{"x":1955,"z":-4267}, "angle":-0.151, "range":480,
+      "width":9.5, "bottom":4.25, "post":0.166,
+      "paint":{"board":"#fff2cf","pole":"#59616a","cap":"#f3bf51"},
+      "crest":{
+        "model":"ships-wheel", "box":[-1.05,7.97,-0.37,1.05,8.76,0.37],
+        "paint":{"rim":"#986536","spoke":"#9a683c","shell":"#c83921"}
+      }
+    }
+  ]
+}

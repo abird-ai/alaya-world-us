@@ -27,11 +27,8 @@
     },
     "districts": {
       "range":480,
-      "bunting":{"count":10,"pitch":12,"half":6,"pennants":16},
       "lanterns":{"count":19,"pitch":19,"start":7,"pairs":4,"spacing":1.21},
       "border":{"pitch":1.24,"offset":4.95,"clear":4.6,"margin":0.55,"tint":"#b05e48"},
-      "pier": {"center":{"x":2631,"z":-4327},"angle":-0.18,"width":10.5,"bottom":5.85,"text":"PIER 39"},
-      "wharf": {"center":{"x":1955,"z":-4267},"angle":-0.151,"width":9.5,"bottom":4.25,"text":"FISHERMAN’S WHARF"},
       "gate": {"focus":{"x":3031,"z":-2296},"center":{"x":3031.2,"z":-2296.33},"angle":-0.159},
       "column": {"center":{"x":2854,"z":-1993},"angle":0.26},
       "flags": {

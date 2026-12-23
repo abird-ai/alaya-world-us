@@ -1,13 +1,5 @@
 {
   "festival": {
-    "post": 0.166,
-    "height": 5.33,
-    "rope": 0.022,
-    "width": 0.79,
-    "tip": 4.74,
-    "axis": 8.27,
-    "wheel": 1.65,
-    "spoke": 2.02,
     "flare": 0.76,
     "rise": 1.62,
     "eave": 0.106,
