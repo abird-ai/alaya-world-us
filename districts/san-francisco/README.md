@@ -112,6 +112,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   the island light keeps its explicit Structure; four ruins draw to 3.5 m.
   Keep the 4 m storey spacing, mapped heights and sloped foundations.
   Only wall, coping and roof colors change in place.
+- [Layout](layout.json) keeps whole local walls from 46 m at the window
+  edge (`peninsula.wholeHeight`). Keep that cutoff even when testing
+  without the distant drawing. The 480 m span wall range is for sectors.
 - [Horizon](art/horizon.json) owns the resident `horizon` area. Draw one
   low-rise silhouette per 60 m cell from 550 to 5,300 m. For the separate
   skyline, `mass.sky` adds 47 m per metre of height to 1,300 m, up to
@@ -173,7 +176,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.85)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.86)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -235,7 +238,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.85 and the matching portable Solo host:
+Use World dev.86 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -247,7 +250,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.85 CLI from outside the proposed checkout:
+Run the trusted World dev.86 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
