@@ -131,8 +131,12 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   Check full widths, level joins and the mapped building way.
 - [Skyline](art/skyline.json) (`art.landmarks`): eight profiles and
   four [mapped buildings](art/landmarks.json) share the Structure
-  reader. Keep the compiled models and paints resident in `downtown`.
-  Check all 12 directed SGC2 rings, seven way IDs and original heights.
+  reader. Keep all 12 in the reviewed SF selection. Check their directed
+  SGC2 rings, seven way IDs and original heights.
+  The compiled models and both paint tables form one resident `downtown`
+  area. A separate selection may omit the group, not part of it. That
+  restores mapped heights without changing the crossing or terrain.
+  A repaint cannot change the selection.
   The twin spires, island light, ballpark and five-tier pagoda use
   `art.palettes.frontage`; the earlier profiles use `art.palettes.skyline`.
   The drawings adapt the MIT Ālaya peninsula models. Survey coordinates
@@ -164,7 +168,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.83)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.84)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -226,7 +230,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.83 and the matching portable Solo host:
+Use World dev.84 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -238,7 +242,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.83 CLI from outside the proposed checkout:
+Run the trusted World dev.84 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
