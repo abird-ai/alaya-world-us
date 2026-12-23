@@ -1,7 +1,8 @@
 {
   "schema": 1,
   "frame": "sf-streets-v1",
-  "ways": {"lombard":402111597},
+  "ways": {},
+  "borders": "borders.json",
   "groups": {
     "bayBridge": [8921938,661905446,23874736],
     "highway": [26968360,867886311,1560010118,717919507,255330055],
@@ -25,11 +26,7 @@
       "decks":[59,68], "braces":[10,32,54,88,110,132],
       "cable":{"low":78,"high":156,"end":72,"power":1.48}
     },
-    "districts": {
-      "range":480,
-      "border":{"pitch":1.24,"offset":4.95,"clear":4.6,"margin":0.55,"tint":"#b05e48"},
-      "bends": {"x":1867,"z":-3563}
-    },
+    "districts": {"range":480},
     "frontages": {"compound":{"west":1259.8,"north":-6514.2,"east":1859.8,"south":-5974.2}},
     "skyline": {
       "pyramid": {"way":24222973,"foot":{"x":3247.37,"z":-2816.13,"count":10},"center":{"x":3278.5,"z":-2793.5},"angle":-0.159,

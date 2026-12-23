@@ -4,8 +4,8 @@
     "rows": ["art.rows"],
     "parkland": ["layout.parkland"],
     "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
-      "art.palettes.skyline", "layout.peninsula.districts",
-      "art.drawings.festival", "art.palettes.festival"],
+      "art.palettes.skyline", "layout.peninsula.districts"],
+    "lombard": ["layout.borders"],
     "squares": ["art.squares", "art.details.union-column", "art.details.castro-flag"],
     "chinatown": ["art.gateways", "art.details.grant-lantern"],
     "signs": ["art.marquees", "art.details.ships-wheel"],
@@ -122,9 +122,6 @@
     "gateways": "art/gateways.json",
     "squares": "art/squares.json",
     "palettes": {
-      "festival": {
-        "leaf":"#547436","hedge":"#669242","rose":"#ebafc5","lilac":"#ac85d9"
-      },
       "frontage": {
         "trim":"#fff6dc","slate":"#525763",
         "ledge":"#e2cfae","spire":"#8b9597","cross":"#caa265",

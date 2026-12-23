@@ -46,8 +46,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
   (ODbL above). Match 24 directed walls here and seven in the
   [Steiner survey](peninsula/steiner.json), including original heights.
-  Keep 33 whole ways in sidewalk, plaza, vista, toll and
-  Lombard order, including the unused end of the vista way. Pair the
+  Keep 32 whole ways in sidewalk, plaza, vista and toll order,
+  including the unused end of the vista way. Pair the
   eight split and merge runs by booth. Check junctions before splicing.
 - `span.connection`: south and north list whole ways going out from
   each portal. A negative ID reverses the survey. Stop after the first
@@ -93,8 +93,13 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   The six Castro poles share one six-band flag. Preserve the contacts,
   planting order and both 480 m windows. Drawings adapt the MIT Ālaya
   peninsula models; the map notice applies to derived placements.
-- `districts` places the Lombard flower border.
-  `frontages.compound` selects the island masonry. `mass` controls distant
+- [Lombard Street](borders.json) owns the `lombard` area. Match all 157
+  points of SGR1 way 402111597, including its one-way and no-foot flags.
+  Repeat the two flower rows every 1.24 m from each link start at a
+  4.95 m offset. Keep 4.6 m clear of every bend and 0.55 m beyond other
+  roads’ half-widths. Tint the whole way; draw flowers within 480 m of
+  the focus. Only the five colors can change in a paint edit.
+- `frontages.compound` selects the island masonry. `mass` controls distant
   silhouettes only. Way IDs, footprints and derived positions follow the
   ODbL notice above; boat formations and colors are illustrative.
 - [Street rows](art/rows.json): for unclaimed low-rise walls, pick a shop
@@ -136,7 +141,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.76)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.77)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -198,7 +203,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.76 and the matching portable Solo host:
+Use World dev.77 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -210,7 +215,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.76 CLI from outside the proposed checkout:
+Run the trusted World dev.77 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
