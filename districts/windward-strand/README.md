@@ -8,6 +8,9 @@ not observed features or a claim about access. Do not combine overlapping select
   [Shore](layout.json) uses the original 20 m grid without grade edits.
   The west sand line excludes trees; the shade marks the park behind it.
   No bridge survey, landing, crossing permission or skyline kit.
+- `elevation.view`: extend the sea 4,800 m each way from the window
+  centre. Omit `treeDetail` to keep full mapped and roadside forms.
+  Removing `view` restores the 4,400 m sea without moving the shore.
 - [Three sails](places.json): start at `/strand/sails`. Walk north or south
   on the sand. The [dinghy](details.json) repeats offshore with three
   silk colors. Its height is absolute, not an offset from the beach.
@@ -41,7 +44,7 @@ not observed features or a claim about access. Do not combine overlapping select
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
   USGS 3DEP N38W123: US public domain, approximate elevation.
-- From this regional root, use World dev.90 and approved San Francisco packs:
+- From this regional root, use World dev.91 and approved San Francisco packs:
   `alaya-world --workspace . assemble windward-strand "$inputs" "$new"`.
   Keep the four identities and grid together. No default or hosted changes.
 

@@ -5,6 +5,7 @@
     "grid": {"west":-8000,"north":-7600,"pitch":20,"columns":891,"rows":741},
     "grade": [],
     "paint": {"land":12104860,"water":5803414,"park":7975006,"bank":9602672,"sea":3967890},
+    "view": {"seaExtent":4800},
     "ocean": {"west":-6170,"east":-5800},
     "shore": {
       "schema": 1, "range": 850, "cut": 0.04, "drop": 0.3,

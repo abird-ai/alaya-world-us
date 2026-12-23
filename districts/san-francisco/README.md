@@ -47,6 +47,10 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   parks. The three grade edits are x, z (metres), elevation (decimetres)
   on the selected grid. Keep it in the shared root, not the bridge area.
   The survey supplies no sidewalk or bridge access.
+- `elevation.view`: keep the sea square at 9,200 m half-width, 600 m
+  beyond the visit range. Use distant mapped and roadside tree forms
+  only beyond 125 m. Neither choice depends on park planting, distant
+  buildings or the bridge. Keep both when omitting those layers.
 - [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
   (ODbL above). Match nine crossing walls here, two [Vista Point
   roofs](art/heights.json), the [café](art/round-house.json),
@@ -201,7 +205,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   `/at/37.74356378,-122.41448627?heading=111`, check Map → City at
   1440 × 940 for both routes, then Back → Wander for the 11 surface
   nodes. No new access. Do not include Bernal Ridge as a second city.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.90)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.91)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -263,7 +267,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.90 and the matching portable Solo host:
+Use World dev.91 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -275,7 +279,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.90 CLI from outside the proposed checkout:
+Run the trusted World dev.91 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

@@ -2,6 +2,7 @@
   "schema": 1,
   "grid": {"west":-8000,"north":-7600,"pitch":20,"columns":891,"rows":741},
   "grade": [[-3220,-4240,528],[-3580,-6920,741],[-3560,-6920,744]],
+  "view": {"seaExtent":9200,"treeDetail":125},
   "ocean": {"west":-4350,"east":-3200},
   "paint": {"land":11842715,"water":5803414,"park":8560223,"bank":9602672,"sea":4292498},
   "shore": {

@@ -22,7 +22,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 | Alcatraz Island | [Masonry and ruins](districts/san-francisco/art/masonry.json) |
 | Lombard Street | [Hairpin survey, flowers and tint](districts/san-francisco/borders.json) |
 | Park planting and view clearings | [Mapped parkland](districts/san-francisco/parkland.json) |
-| Sand, survey cuts and ocean | [Coastal elevation](districts/san-francisco/elevation.json) |
+| Sand, survey cuts and sea extent | [Coastal elevation](districts/san-francisco/elevation.json) and [Windward Strand](districts/windward-strand/layout.json) |
 | Surveyed landmarks | [San Francisco skyline](districts/san-francisco/art/skyline.json) and [Kite Press](districts/bernal-ridge/landmarks.json) |
 | Models and finishes | [Powell turnaround](districts/san-francisco/art/turnaround.json), [street rows](districts/san-francisco/art/rows.json), [painted row](library/painted-row/README.md) and [Steiner survey](districts/san-francisco/peninsula/steiner.json) |
 | Independent studies | [Cypress Gallery](districts/cypress-gallery/README.md), [Bernal Ridge](districts/bernal-ridge/README.md) and [Windward Strand](districts/windward-strand/README.md) |
@@ -38,7 +38,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 ## Development
 
-With Bun 1.4.5 and the trusted local World dev.90 CLI, set `tool` to
+With Bun 1.4.5 and the trusted local World dev.91 CLI, set `tool` to
 the standalone `alaya-world.js` and `region` to this checkout's absolute
 path. No package has been published.
 
