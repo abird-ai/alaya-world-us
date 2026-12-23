@@ -102,11 +102,11 @@
   "roadLabels": [],
   "walks": [],
   "art": {
-    "drawings": "drawings.json",
+    "drawings": "art/drawings.json",
     "lettering": {
       "shops": ["O R R I S", "ATELIER", "K O P I", "Paper & Ink", "G A L L E R Y"]
     },
-    "details": "details.json",
+    "details": "art/details.json",
     "palettes": {
       "cableCar": {
         "blue":"#235481","wheel":"#986536","spoke":"#9a683c","jade":"#306454","stone":"#c5bcaa",

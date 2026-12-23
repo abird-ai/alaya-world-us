@@ -1,17 +1,23 @@
 # Ālaya World — United States
 
-Community-authored world source for United States, part of
+Community-authored United States source for
 [Ālaya World](https://github.com/abird-ai/alaya-world).
+Local authoring only. No regional publication, national coverage or automatic arrivals.
 
-**Status: local San Francisco source.** [Street and terrain selection](districts/san-francisco/README.md)
-for the first outdoor city. No regional publication, national coverage
-or automatic arrivals.
+## Where to edit
 
-## Contents
+| Work | Source |
+| --- | --- |
+| San Francisco streets, terrain and rights | [Input notes](districts/san-francisco/README.md) and [geography compiler](districts/san-francisco/compile.py) |
+| Guides, routes, shore, grades and areas | [Places](districts/san-francisco/places.json), [layout](districts/san-francisco/layout.json) and [city](districts/san-francisco/city.json) |
+| Golden Gate and its approaches | [Crossing](districts/san-francisco/peninsula/golden-gate.json) and [survey](districts/san-francisco/peninsula/survey.json) |
+| Models and finishes | [City art](districts/san-francisco/art/) |
+| Independent studies | [Cypress Gallery](districts/cypress-gallery/README.md) and [Bernal Ridge](districts/bernal-ridge/README.md) |
+
+## Geography and contribution
 
 - [region.json](region.json): logical source identity and development owner.
 - [sources.json](sources.json): unselected candidates only; reviewed OSM and USGS inputs live with the city compiler.
-- [City selection](districts/san-francisco/README.md#city-selection): places, guide, map and landmark inputs.
 - [PLAN.md](PLAN.md): ordered regional work and qualification.
 - [library/](library/README.md): reusable model-source conventions.
 - [districts/](districts/README.md): place and layout conventions.
@@ -19,25 +25,20 @@ or automatic arrivals.
 
 ## Development
 
-Keep the city compiler and its input notes together. Blender sources belong
-in ordinary Git as independent assets. Generated runtime packs belong in build
-output and published artifact storage.
-
-The current central metadata checker can validate this checkout when its
-source is available:
+With Bun 1.4.5 and the trusted local World dev.67 CLI, set `tool` to
+the standalone `alaya-world.js` and `region` to this checkout's absolute
+path. No package has been published.
 
 ```sh
-bun /path/to/alaya-world/tools/check.ts .
+bun --no-install --no-env-file "$tool" --workspace "$region" city san-francisco
+bun --no-install --no-env-file "$tool" --workspace "$region" city cypress-gallery
+bun --no-install --no-env-file "$tool" --workspace "$region" city bernal-ridge
 ```
 
-This is an optional seed check, not a distributed SDK or world compiler.
-The later SDK will be pinned to an actual released revision so regional
-authors can obtain it without the private application source. No fictitious
-package, floating remote executable or sibling dependency is required to
-edit this seed.
-
-The application runs independently using selected data, not a runtime
-checkout of this repository.
+[Assembly](districts/san-francisco/README.md#assemble-a-local-city)
+also needs approved packs and captures. Keep generated outputs out of Git.
+The optional metadata check (`bun /path/to/alaya-world/tools/check.ts .`)
+neither compiles a city nor activates it.
 
 ## License
 

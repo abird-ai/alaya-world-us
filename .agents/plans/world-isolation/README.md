@@ -13,7 +13,7 @@ with regional source and pinned authoring tools, not a client fork.
   local metric frame, shoreline, relief sampling choices, survey ties,
   road corrections and approach grades here. Preserve OSM attribution
   and database terms separately from the USGS elevation source and art.
-- The [crossing](../../../districts/san-francisco/golden-gate.json)
+- The [crossing](../../../districts/san-francisco/peninsula/golden-gate.json)
   owns surveyed approaches, tower and cable choices, grading, scenery
   and landing connections. Keep the pedestrian route distinct from the
   decorative crossing and scenic traffic. Terrain alone is not deck height.

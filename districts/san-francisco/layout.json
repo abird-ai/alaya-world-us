@@ -11,7 +11,7 @@
     ]
   },
   "peninsula": {
-    "survey": "peninsula-survey.json",
+    "survey": "peninsula/survey.json",
     "mass": {"sky":[1300,47,7900],"cell":60,"half":12,"growth":2.8,"cap":25,"high":46,"low":9,"min":550,"facade":1350,"middle":2800,"far":5300,"land":6200},
     "terrain": {
       "grid": {"west":-8000,"north":-7600,"pitch":20,"columns":891,"rows":741},
@@ -30,7 +30,7 @@
       "park": {"east":-1200,"north":-600,"south":600},
       "presidio": {"x":-1400,"z":-2100}
     },
-    "span": "golden-gate.json",
+    "span": "peninsula/golden-gate.json",
     "bay": {
       "start": {"x":4369.7,"z":-1831.3},
       "end": {"x":6405.65,"z":-4226.69},

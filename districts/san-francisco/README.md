@@ -1,5 +1,11 @@
 # San Francisco · earth/us/sf
 
+Start at [city.json](city.json) and [layout.json](layout.json).
+All file references start here in `san-francisco/`.
+[Peninsula](peninsula/) pairs the crossing with the wall and way survey.
+[Art](art/) contains the models and drawing profiles. Neither folder
+defines a delivery boundary.
+
 [Area 1](city.json): `areas` assigns whole groups to stable
 `<city-key>/<lowercase-hyphenated-place>` names. Keep the shared root
 and each area within 512 KiB of compact UTF-8 including metadata. Split
@@ -37,7 +43,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - [Layout](layout.json): `peninsula.terrain` binds the relief grid, beach
   edges, Pacific swell, northern survey cuts and distant parks. Grade rows
   are x, z (metres), elevation (decimetres) on that grid.
-- [Peninsula survey](peninsula-survey.json) comes from the selected SGC2 and SGR1 databases
+- [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
   (ODbL above). Match all 31 directed walls and original heights before
   replacement. Keep 33 whole ways in sidewalk, plaza, vista, toll and
   Lombard order, including the unused end of the vista way. Pair the
@@ -90,7 +96,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (local SDK dev.37)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.67)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -115,7 +121,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 
 ## Landmark and visit design
 
-[Golden Gate](golden-gate.json) owns the survey, road and walk profiles,
+[Golden Gate](peninsula/golden-gate.json) owns the survey, road and walk profiles,
 approach structures and finishing sections. Edit paint, lane stripes,
 lamp stations, truss and arch, walk detail or railing under finish. The declared
 walk deck still owns height, width and landings: reducing visible detail
@@ -124,15 +130,15 @@ from city → art. Seasonal haze and the local playlist live under city → visi
 
 ## Edit a mounted model
 
-[Local details](details.json) contains our original highway lantern, toll
+[Local details](art/details.json) contains our original highway lantern, toll
 canopy, island, signal, Round House eaves and Vista Point binoculars. One
 lantern serves both shoulders. For a first edit, change the mast radius
 from 0.095 to 0.08 m. Do not move the deck or the post stations.
 
-Pair [drawing profiles](drawings.json) with the [area and paint map](city.json).
+Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.57 and the matching portable Solo host:
+Use World dev.67 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -144,7 +150,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.57 CLI from outside the proposed checkout:
+Run the trusted World dev.67 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

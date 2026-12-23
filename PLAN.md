@@ -48,7 +48,7 @@ Users cannot enter an incompletely prepared or incompatible region.
 World dev.57: the 50 arrivals matched earlier meshes, fixtures and
 ground samples. The 127,984-byte root and all three areas fit 512 KiB.
 
-World dev.55: [Peninsula drawings](districts/san-francisco/drawings.json):
+World dev.55: [Peninsula drawings](districts/san-francisco/art/drawings.json):
 Golden Gate, Downtown, wharf and shared coastal finishes.
 
 World dev.50: the area report matched all three packaged areas and
@@ -68,14 +68,14 @@ local source. City 1: 268,633 bytes. Five shop tiles matched on the local
 GPU; no borrowed airport or monument lettering. Checked all 118 highway
 lamp mounts with the original and a full-width replacement on both shoulders.
 
-World dev.40: six [local models](districts/san-francisco/details.json).
+World dev.40: six [local models](districts/san-francisco/art/details.json).
 Tower and both approaches matched prior meshes and contacts. Added a lamp
 brace in an isolated source copy: different mesh, same contacts and camera
 bounds. Golden Gate opened online and offline in portable Solo. Local
 preparation and rollback passed. No publication.
 
 World dev.39 assembles the local guide captures and all four packs.
-[Golden Gate](districts/san-francisco/golden-gate.json) owns the span and
+[Golden Gate](districts/san-francisco/peninsula/golden-gate.json) owns the span and
 finishing sections. Tower and both approach windows matched the previous
 meshes and contacts. The isolated city reached the bridge online and
 offline in local Chromium. Not a new Live grant.
