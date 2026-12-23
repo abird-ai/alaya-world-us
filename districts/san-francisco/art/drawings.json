@@ -1,11 +1,5 @@
 {
   "festival": {
-    "step": 0.65,
-    "shaft": 0.75,
-    "bronze": 0.48,
-    "wing": 1.96,
-    "flag": 2.3,
-    "band": 0.23,
     "shrub": 0.69,
     "spread": 0.34,
     "bloom": 0.16

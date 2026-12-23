@@ -1,4 +1,37 @@
 {
+  "union-column": {
+    "place":"sf-union-square",
+    "model":{
+      "schema":4, "bounds":[-3.6,0,-3.6,3.6,30,3.6], "budget":160,
+      "slots":["base","shaft","statue","wing"],
+      "parts":[
+        {"kind":"drum","a":[0,0,0],"b":[0,0.7,0],"radius":3.6,"top":3.6,"sides":8,"phase":-0.26,"cap":true,"color":"base"},
+        {"kind":"drum","a":[0,0.65,0],"b":[0,1.35,0],"radius":2.95,"top":2.95,"sides":8,"phase":-0.26,"cap":true,"color":"base"},
+        {"kind":"drum","a":[0,1.3,0],"b":[0,2,0],"radius":2.3,"top":2.3,"sides":8,"phase":-0.26,"cap":true,"color":"base"},
+        {"kind":"drum","a":[0,1.95,0],"b":[0,2.65,0],"radius":1.65,"top":1.65,"sides":8,"phase":-0.26,"cap":true,"color":"base"},
+        {"kind":"drum","a":[0,2,0],"b":[0,24,0],"radius":0.75,"top":0.75,"sides":16,"phase":-0.26,"cap":true,"color":"shaft"},
+        {"kind":"drum","a":[0,23.65,0],"b":[0,24.8,0],"radius":1.25,"top":1.25,"sides":24,"phase":-0.26,"cap":true,"color":"shaft"},
+        {"kind":"rod","a":[0,24,0],"b":[0,28.4,0],"radius":0.48,"color":"statue"},
+        {"kind":"radial","count":1,"profile":[[0,0,26],[1.96,3.141592653589793,28.7],[1.2020815280171306,2.7935323819402287,28.63],[0,0,27.6]],"color":"wing"},
+        {"kind":"radial","count":1,"profile":[[0,0,26],[1.96,0,28.7],[1.2020815280171306,0.3480602716495644,28.63],[0,0,27.6]],"color":"wing"}
+      ]
+    }
+  },
+  "castro-flag": {
+    "place":"sf-castro",
+    "model":{
+      "schema":1, "bounds":[-2.3,5,0,0,6.75,0.72], "budget":6,
+      "slots":["red","orange","yellow","green","blue","violet"],
+      "parts":[
+        {"kind":"rim","a":[0,6.75,0],"b":[-2.3,6.46,0.72],"depth":0.235,"color":"red"},
+        {"kind":"rim","a":[0,6.52,0],"b":[-2.3,6.23,0.72],"depth":0.235,"color":"orange"},
+        {"kind":"rim","a":[0,6.29,0],"b":[-2.3,6,0.72],"depth":0.235,"color":"yellow"},
+        {"kind":"rim","a":[0,6.06,0],"b":[-2.3,5.77,0.72],"depth":0.235,"color":"green"},
+        {"kind":"rim","a":[0,5.83,0],"b":[-2.3,5.54,0.72],"depth":0.235,"color":"blue"},
+        {"kind":"rim","a":[0,5.6,0],"b":[-2.3,5.31,0.72],"depth":0.235,"color":"violet"}
+      ]
+    }
+  },
   "grant-lantern": {
     "place":"sf-chinatown",
     "model":{

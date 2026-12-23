@@ -13,6 +13,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 | Golden Gate and its approaches | [Crossing](districts/san-francisco/peninsula/golden-gate.json) and [survey](districts/san-francisco/peninsula/survey.json) |
 | Pier 39 and Fisherman’s Wharf | [Signs and pennants](districts/san-francisco/art/marquees.json) |
 | Dragon Gate and Grant Avenue | [Tiled roofs and lantern wires](districts/san-francisco/art/gateways.json) |
+| Union Square and Castro | [Column, palms and flags](districts/san-francisco/art/squares.json) |
 | Park planting and view clearings | [Mapped parkland](districts/san-francisco/parkland.json) |
 | Sand, survey cuts and ocean | [Coastal elevation](districts/san-francisco/peninsula/terrain.json) |
 | Models and finishes | [Landmark models](districts/san-francisco/art/landmarks.json), [Powell turnaround](districts/san-francisco/art/turnaround.json), [street rows](districts/san-francisco/art/rows.json), [painted row](library/painted-row/README.md) and [Steiner survey](districts/san-francisco/peninsula/steiner.json) |
@@ -29,7 +30,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 ## Development
 
-With Bun 1.4.5 and the trusted local World dev.75 CLI, set `tool` to
+With Bun 1.4.5 and the trusted local World dev.76 CLI, set `tool` to
 the standalone `alaya-world.js` and `region` to this checkout's absolute
 path. No package has been published.
 

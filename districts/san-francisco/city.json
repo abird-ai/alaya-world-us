@@ -4,8 +4,9 @@
     "rows": ["art.rows"],
     "parkland": ["layout.parkland"],
     "downtown": ["layout.peninsula.frontages", "layout.peninsula.skyline", "art.structures", "art.palettes.frontage",
-      "art.palettes.skyline", "art.palettes.districts", "layout.peninsula.districts",
+      "art.palettes.skyline", "layout.peninsula.districts",
       "art.drawings.festival", "art.palettes.festival"],
+    "squares": ["art.squares", "art.details.union-column", "art.details.castro-flag"],
     "chinatown": ["art.gateways", "art.details.grant-lantern"],
     "signs": ["art.marquees", "art.details.ships-wheel"],
     "powell": ["art.stands", "art.details.powell-car"],
@@ -119,9 +120,9 @@
     "stands": "art/turnaround.json",
     "marquees": "art/marquees.json",
     "gateways": "art/gateways.json",
+    "squares": "art/squares.json",
     "palettes": {
       "festival": {
-        "base":"#e1d4bf","statue":"#60917e","wing":"#477468",
         "leaf":"#547436","hedge":"#669242","rose":"#ebafc5","lilac":"#ac85d9"
       },
       "frontage": {
@@ -137,7 +138,6 @@
       },
       "headlands": {"roof":"#b6afa6"},
       "gatePlaza": {"red":"#c84021","oxide":"#8e301e","cream":"#f1dfb8","metal":"#535959","yellow":"#f7bc38"},
-      "districts": {"white":"#fff2cf","rainbow":["#e84145","#f59d35","#ffdd43","#31975d","#4575ba","#854690"],"slate":"#59616a"},
       "skyline": {"ivory":"#f3e9d5","cream":"#e6cfad","bronze":"#579387","slate":"#50616c",
         "plinth":"#b9a890","stone":"#f3e9d5","wing":"#e8dfca","cap":"#f5f1e3","rib":"#c9c1ac"}
     },

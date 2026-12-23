@@ -86,7 +86,14 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   block walking; three paths through the arch stay open. Change paint
   and lamp parts in place, not the contacts, roofs, stationing or
   480 m visibility range.
-- `districts` places the street furniture and Lombard borders.
+- [Union Square and Castro](art/squares.json) share the `squares` area.
+  The column’s drum phases cancel the 0.26 rad turn so the [winged
+  figure](art/details.json) turns without rotating the plinth. Eight
+  of ten palm stations clear the mapped exclusions at the column.
+  The six Castro poles share one six-band flag. Preserve the contacts,
+  planting order and both 480 m windows. Drawings adapt the MIT Ālaya
+  peninsula models; the map notice applies to derived placements.
+- `districts` places the Lombard flower border.
   `frontages.compound` selects the island masonry. `mass` controls distant
   silhouettes only. Way IDs, footprints and derived positions follow the
   ODbL notice above; boat formations and colors are illustrative.
@@ -97,9 +104,9 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   paint in place, not the selected uses or widths.
 - `city.json → art.lettering.shops`: five illustrative storefront names
   in boutique, salon, cafe, books and gallery order. Edit in place.
-- Edit `city.json → art.palettes` for the toll plaza, districts and skyline;
+- Edit `city.json → art.palettes` for the toll plaza, flowers and skyline;
   use [street rows](art/rows.json) for shop fronts. Use `#RRGGBB` values.
-  Keep the size and order of the rainbow, pastel and awning sets.
+  Keep flag stripe order and the sizes of the pastel and awning sets.
 - Use `art.facades` for the rotated box tiers and stepped oval arena.
   Check full widths, level joins and the mapped building way.
 - `peninsula.skyline`: eight profiles and four [mapped buildings](art/landmarks.json)
@@ -129,7 +136,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.75)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.76)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -191,7 +198,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.75 and the matching portable Solo host:
+Use World dev.76 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -203,7 +210,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.75 CLI from outside the proposed checkout:
+Run the trusted World dev.76 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
