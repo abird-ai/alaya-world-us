@@ -1,5 +1,6 @@
 {
   "place":"sf-golden-gate-bridge",
+  "wallRange":480,
   "traffic":{"range":325,"margin":190,"near":185,"seed":510,
     "lanes":[{"offset":1.92,"speed":20,"spacing":62},{"offset":4.9,"speed":19,"spacing":71},{"offset":7.88,"speed":18,"spacing":80}]},
   "walk":{"count":53,"halfWidth":1.5,"margin":0.03,"lip":0.54,"landing":2,"through":1.6},

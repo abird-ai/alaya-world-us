@@ -6,7 +6,7 @@
     "alcatraz": ["art.masonry"],
     "horizon": ["art.horizon"],
     "downtown": ["art.structures", "art.palettes.frontage",
-      "art.palettes.skyline", "layout.peninsula.districts"],
+      "art.palettes.skyline"],
     "lombard": ["layout.borders"],
     "squares": ["art.squares", "art.details.union-column", "art.details.castro-flag"],
     "chinatown": ["art.gateways", "art.details.grant-lantern"],

@@ -38,6 +38,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - [City](city.json): local grid, road and relief identities, map display
   order and original suspension tower and cable design parameters.
 - `scene: relief`: `peninsula.span.place` selects the deck caption.
+  `span.wallRange` covers the 12 surveyed crossing walls with a 480 m
+  sector margin. The downtown area no longer owns a district range.
   `span.traffic` selects three scenic lanes per direction and the
   visibility margins. Keep the grade and public walk separate.
 - [Coastal survey](peninsula/terrain.json): `peninsula.terrain` binds the relief grid, beach
@@ -141,6 +143,10 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   - Pagoda: keep source height zero and the 30 m local override separate.
     Never promote the local height into the distant skyline.
   - These are exterior drawings, not entrances or walkable roofs.
+- Keep all four independent groups in the reviewed selection: waterfront
+  signs, Dragon Gate, Powell car and squares, in that drawing order.
+  Removing a group also removes its unused models and area references;
+  this requires a new selection.
 - [Powell turnaround](art/turnaround.json) owns the 648 m double track
   and cable slots, 5.5 m turntable radius and 2.43 × 8.24 m contact.
   The [stationary car](art/details.json) is a replaceable Detail 4
@@ -156,7 +162,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   trail following. Match the terrain pack to this same selection.
 - The east walk binds 53 points in portal order. Keep the open landing,
   approach mouths, rail clearance and carriageway offset together.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.81)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.82)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -218,7 +224,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.81 and the matching portable Solo host:
+Use World dev.82 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -230,7 +236,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.81 CLI from outside the proposed checkout:
+Run the trusted World dev.82 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
