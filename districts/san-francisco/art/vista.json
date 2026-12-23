@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "sites": [{
+    "center":{"x":-3528.6,"z":-6916.42},"angle":0.24,"focus":{"x":-3529,"z":-6916},"range":400,
+    "run":[-7,8],"viewers":[-3,4],"model":"vista-glasses",
+    "ledge":0.77,"cap":0.93,"joint":0.046,"post":0.115,
+    "paint":{"paving":"#c1b49a","stone":"#938275","trim":"#d5cab1","joint":"#73685c","metal":"#535959","viewer":"#386359"}
+  }]
+}

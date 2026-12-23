@@ -58,8 +58,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   segment of the last vista way. Pair toll split and merge IDs per lane;
   do not also supply unsigned approaches or a second lane inventory.
   `extent`: half-width/depth about the span centre. `labels`: plaza,
-  vista and trail radii. `plaza`: replacement margin, canopy and overlook
-  ranges. `clear`: toll, approach depth and row setbacks. All in metres.
+  vista and trail radii. `plaza`: replacement margin and canopy
+  range. `clear`: toll, approach depth and row setbacks. All in metres.
 - `span` follows the Golden Gate east sidewalk. Match each portal node
   and its rail to the approach. `groups.gateDeck` covers the other deck
   ways, not pedestrian access. Keep the toll replacements separate from
@@ -67,6 +67,11 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - `art.suspension` in the city sets the leg offset, clearance, splice
   heights, brackets, cable profile and hangers. Keep the two tower
   bypasses unobstructed. Review clearance with the camera, not as paint.
+- [Vista Point](art/vista.json): the `vista` area pairs a 15 m wall and
+  two posts with the `vista-glasses` Detail. Check both viewers facing
+  the span at `/at/37.832363,-122.480036?heading=194`. Keep the apron
+  on grade. Omitting this area, `art.overlooks` and its Detail leaves
+  the mapped roofs, approach label and east walk with the crossing.
 - [Bay Bridge](art/bay-bridge.json) selects the resident `bay-bridge`
   area independently of the east walk. Keep both decks below the cables.
   The 20 m truss pitch divides the length and each half-run. Draw within
@@ -183,7 +188,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   `/at/37.74356378,-122.41448627?heading=111`, check Map → City at
   1440 × 940 for both routes, then Back → Wander for the 11 surface
   nodes. No new access. Do not include Bernal Ridge as a second city.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.87)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.88)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -245,7 +250,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.87 and the matching portable Solo host:
+Use World dev.88 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -257,7 +262,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.87 CLI from outside the proposed checkout:
+Run the trusted World dev.88 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

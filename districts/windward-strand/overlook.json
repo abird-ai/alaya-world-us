@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "sites": [{
+    "center":{"x":-6356,"z":-24},"angle":1.5707963267948966,"focus":{"x":-6356,"z":-24},"range":410,
+    "run":[-5,5],"viewers":[0],"model":"brass-scope",
+    "ledge":0.7,"cap":0.84,"joint":0.033,"post":0.1,
+    "paint":{"paving":"#d6c4a5","stone":"#567779","trim":"#efb74e","joint":"#354a4c","metal":"#254751","viewer":"#238681"}
+  }]
+}

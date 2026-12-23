@@ -23,6 +23,7 @@
   "scene": "streets",
   "visit": {"range":3900,"panorama":"open","waters":"ocean","trails":"none","climate":{"cloud":[0.41,-0.09],"mist":[0.09,0.23],"warm":0.12,"evergreen":0}},
   "layout": "layout.json",
-  "areas": {"beach":["layout.elevation"],"flotilla":["art.details.dinghy"],"breakwater":["art.scenic"]},
-  "art": {"details":"details.json","scenic":"breakwater.json"}
+  "areas": {"beach":["layout.elevation"],"flotilla":["art.details.dinghy"],"breakwater":["art.scenic"],
+    "dune":["art.overlooks","art.details.brass-scope"]},
+  "art": {"details":"details.json","overlooks":"overlook.json","scenic":"breakwater.json"}
 }

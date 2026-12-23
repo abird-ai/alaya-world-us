@@ -1,7 +1,7 @@
 # Windward Strand
 
 Local Solo study at Ocean Beach, San Francisco. The three dinghies,
-offshore span and beach finish are fictional, not observed features
+offshore span, telescope and beach finish are fictional, not observed features
 or a claim about access. Do not combine overlapping selections.
 
 - [City](city.json): plain streets in `sf-streets-v1`, metres east/south.
@@ -12,6 +12,11 @@ or a claim about access. Do not combine overlapping selections.
   on the sand. The [dinghy](details.json) repeats offshore with three
   silk colors. Its height is absolute, not an offset from the beach.
   Edit a sail inside the model bounds; moving a boat needs a new selection.
+- [North sand](overlook.json): face southwest at `/strand/north`.
+  The `dune` area pairs a 10 m sea wall with a single brass telescope
+  pointing west. Edit the optical head in [details.json](details.json).
+  The post and wall block movement; the paving follows the beach.
+  Remove the area, `art.overlooks` and `brass-scope` together to omit it.
 - [Breakwater](breakwater.json): a copper-colored twin span behind
   the sails, 963 m west of the main view. Look southwest from North sand
   and northwest from South sand to see the beacons. Place one terminal
@@ -25,11 +30,11 @@ or a claim about access. Do not combine overlapping selections.
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
   USGS 3DEP N38W123: US public domain, approximate elevation.
-- From this regional root, use World dev.81 and approved San Francisco packs:
+- From this regional root, use World dev.88 and approved San Francisco packs:
   `alaya-world --workspace . assemble windward-strand "$inputs" "$new"`.
   Keep the four identities and grid together. No default or hosted changes.
 
 Local checks: sector rejoin matched direct assembly. Desktop GPU Solo
 opened all three views. The span kept grade and clearance at 17,066
 points. Offline return, interrupted update, retry and rollback restored
-the matching meshes on the same client. Earlier checks covered sail edits.
+the matching meshes on the same client, including the telescope update.
