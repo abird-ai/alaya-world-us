@@ -1,0 +1,6 @@
+[
+  {"id":"windward-strand","name":"Windward Strand","path":"","entry":"strand-sails","icon":"water"},
+  {"id":"strand-sails","name":"Three sails","path":"/sails","start":{"view":{"lat":37.76963964,"lon":-122.51204313},"heading":274},"camera":{"pitch":0.13,"lift":0.35,"distance":5,"fov":1.03},"icon":"water","caption":"Look west across the break"},
+  {"id":"strand-north","name":"North sand","path":"/north","start":{"view":{"lat":37.77027027,"lon":-122.51207719},"heading":228},"camera":{"pitch":0.14,"lift":0.25,"distance":5},"icon":"leaf","caption":"The near sail against the surf"},
+  {"id":"strand-south","name":"South sand","path":"/south","start":{"view":{"lat":37.7690991,"lon":-122.51196368},"heading":315},"camera":{"pitch":0.14,"lift":0.25,"distance":5},"icon":"water","caption":"Follow the sand north"}
+]

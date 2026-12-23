@@ -13,7 +13,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 | Golden Gate and its approaches | [Crossing](districts/san-francisco/peninsula/golden-gate.json) and [survey](districts/san-francisco/peninsula/survey.json) |
 | Sand, survey cuts and ocean | [Coastal elevation](districts/san-francisco/peninsula/terrain.json) |
 | Models and finishes | [City art](districts/san-francisco/art/) |
-| Independent studies | [Cypress Gallery](districts/cypress-gallery/README.md) and [Bernal Ridge](districts/bernal-ridge/README.md) |
+| Independent studies | [Cypress Gallery](districts/cypress-gallery/README.md), [Bernal Ridge](districts/bernal-ridge/README.md) and [Windward Strand](districts/windward-strand/README.md) |
 
 ## Geography and contribution
 
@@ -34,6 +34,7 @@ path. No package has been published.
 bun --no-install --no-env-file "$tool" --workspace "$region" city san-francisco
 bun --no-install --no-env-file "$tool" --workspace "$region" city cypress-gallery
 bun --no-install --no-env-file "$tool" --workspace "$region" city bernal-ridge
+bun --no-install --no-env-file "$tool" --workspace "$region" city windward-strand
 ```
 
 [Assembly](districts/san-francisco/README.md#assemble-a-local-city)

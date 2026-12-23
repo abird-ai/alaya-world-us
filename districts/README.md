@@ -19,3 +19,6 @@ and roof lift on the San Francisco street grid. Local study only.
 
 [Bernal Ridge](bernal-ridge/README.md) pairs the USGS relief grid with
 a fictional kite display on ordinary streets. Local study only.
+
+[Windward Strand](windward-strand/README.md) uses the same survey with
+a sand line and three offshore sailboats. No crossing kit.
