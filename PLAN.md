@@ -3,6 +3,9 @@
 Owner: Ālaya maintainers and future regional contributors.
 Stage: local San Francisco pilot. Registry: planned, not published.
 
+[Independent world authoring](.agents/plans/world-isolation/README.md) ·
+[Local work and checks](.agents/plans/world-isolation/TODO.md) · [Plan index](.agents/plans/TODO.md)
+
 ## Scope and priority
 
 The first outdoor city is [San Francisco](districts/san-francisco/README.md)

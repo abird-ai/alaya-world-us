@@ -1,0 +1,32 @@
+# world-isolation
+
+Owner: Ālaya maintainers and regional contributors · [Design](README.md) · [Index](../TODO.md)
+
+## Current state
+
+The [local selection](../../../districts/san-francisco/README.md#city-selection)
+has street, detail, context and relief inputs and existing structure and
+span recipes. Complete regional independence remains unproven.
+
+## Remaining work
+
+- [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,
+  terrain cuts, wall bindings, landing windows, skyline and lane choices.
+  Distinguish source decisions from reusable support and rendering.
+- [ ] **OW10.5 — Port the crossing.** After the first shared assembly
+  proof, compile the Golden Gate approaches, public sidewalk and finish
+  as a complete selection. Check both directions, camera and barrier
+  continuity. Keep the scenic Bay Bridge disconnected.
+- [ ] **OW10.5 — Port the city.** Compose relief, shore, harbor, parks,
+  frontages and local traffic conventions. Demonstrate a second assembly
+  in a different setting without a regional client provider or SDK change.
+- [ ] **OW10.6–7 — Prove replacement.** Perform an architectural revision,
+  reopen offline, interrupt an installation, restore the previous selection
+  and remove the city without editing the consumer. Keep saved anchors safe.
+
+## Validation
+
+Reuse the established city starts and bridge route. Compare appearance,
+landing grades, relief contact, camera, routes, map continuity, transfer
+and peak residency. Require unchanged consumer and compiler artifacts for
+the independent edit. No OW10 qualification or hosted publication yet.
