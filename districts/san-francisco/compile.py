@@ -120,9 +120,9 @@ def roads(pbf, country, dest):
     classes, omitted, lengths, counts = Counter(), Counter(), Counter(), Counter()
     styles, crossings, stops, paint = {}, {}, [], bytearray()
     for n in osm.FileProcessor(pbf, osm.osm.NODE).with_filter(osm.filter.KeyFilter('highway', 'barrier')):
-        hw = n.tags.get('highway')
+        hw, barrier = n.tags.get('highway'), n.tags.get('barrier')
         flags = (hw == 'traffic_signals' or n.tags.get('crossing') == 'traffic_signals') | (
-            (hw == 'crossing') << 1) | (active(n.tags.get('barrier')) << 2)
+            (hw == 'crossing') << 1) | (active(barrier) << 2)
         if flags:
             marks[n.id] = flags
         if hw == 'bus_stop':
@@ -138,6 +138,8 @@ def roads(pbf, country, dest):
             crossings[n.id] = 16
         elif pattern in ('dots', 'dashes', 'lines'):
             crossings[n.id] = 32
+        if barrier == 'kerb':
+            crossings[n.id] = crossings.get(n.id, 0) | 128
     for w in osm.FileProcessor(pbf).with_locations().with_filter(osm.filter.EntityFilter(osm.osm.WAY)).with_filter(osm.filter.KeyFilter('highway')):
         t = dict(w.tags)
         kind = t['highway']

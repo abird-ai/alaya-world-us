@@ -221,6 +221,10 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   nodes. Exclude proposed, construction, area, indoor and platform features.
   Keep access/grade flags; no time-dependent or turn-restriction model.
 - SGD1: lane markings, crossing tags and 1,141 numbered bus stops.
+  The compiler marks 17,795 mapped kerbs with node bit 128 alongside
+  crossing paint. SGR1 keeps its barrier bit. No second pass or implied
+  pedestrian access. All four packs matched the reviewed selection
+  byte for byte from the pinned PBF and DEM.
   SGC2: coastline and pier exteriors, 107 water and 4,283 green rings,
   161,253 building exteriors (140,600 positive mapped or level-derived
   heights), 61 upper volumes, 10,927 tree candidates. No interiors.
