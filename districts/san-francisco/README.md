@@ -214,7 +214,16 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   `/at/37.74356378,-122.41448627?heading=111`, check Map → City at
   1440 × 940 for both routes, then Back → Wander for the 11 surface
   nodes. No new access. Do not include Bernal Ridge as a second city.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.93)
+- **Mapped approach study only** (World dev.94 and matching Solo host):
+  in a scratch copy, append the 16 way IDs in plaza lane order to
+  `groups.highway`. Set `span.toll:null` and `connection.clear:[24,23]`;
+  omit `signs.plaza`. Remove the booth drawing and paint slots per
+  [Cities](../../../alaya-world/docs/CITIES.md) and the `toll-canopy`,
+  `toll-island` and `lane-signal` Details. Expect all nine original
+  walls, no apron contact and no access to the lanes. At
+  `/at/37.813847,-122.477729?heading=355&solo=1`, choose Wander.
+  Check both bends around the south tower. Keep the maintained plaza.
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.94)
   writes the current draft to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -280,7 +289,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.93 and the matching portable Solo host:
+Use World dev.94 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -292,7 +301,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.93 CLI from outside the proposed checkout:
+Run the trusted World dev.94 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
