@@ -1,6 +1,6 @@
 # Windward Strand
 
-Local Solo study at Ocean Beach, San Francisco. The three dinghies,
+Local Solo study at Ocean Beach, San Francisco. The three moored dinghies, race,
 offshore span, telescope, pavilion and beach finish are fictional,
 not observed features or a claim about access. Do not combine overlapping selections.
 
@@ -15,6 +15,11 @@ not observed features or a claim about access. Do not combine overlapping select
   on the sand. The [dinghy](details.json) repeats offshore with three
   silk colors. Its height is absolute, not an offset from the beach.
   Edit a sail inside the model bounds; moving a boat needs a new selection.
+- [Sailing circuit](regatta.json): five smaller boats sail a closed
+  lap at 3.8 m/s. Watch from Three sails or South sand. Each team
+  has one color. Keep the closing turn west of the moorings. Omit
+  `art.fleet` and the `regatta` area together to leave just the three
+  moored boats. No access, contact or changes to the shore.
 - [North sand](overlook.json): face southwest at `/strand/north`.
   The `dune` area pairs a 10 m sea wall with a single brass telescope
   pointing west. Edit the optical head in [details.json](details.json).
@@ -44,7 +49,7 @@ not observed features or a claim about access. Do not combine overlapping select
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
   USGS 3DEP N38W123: US public domain, approximate elevation.
-- From this regional root, use World dev.91 and approved San Francisco packs:
+- From this regional root, use World dev.99 and approved San Francisco packs:
   `alaya-world --workspace . assemble windward-strand "$inputs" "$new"`.
   Keep the four identities and grid together. No default or hosted changes.
 
@@ -52,3 +57,4 @@ Local checks: sector rejoin matched direct assembly. Desktop GPU Solo
 opened all four views. The span kept grade and clearance at 17,066
 points. Offline return, interrupted update, retry and rollback restored
 the matching meshes on the same client, including the telescope and pavilion updates.
+Removing and restoring the race changed one draw, not the landing.
