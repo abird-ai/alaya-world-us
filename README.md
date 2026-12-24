@@ -14,6 +14,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 | Local heights | [Vista Point](districts/san-francisco/art/heights.json) and [Wind Rose outbuilding](districts/windward-strand/heights.json) |
 | Rotundas | [Round House Café](districts/san-francisco/art/round-house.json) and [Wind Rose](districts/windward-strand/wind-rose.json) |
 | Overlooks | [Vista Point](districts/san-francisco/art/vista.json) and [North sand](districts/windward-strand/overlook.json) |
+| Reflections | [Windward twin span](districts/windward-strand/mirror.json) |
 | Moving boats | [Windward sailing circuit](districts/windward-strand/regatta.json) |
 | Scenic spans | [Bay Bridge](districts/san-francisco/art/bay-bridge.json) and [Windward breakwater](districts/windward-strand/breakwater.json) |
 | Pier 39 and Fisherman’s Wharf | [Signs and pennants](districts/san-francisco/art/marquees.json) |
@@ -39,7 +40,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 ## Development
 
-With Bun 1.4.5 and the trusted local World dev.99 CLI, set `tool` to
+With Bun 1.4.5 and the trusted local World dev.100 CLI, set `tool` to
 the standalone `alaya-world.js` and `region` to this checkout's absolute
 path. No package has been published.
 

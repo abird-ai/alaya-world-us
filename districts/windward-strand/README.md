@@ -42,14 +42,19 @@ not observed features or a claim about access. Do not combine overlapping select
   Structure at each end. The four 700 m half-runs use 25 m trusses.
   Keep the 2,400 m visibility range and both ends together in the
   resident `breakwater` area. No mapped road replacement, contact,
-  traffic or landing. Omit the area and `art.scenic` to restore open sea.
+  traffic or landing.
+- [Reflection](mirror.json): look west from Three sails. The sea mirrors
+  the four towers, central pier and two decks. Local offsets increase
+  southward from the pier. Remove `art.waterscape` and its area path to
+  omit the reflection alone. Omit the entire `breakwater` area and both
+  `art.scenic` and `art.waterscape` to restore open sea.
 - Original models, composition and text: Ālaya contributors, MIT.
   [Sources and dates](../san-francisco/README.md): roads, context, detail
   and derived geography © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
   USGS 3DEP N38W123: US public domain, approximate elevation.
-- From this regional root, use World dev.99 and approved San Francisco packs:
+- From this regional root, use World dev.100 and approved San Francisco packs:
   `alaya-world --workspace . assemble windward-strand "$inputs" "$new"`.
   Keep the four identities and grid together. No default or hosted changes.
 

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "reflection": {
+    "surface": "sea",
+    "screen": {
+      "center":[-7310,-90], "normal":[-1,0], "range":2400,
+      "panels":[
+        {"finish":"shade","rect":[-1050,0,10,125],"feather":[5,5]},
+        {"finish":"shade","rect":[-350,0,10,125],"feather":[5,5]},
+        {"finish":"shade","rect":[350,0,10,125],"feather":[5,5]},
+        {"finish":"shade","rect":[1050,0,10,125],"feather":[5,5]},
+        {"finish":"shade","rect":[0,0,24,58],"feather":[6,5]},
+        {"finish":"shade","rect":[0,32,1400,3],"feather":[8,2]},
+        {"finish":"light","rect":[0,41,1400,1],"feather":[8,2]}
+      ]
+    }
+  }
+}

@@ -23,9 +23,10 @@
   "scene": "streets",
   "visit": {"range":3900,"panorama":"open","waters":"ocean","trails":"none","climate":{"cloud":[0.41,-0.09],"mist":[0.09,0.23],"warm":0.12,"evergreen":0}},
   "layout": "layout.json",
-  "areas": {"beach":["layout.elevation"],"flotilla":["art.details.dinghy"],"regatta":["art.fleet"],"breakwater":["art.scenic"],
+  "areas": {"beach":["layout.elevation"],"flotilla":["art.details.dinghy"],"regatta":["art.fleet"],"breakwater":["art.scenic","art.waterscape"],
     "roofs":["art.localHeights"],
     "rose":["art.rotundas","art.details.wind-rose"],
     "dune":["art.overlooks","art.details.brass-scope"]},
-  "art": {"fleet":"regatta.json","details":"details.json","rotundas":"wind-rose.json","localHeights":"heights.json","overlooks":"overlook.json","scenic":"breakwater.json"}
+  "art": {"fleet":"regatta.json","waterscape":"mirror.json",
+          "details":"details.json","rotundas":"wind-rose.json","localHeights":"heights.json","overlooks":"overlook.json","scenic":"breakwater.json"}
 }
