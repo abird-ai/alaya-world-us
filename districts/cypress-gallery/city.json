@@ -11,7 +11,7 @@
   "chart": {"x":-939,"z":-3902,"width":500,"height":400},
   "traffic": "right",
   "speed": "mph",
-  "packs": {"roads":{"bytes":6852164,"sha256":"03fee41323ebd078ff9a1c8197d0f3e7916171e2e9fcce5abc162de263f8ea9c"},"context":{"bytes":17742609,"sha256":"642fe3dca5619f6af0033063f7f00c241b915604f611b24559c7bfe858f21e80"},"detail":{"bytes":537516,"sha256":"27726170f4d6771fd3e0fc215dbf17d6e5128947b648ce770cf878fe89bb2d26"}},
+  "packs": {"roads":{"bytes":6852164,"sha256":"03fee41323ebd078ff9a1c8197d0f3e7916171e2e9fcce5abc162de263f8ea9c"},"context":{"bytes":17742609,"sha256":"642fe3dca5619f6af0033063f7f00c241b915604f611b24559c7bfe858f21e80"},"detail":{"bytes":537516,"sha256":"27726170f4d6771fd3e0fc215dbf17d6e5128947b648ce770cf878fe89bb2d26"},"relief":{"bytes":1320486,"sha256":"1de7980340a8ba8fa1acfc3b8744b9182480592dc565bbeb295f71706ad4c5c0"}},
   "arrival": "cypress-door",
   "walkFrame": "cypress/walk-v1",
   "walks": [],
