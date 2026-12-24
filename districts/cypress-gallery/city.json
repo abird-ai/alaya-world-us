@@ -21,7 +21,13 @@
   "roadLabels": [],
   "labelScale": 1,
   "scene": "streets",
-  "visit": {"range":1900,"panorama":"open","waters":"none","trails":"none","levels":"cypress-door"},
+  "visit": {
+    "range":1900,"panorama":"open","waters":"none","trails":"none","levels":"cypress-door",
+    "cycle": {
+      "schema":1,"place":"east-beach-loop","pace":{"cycle":5,"shared":2.5,"raised":2},
+      "route":{"center":{"x":-955,"z":-4004},"range":100,"ways":[24308180,443328977,659302846,69020309,443328989]}
+    }
+  },
   "layout": "layout.json",
   "areas": {"hall":["layout.landing"]},
   "art": {"details":"details.json"}
