@@ -61,8 +61,14 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
 - Edit the plaza centre, booth mounts, apron and two ranges (replacement
   margin and canopy visibility, metres) together. Lane order runs from
   negative to positive across the split-to-merge axis. Keep both halves
-  joined at the booth. World dev.92 derives the taper and inventories.
-  The maintained layout reproduces the dev.91 city bytes.
+  joined at the booth. World derives the taper and inventories.
+- `apron.guides` keeps three lanes on approach. At 14 m half-width
+  divide into eight lanes; beyond 15.8 m use continuous paint.
+  The reviewed stripe spacing is 0.242 of each half-width. Omit
+  `step` to follow the booth pitch on a new layout.
+- `span.finish.walk.sign` sets both signs 5 m beyond the sidewalk
+  ends and 3.12 m to the outside. Check them and the returns on both
+  approaches. Paving, rail and camera clearance share the deck edge.
 - `span.connection`: south and north list whole ways going out from
   each portal. A negative ID reverses the survey. Stop after the first
   segment of the last vista way. Do not supply unsigned approaches,
@@ -208,8 +214,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   `/at/37.74356378,-122.41448627?heading=111`, check Map → City at
   1440 × 940 for both routes, then Back → Wander for the 11 surface
   nodes. No new access. Do not include Bernal Ridge as a second city.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.92)
-  writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.93)
+  writes the current draft to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
 
@@ -274,7 +280,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.92 and the matching portable Solo host:
+Use World dev.93 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -286,7 +292,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.92 CLI from outside the proposed checkout:
+Run the trusted World dev.93 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 

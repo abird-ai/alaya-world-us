@@ -52,7 +52,7 @@
     "lamp": { "post": 9.75, "model": "highway-lantern", "glow": "#ffdda1" },
     "truss": { "offset": 12, "depth": 7.5, "clearance": 3, "trestleEvery": 4, "leg": 9, "brace": 12 },
     "arch": { "offset": 11, "crest": 46, "fall": 32, "steps": 8, "radius": 0.91, "foot": "#a39888" },
-    "walk": { "detail": [180,95], "camera": 120, "paving": "#a5a29c", "joints": "#6f655c" },
+    "walk": { "detail": [180,95], "camera": 120, "sign": {"setback": 5, "offset": 3.12}, "paving": "#a5a29c", "joints": "#6f655c" },
     "rail": { "cap": 1.36, "thickness": 0.115, "channels": [0.83,0.26], "pitch": 2.35, "divisions": 10, "post": 0.063, "picket": 0.019 }
   }
 }
