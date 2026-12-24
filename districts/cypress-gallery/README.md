@@ -21,10 +21,26 @@ return and choose a bench. `/cypress/alcove` enters beside one seat.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.96, its matching Solo client and
+- At the regional root, use World dev.101, its matching Solo client and
   the approved four-pack directory:
   `alaya-world --workspace . assemble cypress-gallery "$inputs" "$new"`.
   This does not register a destination or authorize publication.
+
+### Optional approach panorama
+
+In a Solo copy, replace only `visit.panorama` in [city.json](city.json):
+
+```json
+{"schema":1,"zones":[{"bounds":{"west":-980,"north":-3940,"east":-900,"south":-3860},"reach":110}]}
+```
+
+The 1,900 m view opens within 110 m of the level pad. Compare
+`/cypress/front` with the 290 m view on the Tennessee Hollow Trail
+at `/at/37.8041892,-122.4522588?heading=0`. To cross on foot, head
+north from `/at/37.8055856,-122.4495346?heading=0` to East Beach
+Road and return past the starting point. The view follows the last
+accepted window, not each footstep. Restore `"open"` for the long
+view everywhere.
 
 Local check: sector rejoin matched direct assembly. Desktop GPU Solo
 verified the approach, cancellation, lift both ways, exit and bench
