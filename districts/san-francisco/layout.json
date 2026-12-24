@@ -3,13 +3,7 @@
   "frame": "sf-streets-v1",
   "ways": {},
   "borders": "borders.json",
-  "groups": {
-    "highway": [26968360,867886311,1560010118,717919507,255330055],
-    "gateDeck": [
-      368049578,537838948,595194543,1321812310,1557712986,1557712987,1560010146,1560010147,
-      1560010151,1560010152,1560010154,1560010155
-    ]
-  },
+  "groups": {},
   "parkland": "parkland.json",
   "elevation": "elevation.json",
   "peninsula": {

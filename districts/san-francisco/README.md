@@ -51,6 +51,10 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   beyond the visit range. Use distant mapped and roadside tree forms
   only beyond 125 m. Neither choice depends on park planting, distant
   buildings or the bridge. Keep both when omitting those layers.
+- [Road survey](peninsula/survey.json): `roads` holds 172 points from
+  the selected SGR1 (ODbL above). Guard five surface motorways. Replace
+  only the drawing of the 12 raised ways. Keep each trace in pack order,
+  including half-width, grade and flags. No separate highway or deck IDs.
 - The [walk survey](peninsula/survey.json) holds 16 whole SGR1 ways in
   sidewalk, south approach and vista order, including the unused end
   of the last way. The [toll plaza](peninsula/plaza.json) owns the
@@ -76,8 +80,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   span centre. `labels`: plaza, vista and trail radii. `clear`: toll,
   approach depth and row setbacks. All in metres.
 - `span` follows the Golden Gate east sidewalk. Match each portal node
-  and its rail to the approach. `groups.gateDeck` covers the other deck
-  ways, not pedestrian access. Keep the toll replacements separate from
+  and its rail to the approach. No pedestrian access from the road
+  drawing. Keep the toll replacements separate from
   nearby roofs. The tower positions also orient the Span 1 assembly.
 - `art.suspension` in the city sets the leg offset, clearance, splice
   heights, brackets, cable profile and hangers. Keep the two tower
@@ -214,16 +218,17 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   `/at/37.74356378,-122.41448627?heading=111`, check Map → City at
   1440 × 940 for both routes, then Back → Wander for the 11 surface
   nodes. No new access. Do not include Bernal Ridge as a second city.
-- **Mapped approach study only** (World dev.94 and matching Solo host):
-  in a scratch copy, append the 16 way IDs in plaza lane order to
-  `groups.highway`. Set `span.toll:null` and `connection.clear:[24,23]`;
+- **Mapped approach study only** (World dev.95 and matching Solo host):
+  in a scratch copy, append both ways of each plaza lane to
+  `survey.roads`. Set `span.toll:null` and `connection.clear:[24,23]`;
   omit `signs.plaza`. Remove the booth drawing and paint slots per
   [Cities](../../../alaya-world/docs/CITIES.md) and the `toll-canopy`,
   `toll-island` and `lane-signal` Details. Expect all nine original
-  walls, no apron contact and no access to the lanes. At
+  walls, no apron contact and no access to the lanes. Check the merge
+  with the window centred both 340 and 355 m east of it. At
   `/at/37.813847,-122.477729?heading=355&solo=1`, choose Wander.
   Check both bends around the south tower. Keep the maintained plaza.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.94)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.95)
   writes the current draft to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -289,7 +294,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.94 and the matching portable Solo host:
+Use World dev.95 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -301,7 +306,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.94 CLI from outside the proposed checkout:
+Run the trusted World dev.95 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
