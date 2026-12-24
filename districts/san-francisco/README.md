@@ -51,21 +51,24 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   beyond the visit range. Use distant mapped and roadside tree forms
   only beyond 125 m. Neither choice depends on park planting, distant
   buildings or the bridge. Keep both when omitting those layers.
-- [Peninsula survey](peninsula/survey.json) comes from the selected SGC2 and SGR1 databases
-  (ODbL above). Match nine crossing walls here, two [Vista Point
-  roofs](art/heights.json), the [café](art/round-house.json),
-  12 [skyline walls](art/skyline-walls.json) and seven
-  [Steiner walls](peninsula/steiner.json), including original heights.
-  Keep 32 whole ways in sidewalk, plaza, vista and toll order,
-  including the unused end of the vista way. Pair the
-  eight split and merge runs by booth. Check junctions before splicing.
+- The [walk survey](peninsula/survey.json) holds 16 whole SGR1 ways in
+  sidewalk, south approach and vista order, including the unused end
+  of the last way. The [toll plaza](peninsula/plaza.json) owns the
+  other 16 ways in eight directed lane pairs and all nine SGC2 replacement
+  walls (ODbL above). Keep source heights. The [Vista Point roofs](art/heights.json),
+  [café](art/round-house.json), [skyline](art/skyline-walls.json) and
+  [Steiner walls](peninsula/steiner.json) belong to their own layers.
+- Edit the plaza centre, booth mounts, apron and two ranges (replacement
+  margin and canopy visibility, metres) together. Lane order runs from
+  negative to positive across the split-to-merge axis. Keep both halves
+  joined at the booth. World dev.92 derives the taper and inventories.
+  The maintained layout reproduces the dev.91 city bytes.
 - `span.connection`: south and north list whole ways going out from
   each portal. A negative ID reverses the survey. Stop after the first
-  segment of the last vista way. Pair toll split and merge IDs per lane;
-  do not also supply unsigned approaches or a second lane inventory.
-  `extent`: half-width/depth about the span centre. `labels`: plaza,
-  vista and trail radii. `plaza`: replacement margin and canopy
-  range. `clear`: toll, approach depth and row setbacks. All in metres.
+  segment of the last vista way. Do not supply unsigned approaches,
+  duplicate toll IDs or ranges. `extent`: half-width/depth about the
+  span centre. `labels`: plaza, vista and trail radii. `clear`: toll,
+  approach depth and row setbacks. All in metres.
 - `span` follows the Golden Gate east sidewalk. Match each portal node
   and its rail to the approach. `groups.gateDeck` covers the other deck
   ways, not pedestrian access. Keep the toll replacements separate from
@@ -205,7 +208,7 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   `/at/37.74356378,-122.41448627?heading=111`, check Map → City at
   1440 × 940 for both routes, then Back → Wander for the 11 surface
   nodes. No new access. Do not include Bernal Ridge as a second city.
-- `alaya-world --workspace <us-root> city san-francisco` (World dev.91)
+- `alaya-world --workspace <us-root> city san-francisco` (World dev.92)
   writes the reviewed shape to stdout. Keep generated snapshots out of Git here.
 
 ## Selection
@@ -271,7 +274,7 @@ from 0.095 to 0.08 m. Do not move the deck or the post stations.
 Pair [drawing profiles](art/drawings.json) with the [area and paint map](city.json).
 Keep the bridge deck, relief grid and survey contacts on their layout.
 
-Use World dev.91 and the matching portable Solo host:
+Use World dev.92 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-us package san-francisco > "$work/sf.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sf.bin"
@@ -283,7 +286,7 @@ need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.91 CLI from outside the proposed checkout:
+Run the trusted World dev.92 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-us assemble san-francisco "$inputs" "$new"
 
