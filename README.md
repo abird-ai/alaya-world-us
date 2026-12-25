@@ -8,6 +8,8 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 | Work | Source |
 | --- | --- |
+| Chicago Riverwalk, Loop and lakefront | [Coverage, assembly and rights](districts/chicago/README.md) |
+| Manhattan, from the Battery to Inwood | [Central Park, other walks and assembly](districts/new-york/README.md) |
 | San Francisco streets, terrain and rights | [Input notes](districts/san-francisco/README.md) and [geography compiler](districts/san-francisco/compile.py) |
 | Guides, routes, shore, grades and areas | [Places](districts/san-francisco/places.json), [layout](districts/san-francisco/layout.json) and [city](districts/san-francisco/city.json) |
 | Golden Gate and its approaches | [Crossing](districts/san-francisco/peninsula/golden-gate.json), [walk survey](districts/san-francisco/peninsula/survey.json) and [toll plaza](districts/san-francisco/peninsula/plaza.json) |
@@ -40,7 +42,7 @@ Local authoring only. No regional publication, national coverage or automatic ar
 
 ## Development
 
-With Bun 1.4.5 and the trusted local World dev.102 CLI, set `tool` to
+With Bun 1.4.5 and the trusted local World dev.105 CLI, set `tool` to
 the standalone `alaya-world.js` and `region` to this checkout's absolute
 path. No package has been published.
 
