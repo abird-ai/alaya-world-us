@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "way": 558731934,
+  "center": {"x": 4102.845, "z": -2834.72},
+  "angle": 0.9369713418889021,
+  "level": 3.5,
+  "name": "Ferry Building Marketplace",
+  "aisles": [-70.7, 0, 70.7],
+  "banks": [
+    {"side": -1, "from": -99.8, "to": -73, "shops": [
+      ["5", "Arquet", "kitchen"], ["5", "Parachute", "goods"]
+    ]},
+    {"side": -1, "from": -68.4, "to": -10, "shops": [
+      ["7", "Blue Bottle Coffee", "coffee"], ["9", "Epicurean Trader", "wine"],
+      ["13", "Fatted Calf", "deli"], ["15", "Acme Bread Company", "bread"],
+      ["17", "A16 La Pala", "kitchen"]
+    ]},
+    {"side": -1, "from": 4.35, "to": 68.4, "shops": [
+      ["45", "Delica", "deli"], ["23", "Ferry Plaza Wine Merchant", "wine"],
+      ["27", "Imperial Tea Court", "ceramics"], ["29", "Village Market", "produce"],
+      ["31", "Nopa Fish", "seafood"], ["33", "Lunette Cambodia", "kitchen"]
+    ]},
+    {"side": -1, "from": 79, "to": 99.8, "shops": [
+      ["37B", "Fog City Flea", "goods"], ["37A", "Book Passage", "books"],
+      ["39", "Benedetta", "goods"]
+    ]},
+    {"side": 1, "from": -99.8, "to": -78, "shops": [
+      ["6", "Gott’s Roadside", "kitchen"]
+    ]},
+    {"side": 1, "from": -68.4, "to": -4.35, "shops": [
+      ["K1", "Ocean Malasada", "bread"], ["K2", "The Frenchy Gourmet", "deli"],
+      ["8", "Humphry Slocombe", "sweet"], ["10", "Miette Patisserie", "sweet"],
+      ["12", "Heath Ceramics", "ceramics"], ["14", "Dandelion Chocolate", "sweet"],
+      ["16", "Tsar Nicoulai Caviar", "seafood"], ["K3", "Obour Foods", "deli"],
+      ["19", "Reem’s", "kitchen"], ["20", "El Porteño", "bread"]
+    ]},
+    {"side": 1, "from": 4.35, "to": 68.4, "shops": [
+      ["22", "Bay Crossings", "goods"], ["K5", "Nash Bakes", "bread"],
+      ["26", "Bernal Cutlery", "goods"], ["28", "Stonehouse Olive Oil", "wine"],
+      ["30", "Recchiuti Confections", "sweet"], ["32", "Mariposa Baking", "bread"],
+      ["34", "Far West Fungi", "produce"]
+    ]},
+    {"side": -2, "from": -68.4, "to": -31, "shops": [
+      ["41", "Señor Sisig", "kitchen"], ["11", "Hog Island Oyster Co.", "seafood"]
+    ]},
+    {"side": -2, "from": 13, "to": 32, "shops": [["44", "Cholita Linda", "kitchen"]]},
+    {"side": -2, "from": 57, "to": 68.4, "shops": [["46", "Red Bay Coffee", "coffee"]]},
+    {"side": 2, "from": -66, "to": -22, "shops": [
+      ["50A", "Peaches Patties", "bread"], ["54", "Fort Point Beer Co.", "wine"],
+      ["56", "Blue Bottle Coffee", "coffee"], ["58", "Mishka", "goods"]
+    ]},
+    {"side": 2, "from": 24, "to": 46, "shops": [["50", "Foodwise Farmers Market", "produce"]]}
+  ],
+  "signs": {
+    "water": "WATERFRONT   •   FERRIES", "street": "THE EMBARCADERO",
+    "market": "FERRY BUILDING MARKETPLACE", "port": "PORT OF", "city": "SAN FRANCISCO"
+  }
+}

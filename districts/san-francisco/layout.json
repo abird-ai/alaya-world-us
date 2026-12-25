@@ -6,6 +6,7 @@
   "groups": {},
   "parkland": "parkland.json",
   "elevation": "elevation.json",
+  "marketHall": "art/ferry-building.json",
   "peninsula": {
     "survey": "peninsula/survey.json",
     "wholeHeight": 46,

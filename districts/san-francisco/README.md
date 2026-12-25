@@ -188,7 +188,8 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
     every sixth vertex; nine columns by three lamps, always facing 0.7 rad.
   - City Hall: 30 m in SGC2, 95 m locally and on the horizon. Keep
     both the hall and the radio mast whole at the local window edge.
-  - Ferry clock: 15 m in SGC2, 78 m locally.
+  - Ferry clock: 15 m in SGC2. The older 78 m drawing remains a
+    silhouette; [Market Hall 1](#ferry-building-marketplace) owns the local wall.
   - Pagoda: keep source height zero and the 30 m local override separate.
     Never promote the local height into the distant skyline.
   - These are exterior drawings, not entrances or walkable roofs.
@@ -263,6 +264,34 @@ lamp stations, truss and arch, walk detail or railing under finish. The declared
 walk deck still owns height, width and landings: reducing visible detail
 does not change clearance. The suspension design binds to the survey
 from city → art. Seasonal haze and the local playlist live under city → visit.
+
+## Ferry Building Marketplace
+
+- San Francisco walk-v3: select [Market Hall 1](art/ferry-building.json)
+  with the downtown `clock` survey (50 vertices, way 558731934), matching
+  World compiler and client. Keep walk-v2 without it. No change to SGR1
+  access, shoreline or the Live room.
+- Local metres: southeast along +X, Embarcadero toward +Z. The 201 × 47 m
+  main block and projecting portico follow the mapped outline. The
+  tower is set back from the portico, not centred on the public aisle.
+  Use a 3.5 m floor and graded apron. Both ends and three cross passages
+  are public; no upper-floor, clock, pier, kitchen or staff access.
+- [Marketplace directory](https://www.ferrybuildingmarketplace.com/map/)
+  and [September 2026 plan](https://www.ferrybuildingmarketplace.com/wp-content/uploads/Building-Map-Sept-2026-2-scaled.png):
+  bays follow unit order. ±1 = southbound left (−, bay) and right (+,
+  street) banks; ±2 = waterfront and street-side signs. Equal divisions
+  within a bank approximate tenant widths; kiosks share the frontage.
+  No assertion of live tenancy, opening hours or exact displays.
+- [Port drawings](https://www.sfport.com/media/9504/download?inline=)
+  pp. 46–48, 75–76: use existing conditions, not proposed enclosures.
+  [SF Landmark 90](https://sfplanninggis.org/docs/landmarks_and_districts/LM90.pdf)
+  pp. 5–6 and [BCV](https://bcvarch.com/projects/commercial-community/case-studies-commercial/case-study-the-ferry-building-marketplace/)
+  distinguish the historic upper hall and narrower public market.
+  [Street](https://www.ferrybuildingmarketplace.com/wp-content/uploads/Ferry-Building-_-Featured.jpg),
+  [inside](https://www.ferrybuildingmarketplace.com/wp-content/uploads/Ferry-Building-_-0211.jpg)
+  and [bay](https://www.ferrybuildingmarketplace.com/wp-content/uploads/FerryBuilding6231-Cropped2.jpg)
+  photos inform the original geometry and finishes. No photos or plans
+  embedded; details are interpretive, not a measured as-built survey.
 
 ## Shore and harbor
 
