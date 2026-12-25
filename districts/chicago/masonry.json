@@ -1,0 +1,9 @@
+{
+  "schema":1,
+  "zones":[
+    {"bounds":{"west":-1995,"north":-710,"east":-1090,"south":-384},"floor":4.15,"drop":0.39,"rise":0.22,"paint":{"wall":"#a4624f","coping":"#e9d9ba","roof":"#837e75"}},
+    {"bounds":{"west":-1580,"north":-1090,"east":-998,"south":-725},"floor":4.25,"drop":0.43,"rise":0.23,"paint":{"wall":"#98614b","coping":"#cca984","roof":"#887b6c"}},
+    {"bounds":{"west":2030,"north":9430,"east":3030,"south":10056},"floor":4.25,"drop":0.29,"rise":0.37,"paint":{"wall":"#b2a58e","coping":"#e1d4bc","roof":"#827e72"}},
+    {"bounds":{"west":-720,"north":-3890,"east":-290,"south":-2940},"floor":3.35,"drop":0.36,"rise":0.21,"paint":{"wall":"#956152","coping":"#e7d7b9","roof":"#71685e"}}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema":1,"frame":"chicago-streets-v1","ways":{},"groups":{},
+  "trails":{"walk":{"center":{"x":710,"z":-870},"range":740,"closed":false,"offsets":[],
+    "paths":[[357517320,357517315,351483477,859922720,859922722,357517314,860885280,1276254486,363061163,357517309,357517307,861269493,1177917784,1177917782,1177917783,592158782]],
+    "ends":{"from":79801,"to":107775}}},
+  "parkland":"parkland.json",
+  "elevation":{
+    "schema":1,"grid":{"west":-6200,"north":-11200,"pitch":20,"columns":641,"rows":1201},"grade":[],
+    "paint":{"land":13221557,"water":3764356,"sea":3173802,"park":9559914,"bank":10591405},
+    "view":{"seaExtent":6100,"treeDetail":185},
+    "shore":{
+      "schema":1,"range":4100,"cut":0.1,"drop":0.65,"slope":12369317,"sand":15390899,"dune":13679493,
+      "beaches":[
+        {"north":-9910,"south":-9510,"side":"east","origin":{"x":-1050,"z":-9910},"slope":0.95},
+        {"north":-9510,"south":-9310,"side":"east","origin":{"x":-670,"z":-9510},"slope":0.92},
+        {"north":-4880,"south":-4160,"side":"east","origin":{"x":52,"z":-4880},"slope":0.33},
+        {"north":-4160,"south":-3660,"side":"east","origin":{"x":286,"z":-4160},"slope":0.3},
+        {"north":-2670,"south":-2425,"side":"east","origin":{"x":529,"z":-2670},"slope":0.24},
+        {"north":-1540,"south":-1455,"side":"east","origin":{"x":1486,"z":-1540},"slope":-0.97},
+        {"north":1640,"south":1945,"side":"east","origin":{"x":1910,"z":1640},"slope":-0.19},
+        {"north":4390,"south":4590,"side":"east","origin":{"x":1885,"z":4390},"slope":0.56},
+        {"north":6400,"south":6630,"side":"east","origin":{"x":2730,"z":6400},"slope":0.59},
+        {"north":8085,"south":8180,"side":"east","origin":{"x":3710,"z":8085},"slope":0.6},
+        {"north":9720,"south":10020,"side":"east","origin":{"x":4190,"z":9720},"slope":0.24},
+        {"north":10710,"south":10980,"side":"east","origin":{"x":4520,"z":10710},"slope":0.92}
+      ],
+      "shades":[
+        {"west":465,"north":-500,"east":1210,"south":1350,"color":8952169},
+        {"west":-1200,"north":-9930,"east":890,"south":-2740,"color":8889710},
+        {"west":790,"north":1350,"east":2300,"south":3170,"color":9220214},
+        {"west":3250,"north":9700,"east":5000,"south":11500,"color":9153393}
+      ]
+    }
+  }
+}

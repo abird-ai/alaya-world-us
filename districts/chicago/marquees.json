@@ -1,0 +1,10 @@
+{
+  "schema":1,"sites":[
+    {"center":{"x":183.5,"z":-585.62},"angle":1.55,"range":490,"width":13.5,"bottom":4.18,"post":0.095,"text":"CHICAGO",
+     "paint":{"board":"#a82528","pole":"#b69265","cap":"#ffdda0"}},
+    {"center":{"x":-2194.1,"z":-7494.5},"angle":0.78,"range":490,"width":13.9,"bottom":4.42,"post":0.15,"text":"WRIGLEY FIELD",
+     "paint":{"board":"#ac2934","pole":"#405342","cap":"#f2e0bd"}},
+    {"center":{"x":1681,"z":-1292},"angle":1.55,"range":490,"width":13,"bottom":4.04,"post":0.14,"text":"NAVY PIER",
+     "paint":{"board":"#234a64","pole":"#315160","cap":"#e3c790"}}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema":1,"sites":[
+    {"center":{"x":-167.53,"z":3043.14},"angle":3.122,"focus":{"x":-167.53,"z":3043.14},"range":680,
+     "post":6.94,"base":0.55,"column":0.34,"beam":15.6,
+     "roof":{"half":8.74,"flare":0.44,"rise":1.15,"eave":0.14,"ridge":0.2},
+     "paint":{"tile":"#304d4d","ridge":"#ab8552","beam":"#253e62","trim":"#e1b457","stone":"#676064","column":"#9d2827"}}
+  ]
+}
