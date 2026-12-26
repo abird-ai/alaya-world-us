@@ -197,6 +197,10 @@ python districts/san-francisco/compile.py "$pbf" "$dem" exports/sf
   signs, Dragon Gate, Powell car and squares, in that drawing order.
   Removing a group also removes its unused models and area references;
   this requires a new selection.
+- [F Market & Wharves](streetcar.md) is a separate surface electric
+  streetcar study. The [track and boarding points](streetcar.json)
+  follow both directions from Castro to Fisherman’s Wharf and back.
+  Travel is Solo; it does not replace shared street contacts.
 - [Powell turnaround](art/turnaround.json) owns the 648 m double track
   and cable slots, 5.5 m turntable radius and 2.43 × 8.24 m contact.
   The [stationary car](art/details.json) is a replaceable Detail 4
