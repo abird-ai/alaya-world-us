@@ -26,6 +26,10 @@
     "cycle": {
       "schema":1,"place":"east-beach-loop","pace":{"cycle":5,"shared":2.5,"raised":2},
       "route":{"center":{"x":-955,"z":-4004},"range":100,"ways":[24308180,443328977,659302846,69020309,443328989]}
+    },
+    "riders": {
+      "schema":1,"lanes":[{"step":65,"speed":4},{"step":79,"speed":4.6}],
+      "loop":{"route":"lap","offset":0.55}
     }
   },
   "layout": "layout.json",

@@ -21,7 +21,7 @@ return and choose a bench. `/cypress/alcove` enters beside one seat.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.102, its matching Solo client and
+- At the regional root, use World dev.106, its matching Solo client and
   the approved four-pack directory:
   `alaya-world --workspace . assemble cypress-gallery "$inputs" "$new"`.
   This does not register a destination or authorize publication.
@@ -36,6 +36,11 @@ leave the circuit. Zoom in on the map for the gold line.
 The 352 m centreline gives about 349 m of riding around the corners.
 The two connectors and East Beach Road use 2.5 m/s, the cycleway 5 m/s.
 For a gentler ride in a Solo copy, set `visit.cycle.pace.cycle` to 3.5.
+
+`visit.riders` uses `loop.route: "lap"` for the cycleway only. Resident
+cyclists keep right, 0.55 m from the centreline. Omit `visit.riders`
+to keep the guided lap without resident cyclists.
+
 The way IDs and joins follow the street database terms above. This is
 a simulation, not a route recommendation.
 
