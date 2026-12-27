@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "tideglass-house",
+  "key": "tideglass",
+  "region": "earth/us",
+  "canonical": "/us/tideglass-house",
+  "timeZone": "America/Los_Angeles",
+  "grid": {"frame":"sf-streets-v1","projection":"tangent","x":-122.44,"z":37.77,"east":88100,"south":111000},
+  "center": {"lat":37.80515315,"lon":-122.45065834},
+  "bounds": {"south":37.80315315,"north":37.80715315,"west":-122.45265834,"east":-122.44865834},
+  "chart": {"x":-939,"z":-3902,"width":500,"height":400},
+  "traffic": "right",
+  "speed": "mph",
+  "packs": {"roads":{"bytes":6852164,"sha256":"03fee41323ebd078ff9a1c8197d0f3e7916171e2e9fcce5abc162de263f8ea9c"},"context":{"bytes":17742609,"sha256":"642fe3dca5619f6af0033063f7f00c241b915604f611b24559c7bfe858f21e80"},"detail":{"bytes":537516,"sha256":"27726170f4d6771fd3e0fc215dbf17d6e5128947b648ce770cf878fe89bb2d26"},"relief":{"bytes":1320486,"sha256":"1de7980340a8ba8fa1acfc3b8744b9182480592dc565bbeb295f71706ad4c5c0"}},
+  "arrival": "tideglass-door",
+  "walkFrame": "tideglass/walk-v1",
+  "walks": [],
+  "highlights": ["tideglass-door"],
+  "prominent": [],
+  "featured": [],
+  "roadLabels": [],
+  "labelScale": 1,
+  "scene": "streets",
+  "visit": {
+    "range":1900,"panorama":"open","waters":"none","trails":"none","levels":"tideglass-door",
+    "cycle": {
+      "schema":1,"place":"tideglass-loop","pace":{"cycle":5,"shared":2.5,"raised":2},
+      "route":{"center":{"x":-955,"z":-4004},"range":100,"ways":[24308180,443328977,659302846,69020309,443328989]}
+    },
+    "riders": {
+      "schema":1,"lanes":[{"step":65,"speed":4},{"step":79,"speed":4.6}],
+      "loop":{"route":"lap","offset":0.55}
+    }
+  },
+  "layout": "layout.json",
+  "areas": {"hall":["layout.landing"]},
+  "art": {"details":"details.json","leisure":"leisure.json"}
+}

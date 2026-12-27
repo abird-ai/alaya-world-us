@@ -1,0 +1,6 @@
+[
+  {"id":"tideglass-house","name":"Tideglass House","path":"","entry":"tideglass-door","icon":"leaf"},
+  {"id":"tideglass-door","name":"Amber Arcade","path":"/front","start":{"view":{"lat":37.80497297,"lon":-122.45066969},"heading":0},"camera":{"pitch":0.15,"lift":0.35,"distance":6},"icon":"landmark","caption":"Walk under four blue breakers into the tidepool reading room"},
+  {"id":"tideglass-loop","name":"Ebb Tide Loop","path":"/loop","start":{"view":{"lat":37.80622095,"lon":-122.45020692},"heading":261},"icon":"leaf","caption":"Pedal west on the beach path and coast back along East Beach Road"},
+  {"id":"tideglass-seat","name":"Slack Water Alcove","path":"/alcove","start":{"view":{"lat":37.80514324,"lon":-122.45072645},"heading":0},"icon":"leaf","caption":"Settle on the west bench for one more chapter"}
+]

@@ -18,6 +18,10 @@ editable Detail 4 JSON is the source, not generated mesh output. Districts
 reference each drawing by region-root path and supply their own surveys.
 This does not define a general asset interchange format.
 
+[Breaker](tideglass/breaker.json) is an original MIT-licensed Detail 4
+drawing for [Tideglass House](../districts/tideglass-house/README.md).
+One wave canopy, four mounts, two regional paint schemes.
+
 [Sound ferries](sound-ferries/deckhouses.py) shares a generator between
 two ships. Original Ālaya art under the repository MIT license. See
 [New London](../districts/new-london/README.md) for offline preparation.

@@ -14,8 +14,9 @@ its factual reconstruction are distinct.
 
 [San Francisco](san-francisco/README.md) owns the initial citywide street and elevation selection.
 
-[Cypress Gallery](cypress-gallery/README.md) is a fictional walk-in hall
-and roof lift on the San Francisco street grid. Local study only.
+[Cypress Gallery](cypress-gallery/README.md) and
+[Tideglass House](tideglass-house/README.md) are alternative walk-in
+halls on the same San Francisco site. Select one at a time. Local studies only.
 
 [Bernal Ridge](bernal-ridge/README.md) pairs the USGS relief grid with
 a fictional kite display on ordinary streets. Local study only.

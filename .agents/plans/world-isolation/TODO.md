@@ -34,6 +34,14 @@ Removing 18 Race Point treads changed only the harbour area. The installed
 client lost 216 triangles, reopened offline and restored the original
 with the same camera and access. No fresh map extraction or boarding.
 
+[Tideglass House](../../../districts/tideglass-house/README.md) compiled in
+isolation with World dev.120 and no new SDK or application provider.
+The four breakers share one library drawing. On the 4.2 m pad, the
+original and refit decks reached 11.4 and 12.3 m. Both front walks,
+lift trips and free bench visits passed on desktop GPU Solo.
+Same executable files before and after removing one pier and drawing.
+No new survey, shared-room or publication approval.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,
