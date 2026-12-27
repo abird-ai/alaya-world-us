@@ -2,6 +2,7 @@
 import argparse
 import gzip
 from hashlib import sha256
+from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
 from world_streets import context, marker, transport
@@ -122,6 +123,27 @@ def write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':'))+'\n', encoding='utf-8')
 
 
+def write_deckhouses(root, district):
+    library = Path('library/sound-ferries')
+    # Load only the generator beside this study, never code from a CLI input.
+    spec = spec_from_file_location('sound_ferries', HERE.resolve().parents[2]/library/'deckhouses.py')
+    generator = module_from_spec(spec)
+    spec.loader.exec_module(generator)
+    models = generator.deckhouses()
+
+    race = dict(x=564, y=0, z=-235, angle=1.963, range=370)
+    mun = dict(x=620.7, y=0, z=-278.3, angle=1.375, range=370)
+    mounts = {'race-far': race, 'race-aft': race, 'race-beam': race, 'race-forward': race,
+              'race-stair': race, 'mun-far': mun, 'mun-near': mun}
+    (root/library).mkdir(parents=True)
+    details = {}
+    for name, pose in mounts.items():
+        model = library/(name+'.json')
+        write(root/model, models[name])
+        details[name] = dict(place='new-london-port-ferries', model=model.as_posix(), instances=[pose])
+    write(district/'deckhouses.json', details)
+
+
 def prepare(us, maps, dest, places=None, reuse=False):
     packs = ({k: (maps/'inputs'/(k+'.bin')).read_bytes() for k in ('roads', 'detail', 'context', 'relief')}
              if reuse else geography(maps))
@@ -146,6 +168,7 @@ def prepare(us, maps, dest, places=None, reuse=False):
     spec['art']['streetLife'] = json.loads(Path(__file__).with_name('street-life.json').read_text())
     spec['art']['gatherings'] = json.loads((HERE/'gatherings.json').read_text())
     spec['art']['depot'] = json.loads((HERE/'depot.json').read_text())
+    write_deckhouses(dest/'source', source)
     shutil.copyfile(Path(__file__).with_name('railway.json'), source/'railway.json')
     spec['art']['railway'] = 'railway.json'
     grounds = json.loads((HERE/'grounds.json').read_text())

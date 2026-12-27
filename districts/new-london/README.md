@@ -17,7 +17,13 @@
   siding empty. [Street life](study/street-life.json) sets vehicle mix,
   ordinary walkers and camera links. The [depot](study/depot.json)
   owns the surveyed station and plaza. Keep the curved platform on
-  the railway grade. Other landmarks still need client support.
+  the railway grade.
+- [Fishers Island deckhouses](../../library/sound-ferries/deckhouses.py)
+  are original artistic interpretations, not vessel plans. Edit the shared
+  cabins, railings and bridge or one ship’s stair and fittings. The two
+  editions per ship are alternatives, not overlapping layers. Keep both
+  hulls at sea level; no boarding, contact, route or timetable.
+  The matching client supplies hulls, lettering and pennants.
 
 Run in an isolated, unprivileged environment from this regional root.
 Use a read-only copy of [World](https://github.com/abird-ai/alaya-world)
@@ -38,5 +44,10 @@ bun --no-env-file --no-install "$WORLD/src/cli.ts" --workspace "$work/edition/so
 jq -s '{schema:1,cities:.}' "$work/row.json" > "$work/world/selection.json"
 ```
 
-For guide or group edits use `prepare.py --reuse . PREVIOUS_EDITION NEW_EDITION`.
-An empty `groups` array removes these gatherings, not ordinary walkers.
+For guide, group or deckhouse edits run
+`python3 -B "$d/prepare.py" --reuse . PREVIOUS_EDITION NEW_EDITION`
+with the same `PYTHONPATH`. Keep the regional directory layout. Reuse
+checks the four prior packs and needs no extraction dependencies. Assembly
+reads only the new workspace, including seven generated Detail 4 drawings
+in the harbour area. Do not commit the generated JSON. An empty `groups`
+array removes these gatherings, not ordinary walkers.

@@ -26,6 +26,14 @@ explicit seating. Removing one copper fan and its pier allowed another
 11.55 m of walking. One installed Solo client, including offline return
 and restoration. No new geographic access or sharing.
 
+[Fishers Island deckhouses](../../../library/sound-ferries/deckhouses.py):
+isolated reuse matched all four New London packs. Seven drawings shared
+by two views of each vessel. All 17 harbour and cutoff views matched the
+signed renderer; the original and alternate builds shared all 58 scripts.
+Removing 18 Race Point treads changed only the harbour area. The installed
+client lost 216 triangles, reopened offline and restored the original
+with the same camera and access. No fresh map extraction or boarding.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,

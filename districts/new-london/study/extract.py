@@ -6,7 +6,6 @@ from hashlib import file_digest
 import json
 from pathlib import Path
 from world_streets import read
-import osmium as osm
 
 SOURCE = 'https://download.geofabrik.de/north-america/us/connecticut/connecticut-261225.osm.pbf'
 SHA256 = '5073f3f0d0786499823ef3454d7b7ea4a2615404c6b30412bc745955832cce11'
@@ -22,6 +21,7 @@ def xy(n):
 
 
 def coast(source):
+    import osmium as osm
     ways = (osm.FileProcessor(source).with_locations('sparse_file_array')
             .with_filter(osm.filter.EntityFilter(osm.osm.WAY))
             .with_filter(osm.filter.TagFilter(('natural', 'coastline'))))
@@ -32,6 +32,7 @@ def coast(source):
 
 def cover(source, path):
     """Only parking finishes and woodland identifiers needed by the art layer."""
+    import osmium as osm
     from shapely import Polygon
     lots, woods, clearings = [], [], []
 

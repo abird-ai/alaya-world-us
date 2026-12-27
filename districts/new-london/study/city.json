@@ -11,6 +11,10 @@
     ["Williams","Williams Street"],["Huntington","Huntington Street"],["Ocean","Ocean Avenue"]],
   "visit":{"range":4350,"panorama":"open","waters":"none","trails":"follow",
     "climate":{"cloud":[0.41,-0.13],"mist":[0.18,-0.04],"warm":0.43,"evergreen":0.23}},
-  "layout":"layout.json", "art":{"horizon":"horizon.json"},
-  "areas":{"estuary":["layout.elevation","layout.trails","art.horizon"]}
+  "layout":"layout.json", "art":{"horizon":"horizon.json","details":"deckhouses.json"},
+  "areas":{
+    "estuary":["layout.elevation","layout.trails","art.horizon"],
+    "harbour":["art.details.race-far","art.details.race-aft","art.details.race-beam",
+      "art.details.race-forward","art.details.race-stair","art.details.mun-far","art.details.mun-near"]
+  }
 }

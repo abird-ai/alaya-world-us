@@ -17,3 +17,7 @@ central library only when reuse justifies it.
 editable Detail 4 JSON is the source, not generated mesh output. Districts
 reference each drawing by region-root path and supply their own surveys.
 This does not define a general asset interchange format.
+
+[Sound ferries](sound-ferries/deckhouses.py) shares a generator between
+two ships. Original Ālaya art under the repository MIT license. See
+[New London](../districts/new-london/README.md) for offline preparation.
