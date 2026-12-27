@@ -1,5 +1,16 @@
 {
-  "schema": 1,
+  "schema": 2,
+  "service": {
+    "name": "F Market & Wharves",
+    "via": "MARKET",
+    "termini": [["13311", "Castro"], ["15184", "Fisherman’s Wharf"]],
+    "shared": ["14513", "17283"],
+    "median": [["14532", "14501"], ["14502", "14534"]],
+    "closeView": [["13092", "13095"]],
+    "operator": "SAN FRANCISCO   •   MUNICIPAL RAILWAY",
+    "car": "1051",
+    "cards": ["RIDE THE WATERFRONT", "PLEASE  MOVE  TO  THE  REAR"]
+  },
   "frame": "sf/tangent-122.44w-37.77n-walk-v3",
   "units": "metres east,south",
   "credit": "© OpenStreetMap contributors",

@@ -116,6 +116,8 @@
   "roadLabels": [],
   "walks": [],
   "art": {
+    "gatherings": "gatherings.json",
+    "streetcar": "streetcar.json",
     "drawings": "art/drawings.json",
     "lettering": {
       "shops": ["O R R I S", "ATELIER", "K O P I", "Paper & Ink", "G A L L E R Y"]

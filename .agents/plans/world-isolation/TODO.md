@@ -8,6 +8,18 @@ The [local selection](../../../districts/san-francisco/README.md#city-selection)
 has street, detail, context and relief inputs and existing structure and
 span recipes. Complete regional independence remains unproven.
 
+OW10.8: [walking editions](../../../districts/README.md#local-walking-editions)
+own NYC, Chicago and New London preparation and groups. World dev.107
+also selects [F service](../../../districts/san-francisco/streetcar.md),
+SF gatherings and Connecticut ground cover. Isolated preparation matched
+all four Connecticut packs; NYC and Chicago reused the prior geography.
+The station pair changed on the same Solo client; F boarding and arrival
+passed. World dev.108 adds street life for all three walking editions
+and static rail surveys for Chicago and Connecticut. Rail geometry and
+contacts matched at eleven sampled windows. A train and an empty siding
+ran on the same client. No new shared selection. Landmark construction
+remains open.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,

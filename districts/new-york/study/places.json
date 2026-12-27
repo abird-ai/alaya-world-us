@@ -1,0 +1,4239 @@
+[
+  {
+    "id": "nyc-midtown-cathedral",
+    "name": "Saint Patrick’s Cathedral",
+    "path": "/midtown-cathedral",
+    "start": {
+      "view": {
+        "lat": 40.758793156,
+        "lon": -73.976845735
+      },
+      "heading": 118.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.254,
+      "lift": 2.08,
+      "distance": 5.46,
+      "fov": 1.42
+    }
+  },
+  {
+    "id": "nyc-midtown-nave",
+    "name": "Saint Patrick’s · nave",
+    "path": "/midtown-nave",
+    "start": {
+      "view": {
+        "lat": 40.758681945,
+        "lon": -73.976577251
+      },
+      "heading": 118.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.168,
+      "lift": 1.39,
+      "distance": 4.46,
+      "fov": 1.33
+    }
+  },
+  {
+    "id": "nyc-midtown-fifth",
+    "name": "Fifth Avenue · the west front",
+    "path": "/midtown-fifth",
+    "start": {
+      "view": {
+        "lat": 40.758901846,
+        "lon": -73.97710782
+      },
+      "heading": 118.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.632,
+      "lift": 2.68,
+      "distance": 3.61,
+      "fov": 1.485
+    }
+  },
+  {
+    "id": "nyc-midtown-rock",
+    "name": "Rockefeller Plaza",
+    "path": "/midtown-rock",
+    "start": {
+      "view": {
+        "lat": 40.758704908,
+        "lon": -73.978582583
+      },
+      "heading": 299.35
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.267,
+      "lift": 2.24,
+      "distance": 4.96,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-midtown-terminal",
+    "name": "Grand Central · East 42nd",
+    "path": "/midtown-terminal",
+    "start": {
+      "view": {
+        "lat": 40.751924809,
+        "lon": -73.977442417
+      },
+      "heading": 350
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.312,
+      "lift": 2.31,
+      "distance": 4.88,
+      "fov": 1.31
+    }
+  },
+  {
+    "id": "nyc-midtown-chrysler",
+    "name": "Chrysler Building · Lexington",
+    "path": "/midtown-chrysler",
+    "start": {
+      "view": {
+        "lat": 40.751824674,
+        "lon": -73.975881517
+      },
+      "heading": 118.98
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.347,
+      "lift": 2.43,
+      "distance": 3.78,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-midtown-empire",
+    "name": "Empire State · Fifth Avenue",
+    "path": "/midtown-empire",
+    "start": {
+      "view": {
+        "lat": 40.748049527,
+        "lon": -73.984729739
+      },
+      "heading": 299.17
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.391,
+      "lift": 2.68,
+      "distance": 4.43,
+      "fov": 1.34
+    }
+  },
+  {
+    "id": "nyc-midtown-paramount",
+    "name": "Paramount Building",
+    "path": "/midtown-paramount",
+    "start": {
+      "view": {
+        "lat": 40.757142548,
+        "lon": -73.98591564
+      },
+      "heading": 258
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.435,
+      "lift": 2.62,
+      "distance": 3.9,
+      "fov": 1.44
+    }
+  },
+  {
+    "id": "nyc-midtown-broadway",
+    "name": "Broadway · theatre lights",
+    "path": "/midtown-broadway",
+    "start": {
+      "view": {
+        "lat": 40.756791355,
+        "lon": -73.986079384
+      },
+      "heading": 17
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.103,
+      "lift": 1.72,
+      "distance": 5.12,
+      "fov": 1.32
+    }
+  },
+  {
+    "id": "nyc-midtown-crossroads",
+    "name": "One Times Square",
+    "path": "/midtown-crossroads",
+    "start": {
+      "view": {
+        "lat": 40.757609725,
+        "lon": -73.985611256
+      },
+      "heading": 207
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.136,
+      "lift": 1.97,
+      "distance": 5.72,
+      "fov": 1.24
+    }
+  },
+  {
+    "id": "nyc-midtown-duffy",
+    "name": "Father Duffy Square",
+    "path": "/midtown-duffy",
+    "start": {
+      "view": {
+        "lat": 40.75889158,
+        "lon": -73.985067536
+      },
+      "heading": 18.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.179,
+      "lift": 2.19,
+      "distance": 4.01,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-midtown-marquis",
+    "name": "West 45th · theatre district",
+    "path": "/midtown-marquis",
+    "start": {
+      "view": {
+        "lat": 40.758597569,
+        "lon": -73.985343128
+      },
+      "heading": 210.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.214,
+      "lift": 2.21,
+      "distance": 4.63,
+      "fov": 1.29
+    }
+  },
+  {
+    "id": "nyc-midtown-spire",
+    "name": "Empire State · looking up",
+    "path": "/midtown-spire",
+    "start": {
+      "view": {
+        "lat": 40.74887186,
+        "lon": -73.985343839
+      },
+      "heading": 210.36
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -1.013,
+      "lift": 2.96,
+      "distance": 2.27,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-midtown-vault",
+    "name": "Saint Patrick’s · ribbed vault",
+    "path": "/midtown-vault",
+    "start": {
+      "view": {
+        "lat": 40.75859919,
+        "lon": -73.976377607
+      },
+      "heading": 118.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.635,
+      "lift": 2.41,
+      "distance": 3.24,
+      "fov": 1.36
+    }
+  },
+  {
+    "id": "nyc-midtown-playbill",
+    "name": "The Marquis · canopy",
+    "path": "/midtown-playbill",
+    "start": {
+      "view": {
+        "lat": 40.758223683,
+        "lon": -73.985575355
+      },
+      "heading": 323
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.19,
+      "lift": 1.66,
+      "distance": 4.18,
+      "fov": 1.25
+    }
+  },
+  {
+    "id": "nyc-midtown-crown",
+    "name": "Chrysler · steel crown",
+    "path": "/midtown-crown",
+    "start": {
+      "view": {
+        "lat": 40.750148312,
+        "lon": -73.977120616
+      },
+      "heading": 43.07
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.793,
+      "lift": 2.97,
+      "distance": 2.98,
+      "fov": 0.762
+    }
+  },
+  {
+    "id": "nyc-midtown-herald",
+    "name": "Herald Square · Empire State",
+    "path": "/midtown-herald",
+    "start": {
+      "view": {
+        "lat": 40.749924899,
+        "lon": -73.987799052
+      },
+      "heading": 132.92
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.848,
+      "lift": 2.94,
+      "distance": 2.81,
+      "fov": 0.883
+    }
+  },
+  {
+    "id": "nyc-midtown-library",
+    "name": "New York Public Library",
+    "path": "/midtown-library",
+    "start": {
+      "view": {
+        "lat": 40.75292787,
+        "lon": -73.981535545
+      },
+      "heading": 297.9
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.21,
+      "lift": 1.8,
+      "distance": 2.16,
+      "fov": 1.2
+    }
+  },
+  {
+    "id": "nyc-midtown-bryant",
+    "name": "Bryant Park · the lawn",
+    "path": "/midtown-bryant",
+    "start": {
+      "view": {
+        "lat": 40.753941738,
+        "lon": -73.983872275
+      },
+      "heading": 127.1
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.108,
+      "lift": 1.96,
+      "distance": 4.21,
+      "fov": 1.174
+    }
+  },
+  {
+    "id": "nyc-midtown-lowell",
+    "name": "Bryant Park · Lowell Fountain",
+    "path": "/midtown-lowell",
+    "start": {
+      "view": {
+        "lat": 40.754111301,
+        "lon": -73.984132583
+      },
+      "heading": 168.9
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.283,
+      "lift": 2.66,
+      "distance": 4.23,
+      "fov": 1.192
+    }
+  },
+  {
+    "id": "nyc-village-st-luke",
+    "name": "St. Luke in the Fields",
+    "path": "/village-st-luke",
+    "start": {
+      "view": {
+        "lat": 40.732356326,
+        "lon": -74.006638981
+      },
+      "heading": 277.04
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.042,
+      "lift": 1.74,
+      "distance": 3.15,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-village-st-luke-nave",
+    "name": "St. Luke’s nave",
+    "path": "/village-st-luke-nave",
+    "start": {
+      "view": {
+        "lat": 40.732376497,
+        "lon": -74.006853436
+      },
+      "heading": 277.04
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.126,
+      "lift": 1.69,
+      "distance": 1.52,
+      "fov": 1.15
+    }
+  },
+  {
+    "id": "nyc-village-hudson",
+    "name": "Hudson and Grove",
+    "path": "/village-hudson",
+    "start": {
+      "view": {
+        "lat": 40.73241729,
+        "lon": -74.006373815
+      },
+      "heading": 258.86
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.11,
+      "lift": 2.54,
+      "distance": 4.24,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-village-grove-court",
+    "name": "Grove Court",
+    "path": "/village-grove-court",
+    "start": {
+      "view": {
+        "lat": 40.732402161,
+        "lon": -74.005757227
+      },
+      "heading": 188.95
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.039,
+      "lift": 2.07,
+      "distance": 2.57,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-village-cherry-lane",
+    "name": "Cherry Lane Theatre",
+    "path": "/village-cherry-lane",
+    "start": {
+      "view": {
+        "lat": 40.731441063,
+        "lon": -74.005344076
+      },
+      "heading": 194.44
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.064,
+      "lift": 1.66,
+      "distance": 1.24,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-village-perry",
+    "name": "Perry Street brownstones",
+    "path": "/village-perry",
+    "start": {
+      "view": {
+        "lat": 40.735533543,
+        "lon": -74.003671682
+      },
+      "heading": 207.8
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.036,
+      "lift": 2.1,
+      "distance": 1.75,
+      "fov": 1.16
+    }
+  },
+  {
+    "id": "nyc-village-perry-stoops",
+    "name": "Along the Perry Street stoops",
+    "path": "/village-perry-stoops",
+    "start": {
+      "view": {
+        "lat": 40.735398739,
+        "lon": -74.003954384
+      },
+      "heading": 98.64
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.058,
+      "lift": 1.74,
+      "distance": 1.45,
+      "fov": 1.11
+    }
+  },
+  {
+    "id": "nyc-village-vanguard",
+    "name": "Village Vanguard",
+    "path": "/village-vanguard",
+    "start": {
+      "view": {
+        "lat": 40.735961099,
+        "lon": -74.001603555
+      },
+      "heading": 2.28
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.026,
+      "lift": 1.79,
+      "distance": 1.94,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-village-three-lives",
+    "name": "Three Lives & Company",
+    "path": "/village-three-lives",
+    "start": {
+      "view": {
+        "lat": 40.734517695,
+        "lon": -74.001500592
+      },
+      "heading": 185.27
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.064,
+      "lift": 2.06,
+      "distance": 1.32,
+      "fov": 1.01
+    }
+  },
+  {
+    "id": "nyc-village-stonewall",
+    "name": "Stonewall Inn",
+    "path": "/village-stonewall",
+    "start": {
+      "view": {
+        "lat": 40.733615489,
+        "lon": -74.00217891
+      },
+      "heading": 8.13
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.041,
+      "lift": 2.13,
+      "distance": 2.26,
+      "fov": 0.96
+    }
+  },
+  {
+    "id": "nyc-village-blue-note",
+    "name": "Blue Note Jazz Club",
+    "path": "/village-blue-note",
+    "start": {
+      "view": {
+        "lat": 40.730754435,
+        "lon": -74.000676896
+      },
+      "heading": 322.48
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.059,
+      "lift": 1.87,
+      "distance": 2.28,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-village-arch",
+    "name": "Washington Square Arch",
+    "path": "/village-arch",
+    "start": {
+      "view": {
+        "lat": 40.730996038,
+        "lon": -73.997295261
+      },
+      "heading": 31.55
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.143,
+      "lift": 2.87,
+      "distance": 5.91,
+      "fov": 1.07
+    }
+  },
+  {
+    "id": "nyc-village-arch-passage",
+    "name": "Beneath Washington Square Arch",
+    "path": "/village-arch-passage",
+    "start": {
+      "view": {
+        "lat": 40.731227105,
+        "lon": -73.997094787
+      },
+      "heading": 213.9
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.016,
+      "lift": 1.85,
+      "distance": 3.63,
+      "fov": 1.02
+    }
+  },
+  {
+    "id": "nyc-village-fountain",
+    "name": "Washington Square Fountain",
+    "path": "/village-fountain",
+    "start": {
+      "view": {
+        "lat": 40.730657632,
+        "lon": -73.997410782
+      },
+      "heading": 359.88
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.103,
+      "lift": 2.31,
+      "distance": 3.27,
+      "fov": 1.16
+    }
+  },
+  {
+    "id": "nyc-village-minetta",
+    "name": "Minetta Tavern",
+    "path": "/village-minetta",
+    "start": {
+      "view": {
+        "lat": 40.730013327,
+        "lon": -74.000394787
+      },
+      "heading": 258.19
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.048,
+      "lift": 2.02,
+      "distance": 1.48,
+      "fov": 0.95
+    }
+  },
+  {
+    "id": "nyc-village-players-theatre",
+    "name": "Players Theatre and Cafe Wha?",
+    "path": "/village-players-theatre",
+    "start": {
+      "view": {
+        "lat": 40.729978298,
+        "lon": -74.000577251
+      },
+      "heading": 20.77
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.108,
+      "lift": 1.83,
+      "distance": 1.8,
+      "fov": 1.05
+    }
+  },
+  {
+    "id": "nyc-village-comedy-cellar",
+    "name": "Comedy Cellar",
+    "path": "/village-comedy-cellar",
+    "start": {
+      "view": {
+        "lat": 40.730178838,
+        "lon": -74.000409123
+      },
+      "heading": 235.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.054,
+      "lift": 1.72,
+      "distance": 1.79,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-village-caffe-reggio",
+    "name": "Caffe Reggio",
+    "path": "/village-caffe-reggio",
+    "start": {
+      "view": {
+        "lat": 40.730274021,
+        "lon": -74.000175829
+      },
+      "heading": 281.57
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.049,
+      "lift": 1.82,
+      "distance": 1.31,
+      "fov": 0.92
+    }
+  },
+  {
+    "id": "nyc-village-johns-bleecker",
+    "name": "John’s of Bleecker Street",
+    "path": "/village-johns-bleecker",
+    "start": {
+      "view": {
+        "lat": 40.731739577,
+        "lon": -74.003220853
+      },
+      "heading": 211.25
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.078,
+      "lift": 1.92,
+      "distance": 1.68,
+      "fov": 1.01
+    }
+  },
+  {
+    "id": "nyc-village-bleecker-market",
+    "name": "Bleecker Street food shops",
+    "path": "/village-bleecker-market",
+    "start": {
+      "view": {
+        "lat": 40.731015759,
+        "lon": -74.002827725
+      },
+      "heading": 275.64
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.086,
+      "lift": 1.71,
+      "distance": 1.13,
+      "fov": 1.17
+    }
+  },
+  {
+    "id": "nyc-soho-saint-anthony",
+    "name": "St Anthony of Padua · Sullivan Street",
+    "path": "/soho-saint-anthony",
+    "start": {
+      "view": {
+        "lat": 40.727353264,
+        "lon": -74.001575711
+      },
+      "heading": 122.09
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.11,
+      "lift": 2.31,
+      "distance": 4.18,
+      "fov": 1.21
+    }
+  },
+  {
+    "id": "nyc-soho-nave",
+    "name": "St Anthony of Padua · Rear pews",
+    "path": "/soho-nave",
+    "start": {
+      "view": {
+        "lat": 40.727279874,
+        "lon": -74.001421682
+      },
+      "heading": 122.09
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.23,
+      "lift": 2.31,
+      "distance": 2.83,
+      "fov": 1.19
+    }
+  },
+  {
+    "id": "nyc-soho-houston",
+    "name": "West Houston · St Anthony’s wheel window",
+    "path": "/soho-houston",
+    "start": {
+      "view": {
+        "lat": 40.72752643,
+        "lon": -74.001593009
+      },
+      "heading": 165.98
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.365,
+      "lift": 2.95,
+      "distance": 5.48,
+      "fov": 1.25
+    }
+  },
+  {
+    "id": "nyc-soho-fanelli",
+    "name": "Fanelli Cafe · Prince and Mercer",
+    "path": "/soho-fanelli",
+    "start": {
+      "view": {
+        "lat": 40.724629986,
+        "lon": -73.998679621
+      },
+      "heading": 224.48
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.125,
+      "lift": 2.39,
+      "distance": 3.67,
+      "fov": 1.09
+    }
+  },
+  {
+    "id": "nyc-soho-judd",
+    "name": "101 Spring Street · Judd Foundation",
+    "path": "/soho-judd",
+    "start": {
+      "view": {
+        "lat": 40.723444304,
+        "lon": -73.999537796
+      },
+      "heading": 61.39
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.19,
+      "lift": 2.85,
+      "distance": 5.1,
+      "fov": 1.21
+    }
+  },
+  {
+    "id": "nyc-soho-balthazar",
+    "name": "Balthazar · Spring Street",
+    "path": "/soho-balthazar",
+    "start": {
+      "view": {
+        "lat": 40.722756596,
+        "lon": -73.998309953
+      },
+      "heading": 147.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.035,
+      "lift": 1.93,
+      "distance": 3.12,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-soho-haughwout",
+    "name": "Haughwout Building · Broadway",
+    "path": "/soho-haughwout",
+    "start": {
+      "view": {
+        "lat": 40.721798919,
+        "lon": -73.999737915
+      },
+      "heading": 68.84
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.21,
+      "lift": 3,
+      "distance": 7.16,
+      "fov": 1.33
+    }
+  },
+  {
+    "id": "nyc-soho-greene",
+    "name": "Greene Street · Gunther Building",
+    "path": "/soho-greene",
+    "start": {
+      "view": {
+        "lat": 40.72247348,
+        "lon": -74.001540166
+      },
+      "heading": 248.1
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.124,
+      "lift": 2.5,
+      "distance": 4.23,
+      "fov": 1.19
+    }
+  },
+  {
+    "id": "nyc-soho-eden",
+    "name": "Eden Gallery · Greene and Broome",
+    "path": "/soho-eden",
+    "start": {
+      "view": {
+        "lat": 40.722692571,
+        "lon": -74.001368602
+      },
+      "heading": 3.39
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.083,
+      "lift": 2.1,
+      "distance": 4.31,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-soho-drawing-center",
+    "name": "The Drawing Center · Wooster Street",
+    "path": "/soho-drawing-center",
+    "start": {
+      "view": {
+        "lat": 40.722329221,
+        "lon": -74.002744787
+      },
+      "heading": 343.2
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.095,
+      "lift": 2.4,
+      "distance": 3.44,
+      "fov": 1.17
+    }
+  },
+  {
+    "id": "nyc-soho-ladder-eight",
+    "name": "Ladder 8 · North Moore Street",
+    "path": "/soho-ladder-eight",
+    "start": {
+      "view": {
+        "lat": 40.719720126,
+        "lon": -74.0066641
+      },
+      "heading": 133.95
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.299,
+      "lift": 2.92,
+      "distance": 6.19,
+      "fov": 1.26
+    }
+  },
+  {
+    "id": "nyc-soho-staple",
+    "name": "Staple Street skybridge",
+    "path": "/soho-staple",
+    "start": {
+      "view": {
+        "lat": 40.71849158,
+        "lon": -74.009382701
+      },
+      "heading": 189.1
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.158,
+      "lift": 2.24,
+      "distance": 3.45,
+      "fov": 1.06
+    }
+  },
+  {
+    "id": "nyc-soho-odeon",
+    "name": "The Odeon · West Broadway",
+    "path": "/soho-odeon",
+    "start": {
+      "view": {
+        "lat": 40.717038811,
+        "lon": -74.007882938
+      },
+      "heading": 190.75
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.091,
+      "lift": 2.21,
+      "distance": 4.41,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-soho-warren",
+    "name": "The Mysterious Bookshop · Warren Street",
+    "path": "/soho-warren",
+    "start": {
+      "view": {
+        "lat": 40.714852859,
+        "lon": -74.009310071
+      },
+      "heading": 67.51
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.06,
+      "lift": 1.97,
+      "distance": 2.3,
+      "fov": 1.17
+    }
+  },
+  {
+    "id": "nyc-soho-spring-engine",
+    "name": "New York City Fire Museum · Spring Street",
+    "path": "/soho-spring-engine",
+    "start": {
+      "view": {
+        "lat": 40.725840522,
+        "lon": -74.006840284
+      },
+      "heading": 198.69
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.229,
+      "lift": 2.76,
+      "distance": 2.21,
+      "fov": 1.16
+    }
+  },
+  {
+    "id": "nyc-soho-crosby",
+    "name": "Housing Works Bookstore · Crosby Street",
+    "path": "/soho-crosby",
+    "start": {
+      "view": {
+        "lat": 40.7245457,
+        "lon": -73.996464929
+      },
+      "heading": 3.47
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.091,
+      "lift": 2.21,
+      "distance": 3.33,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-soho-leslie-lohman",
+    "name": "Leslie-Lohman Museum · Grand and Wooster",
+    "path": "/soho-leslie-lohman",
+    "start": {
+      "view": {
+        "lat": 40.721928951,
+        "lon": -74.002963626
+      },
+      "heading": 190.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.117,
+      "lift": 2.49,
+      "distance": 4.24,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-soho-bubbys",
+    "name": "Bubby’s · Hudson and North Moore",
+    "path": "/soho-bubbys",
+    "start": {
+      "view": {
+        "lat": 40.719889779,
+        "lon": -74.00846955
+      },
+      "heading": 127.19
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.064,
+      "lift": 2.11,
+      "distance": 3.85,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-soho-harrison",
+    "name": "Harrison Street · Federal houses",
+    "path": "/soho-harrison",
+    "start": {
+      "view": {
+        "lat": 40.718893201,
+        "lon": -74.010674052
+      },
+      "heading": 211.59
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.151,
+      "lift": 2.61,
+      "distance": 2.23,
+      "fov": 1.11
+    }
+  },
+  {
+    "id": "nyc-soho-leonard",
+    "name": "81 Leonard Gallery · Tribeca",
+    "path": "/soho-leonard",
+    "start": {
+      "view": {
+        "lat": 40.717389554,
+        "lon": -74.005030213
+      },
+      "heading": 92.43
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.071,
+      "lift": 2.16,
+      "distance": 3.54,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-chelsea-st-peters",
+    "name": "St. Peter’s Chelsea · West 20th",
+    "path": "/chelsea-st-peters",
+    "start": {
+      "view": {
+        "lat": 40.74409122,
+        "lon": -74.001596445
+      },
+      "heading": 208.68
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.084,
+      "lift": 1.88,
+      "distance": 5.2,
+      "fov": 1.26
+    }
+  },
+  {
+    "id": "nyc-chelsea-nave",
+    "name": "St. Peter’s · Nave",
+    "path": "/chelsea-nave",
+    "start": {
+      "view": {
+        "lat": 40.743958667,
+        "lon": -74.001776659
+      },
+      "heading": 208.68
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.161,
+      "lift": 2.19,
+      "distance": 3.35,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-chelsea-zwirner",
+    "name": "David Zwirner · West 20th",
+    "path": "/chelsea-zwirner",
+    "start": {
+      "view": {
+        "lat": 40.746549572,
+        "lon": -74.007356635
+      },
+      "heading": 26
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.192,
+      "lift": 2.48,
+      "distance": 2.9,
+      "fov": 1.32
+    }
+  },
+  {
+    "id": "nyc-chelsea-wirth",
+    "name": "Hauser & Wirth · West 22nd",
+    "path": "/chelsea-wirth",
+    "start": {
+      "view": {
+        "lat": 40.747861234,
+        "lon": -74.006499408
+      },
+      "heading": 221
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.155,
+      "lift": 2.46,
+      "distance": 2.26,
+      "fov": 1.28
+    }
+  },
+  {
+    "id": "nyc-chelsea-pace",
+    "name": "Pace Gallery · West 25th",
+    "path": "/chelsea-pace",
+    "start": {
+      "view": {
+        "lat": 40.749704998,
+        "lon": -74.004850118
+      },
+      "heading": 214
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.254,
+      "lift": 2.5,
+      "distance": 2.85,
+      "fov": 1.35
+    }
+  },
+  {
+    "id": "nyc-chelsea-viaduct",
+    "name": "High Line · West 23rd",
+    "path": "/chelsea-viaduct",
+    "start": {
+      "view": {
+        "lat": 40.747757587,
+        "lon": -74.004531398
+      },
+      "heading": 273
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.166,
+      "lift": 2.38,
+      "distance": 4.4,
+      "fov": 1.23
+    }
+  },
+  {
+    "id": "nyc-chelsea-ninth",
+    "name": "Chelsea Market · Ninth Avenue",
+    "path": "/chelsea-ninth",
+    "start": {
+      "view": {
+        "lat": 40.741938406,
+        "lon": -74.004790047
+      },
+      "heading": 349
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.076,
+      "lift": 2.32,
+      "distance": 6.3,
+      "fov": 1.23
+    }
+  },
+  {
+    "id": "nyc-chelsea-tenth",
+    "name": "Chelsea Market · Tenth Avenue",
+    "path": "/chelsea-tenth",
+    "start": {
+      "view": {
+        "lat": 40.743423773,
+        "lon": -74.007400948
+      },
+      "heading": 178
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.173,
+      "lift": 2.48,
+      "distance": 3.2,
+      "fov": 1.24
+    }
+  },
+  {
+    "id": "nyc-chelsea-little-west",
+    "name": "Little West 12th Street",
+    "path": "/chelsea-little-west",
+    "start": {
+      "view": {
+        "lat": 40.740084647,
+        "lon": -74.007576422
+      },
+      "heading": 67
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.024,
+      "lift": 2.14,
+      "distance": 2.32,
+      "fov": 1.24
+    }
+  },
+  {
+    "id": "nyc-chelsea-setts",
+    "name": "Gansevoort Street · Belgian blocks",
+    "path": "/chelsea-setts",
+    "start": {
+      "view": {
+        "lat": 40.739358487,
+        "lon": -74.007359123
+      },
+      "heading": 57
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.101,
+      "lift": 1.56,
+      "distance": 2.67,
+      "fov": 1.14
+    }
+  },
+  {
+    "id": "nyc-chelsea-high-line",
+    "name": "High Line · Gansevoort Street",
+    "path": "/chelsea-high-line",
+    "start": {
+      "view": {
+        "lat": 40.739438991,
+        "lon": -74.008184953
+      },
+      "heading": 336
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.104,
+      "lift": 1.98,
+      "distance": 3.5,
+      "fov": 1.29
+    }
+  },
+  {
+    "id": "nyc-chelsea-whitney",
+    "name": "Whitney Museum · Gansevoort",
+    "path": "/chelsea-whitney",
+    "start": {
+      "view": {
+        "lat": 40.739317875,
+        "lon": -74.00852263
+      },
+      "heading": 322
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.238,
+      "lift": 2.54,
+      "distance": 2.4,
+      "fov": 1.36
+    }
+  },
+  {
+    "id": "nyc-chelsea-clock",
+    "name": "St. Peter’s · Clock tower",
+    "path": "/chelsea-clock",
+    "start": {
+      "view": {
+        "lat": 40.744226745,
+        "lon": -74.001620142
+      },
+      "heading": 199
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.456,
+      "lift": 2.8,
+      "distance": 2.12,
+      "fov": 1.43
+    }
+  },
+  {
+    "id": "nyc-chelsea-gagosian",
+    "name": "Gagosian · West 21st",
+    "path": "/chelsea-gagosian",
+    "start": {
+      "view": {
+        "lat": 40.746992706,
+        "lon": -74.006385545
+      },
+      "heading": 191
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.086,
+      "lift": 2.1,
+      "distance": 2.26,
+      "fov": 1.17
+    }
+  },
+  {
+    "id": "nyc-chelsea-waterside",
+    "name": "Chelsea Waterside · Play garden",
+    "path": "/chelsea-waterside",
+    "start": {
+      "view": {
+        "lat": 40.749257091,
+        "lon": -74.00717346
+      },
+      "heading": 48
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.014,
+      "lift": 1.94,
+      "distance": 3.1,
+      "fov": 1.14
+    }
+  },
+  {
+    "id": "nyc-chelsea-ball-courts",
+    "name": "Chelsea Waterside · Ball courts",
+    "path": "/chelsea-ball-courts",
+    "start": {
+      "view": {
+        "lat": 40.749347861,
+        "lon": -74.00738981
+      },
+      "heading": 351
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.072,
+      "lift": 2.02,
+      "distance": 3.37,
+      "fov": 1.19
+    }
+  },
+  {
+    "id": "nyc-chelsea-rail-yards",
+    "name": "High Line · West Side Yard",
+    "path": "/chelsea-rail-yards",
+    "start": {
+      "view": {
+        "lat": 40.753756146,
+        "lon": -74.005211611
+      },
+      "heading": 350
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.092,
+      "lift": 2.38,
+      "distance": 2.83,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-chelsea-eleventh",
+    "name": "High Line · Eleventh Avenue",
+    "path": "/chelsea-eleventh",
+    "start": {
+      "view": {
+        "lat": 40.753501576,
+        "lon": -74.00419218
+      },
+      "heading": 94
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.177,
+      "lift": 2.22,
+      "distance": 3.12,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-chelsea-fifteenth",
+    "name": "Chelsea Market · West 15th",
+    "path": "/chelsea-fifteenth",
+    "start": {
+      "view": {
+        "lat": 40.742044755,
+        "lon": -74.005653199
+      },
+      "heading": 81
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.019,
+      "lift": 1.68,
+      "distance": 2.42,
+      "fov": 1.14
+    }
+  },
+  {
+    "id": "nyc-chelsea-canopies",
+    "name": "Little West 12th · Shop windows",
+    "path": "/chelsea-canopies",
+    "start": {
+      "view": {
+        "lat": 40.740056731,
+        "lon": -74.007217773
+      },
+      "heading": 79
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.031,
+      "lift": 1.79,
+      "distance": 2.28,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-east-mahayana",
+    "name": "Mahayana Buddhist Temple",
+    "path": "/east-mahayana",
+    "start": {
+      "view": {
+        "lat": 40.716099775,
+        "lon": -73.995409953
+      },
+      "heading": 21.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.065,
+      "lift": 1.88,
+      "distance": 3.65,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-east-reading-tables",
+    "name": "Mahayana · inside the hall",
+    "path": "/east-reading-tables",
+    "start": {
+      "view": {
+        "lat": 40.71621729,
+        "lon": -73.995349408
+      },
+      "heading": 21.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.065,
+      "lift": 1.83,
+      "distance": 1.53,
+      "fov": 1.07
+    }
+  },
+  {
+    "id": "nyc-east-lotus",
+    "name": "Mahayana · public aisle",
+    "path": "/east-lotus",
+    "start": {
+      "view": {
+        "lat": 40.716335975,
+        "lon": -73.995288152
+      },
+      "heading": 21.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.151,
+      "lift": 2.08,
+      "distance": 2.38,
+      "fov": 1.03
+    }
+  },
+  {
+    "id": "nyc-east-canal",
+    "name": "Canal Street · the canopy",
+    "path": "/east-canal",
+    "start": {
+      "view": {
+        "lat": 40.716154705,
+        "lon": -73.995607227
+      },
+      "heading": 98.84
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.105,
+      "lift": 2.77,
+      "distance": 3,
+      "fov": 1.07
+    }
+  },
+  {
+    "id": "nyc-east-bridge-arch",
+    "name": "Manhattan Bridge Plaza",
+    "path": "/east-bridge-arch",
+    "start": {
+      "view": {
+        "lat": 40.715730752,
+        "lon": -73.995525118
+      },
+      "heading": 142.87
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.123,
+      "lift": 3.02,
+      "distance": 3.5,
+      "fov": 0.86
+    }
+  },
+  {
+    "id": "nyc-east-eldridge",
+    "name": "Eldridge Street Synagogue",
+    "path": "/east-eldridge",
+    "start": {
+      "view": {
+        "lat": 40.714851598,
+        "lon": -73.993731517
+      },
+      "heading": 127.95
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.322,
+      "lift": 2.98,
+      "distance": 1.13,
+      "fov": 1.37
+    }
+  },
+  {
+    "id": "nyc-east-nom-wah",
+    "name": "Nom Wah · Doyers Street",
+    "path": "/east-nom-wah",
+    "start": {
+      "view": {
+        "lat": 40.71443638,
+        "lon": -73.998124171
+      },
+      "heading": 297.2
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.101,
+      "lift": 1.95,
+      "distance": 1.34,
+      "fov": 1.24
+    }
+  },
+  {
+    "id": "nyc-east-doyers",
+    "name": "Doyers Street · at the bend",
+    "path": "/east-doyers",
+    "start": {
+      "view": {
+        "lat": 40.71434507,
+        "lon": -73.997955806
+      },
+      "heading": 274.3
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.136,
+      "lift": 2.38,
+      "distance": 1.25,
+      "fov": 1.19
+    }
+  },
+  {
+    "id": "nyc-east-mott",
+    "name": "Mott Street · lanterns",
+    "path": "/east-mott",
+    "start": {
+      "view": {
+        "lat": 40.715369293,
+        "lon": -73.998596327
+      },
+      "heading": 221.31
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.088,
+      "lift": 2.42,
+      "distance": 3,
+      "fov": 1.04
+    }
+  },
+  {
+    "id": "nyc-east-bakery",
+    "name": "Mei Lai Wah · bakery windows",
+    "path": "/east-bakery",
+    "start": {
+      "view": {
+        "lat": 40.715113823,
+        "lon": -73.998755806
+      },
+      "heading": 276.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.09,
+      "lift": 1.88,
+      "distance": 1.56,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-east-pell",
+    "name": "Pell Street · dim sum",
+    "path": "/east-pell",
+    "start": {
+      "view": {
+        "lat": 40.714888339,
+        "lon": -73.99840237
+      },
+      "heading": 32.7
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.098,
+      "lift": 1.88,
+      "distance": 1.19,
+      "fov": 1.21
+    }
+  },
+  {
+    "id": "nyc-east-katz",
+    "name": "Katz’s Delicatessen",
+    "path": "/east-katz",
+    "start": {
+      "view": {
+        "lat": 40.722424854,
+        "lon": -73.987023104
+      },
+      "heading": 248.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.083,
+      "lift": 2.47,
+      "distance": 1.29,
+      "fov": 0.78
+    }
+  },
+  {
+    "id": "nyc-east-orchard",
+    "name": "97 Orchard Street",
+    "path": "/east-orchard",
+    "start": {
+      "view": {
+        "lat": 40.718521207,
+        "lon": -73.989962204
+      },
+      "heading": 293.49
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.246,
+      "lift": 2.82,
+      "distance": 1.61,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-east-delancey",
+    "name": "Tenement Museum · Delancey",
+    "path": "/east-delancey",
+    "start": {
+      "view": {
+        "lat": 40.718989104,
+        "lon": -73.989825118
+      },
+      "heading": 216.25
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.168,
+      "lift": 2.85,
+      "distance": 2.48,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-east-shing-hing",
+    "name": "Mott Street · New Shing Hing",
+    "path": "/east-shing-hing",
+    "start": {
+      "view": {
+        "lat": 40.71869014,
+        "lon": -73.996694313
+      },
+      "heading": 253.97
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.022,
+      "lift": 1.66,
+      "distance": 1.61,
+      "fov": 1.09
+    }
+  },
+  {
+    "id": "nyc-east-mott-seafood",
+    "name": "128 Mott · seafood counter",
+    "path": "/east-mott-seafood",
+    "start": {
+      "view": {
+        "lat": 40.718521927,
+        "lon": -73.99666872
+      },
+      "heading": 98.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.053,
+      "lift": 1.49,
+      "distance": 2.68,
+      "fov": 1.35
+    }
+  },
+  {
+    "id": "nyc-east-huang-jin",
+    "name": "Mott Street · Huang Jin Vegetable",
+    "path": "/east-huang-jin",
+    "start": {
+      "view": {
+        "lat": 40.718333183,
+        "lon": -73.996880806
+      },
+      "heading": 332.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.103,
+      "lift": 1.96,
+      "distance": 1.78,
+      "fov": 1.16
+    }
+  },
+  {
+    "id": "nyc-east-knish",
+    "name": "Yonah Schimmel’s Knish Bakery",
+    "path": "/east-knish",
+    "start": {
+      "view": {
+        "lat": 40.723225934,
+        "lon": -73.990103555
+      },
+      "heading": 179.93
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.104,
+      "lift": 1.82,
+      "distance": 1.72,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-east-appetizing",
+    "name": "Russ & Daughters · East Houston",
+    "path": "/east-appetizing",
+    "start": {
+      "view": {
+        "lat": 40.722628636,
+        "lon": -73.988139573
+      },
+      "heading": 233.25
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.094,
+      "lift": 1.83,
+      "distance": 1.97,
+      "fov": 1.07
+    }
+  },
+  {
+    "id": "nyc-east-rivington",
+    "name": "Economy Candy · Rivington Street",
+    "path": "/east-rivington",
+    "start": {
+      "view": {
+        "lat": 40.71992643,
+        "lon": -73.987927725
+      },
+      "heading": 18.87
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.117,
+      "lift": 2.16,
+      "distance": 1.68,
+      "fov": 0.94
+    }
+  },
+  {
+    "id": "nyc-upper-emanu-el",
+    "name": "Temple Emanu-El · Fifth Avenue",
+    "path": "/upper-emanu-el",
+    "start": {
+      "view": {
+        "lat": 40.768172085,
+        "lon": -73.970040284
+      },
+      "heading": 119.02
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.04,
+      "lift": 1.82,
+      "distance": 3.8,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-upper-rose-window",
+    "name": "Emanu-El · the great arch",
+    "path": "/upper-rose-window",
+    "start": {
+      "view": {
+        "lat": 40.768303377,
+        "lon": -73.970205213
+      },
+      "heading": 132.02
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.26,
+      "lift": 2.72,
+      "distance": 6,
+      "fov": 1.29
+    }
+  },
+  {
+    "id": "nyc-upper-visitor-aisle",
+    "name": "Temple Emanu-El · the visitor aisle",
+    "path": "/upper-visitor-aisle",
+    "start": {
+      "view": {
+        "lat": 40.768086448,
+        "lon": -73.969837204
+      },
+      "heading": 119.02
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.16,
+      "lift": 2.08,
+      "distance": 2.45,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-upper-frick",
+    "name": "Frick Collection · Fifth Avenue garden",
+    "path": "/upper-frick",
+    "start": {
+      "view": {
+        "lat": 40.771285097,
+        "lon": -73.967767536
+      },
+      "heading": 91
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.045,
+      "lift": 2.71,
+      "distance": 5.4,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-upper-great-steps",
+    "name": "The Met · the great steps",
+    "path": "/upper-great-steps",
+    "start": {
+      "view": {
+        "lat": 40.779056821,
+        "lon": -73.962116943
+      },
+      "heading": 279
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.145,
+      "lift": 2.56,
+      "distance": 6.2,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-upper-met-plaza",
+    "name": "The Met · south fountain",
+    "path": "/upper-met-plaza",
+    "start": {
+      "view": {
+        "lat": 40.778743899,
+        "lon": -73.962591232
+      },
+      "heading": 345
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.218,
+      "lift": 2.54,
+      "distance": 4.56,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-upper-neue-galerie",
+    "name": "Neue Galerie · East 86th Street",
+    "path": "/upper-neue-galerie",
+    "start": {
+      "view": {
+        "lat": 40.781569293,
+        "lon": -73.960552607
+      },
+      "heading": 151
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.205,
+      "lift": 2.48,
+      "distance": 4.41,
+      "fov": 1.04
+    }
+  },
+  {
+    "id": "nyc-upper-white-ribbon",
+    "name": "Guggenheim · the monitor and ramp",
+    "path": "/upper-white-ribbon",
+    "start": {
+      "view": {
+        "lat": 40.783168213,
+        "lon": -73.959360427
+      },
+      "heading": 119
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.27,
+      "lift": 2.79,
+      "distance": 5.5,
+      "fov": 1.26
+    }
+  },
+  {
+    "id": "nyc-upper-dakota",
+    "name": "The Dakota · West 72nd Street",
+    "path": "/upper-dakota",
+    "start": {
+      "view": {
+        "lat": 40.77632706,
+        "lon": -73.976452607
+      },
+      "heading": 22
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.27,
+      "lift": 2.53,
+      "distance": 4.9,
+      "fov": 1.26
+    }
+  },
+  {
+    "id": "nyc-upper-dakota-gables",
+    "name": "The Dakota · park corner",
+    "path": "/upper-dakota-gables",
+    "start": {
+      "view": {
+        "lat": 40.776116884,
+        "lon": -73.975865521
+      },
+      "heading": 338
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.411,
+      "lift": 2.98,
+      "distance": 3.62,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-upper-san-remo",
+    "name": "The San Remo · Central Park West",
+    "path": "/upper-san-remo",
+    "start": {
+      "view": {
+        "lat": 40.777657271,
+        "lon": -73.974763389
+      },
+      "heading": 327
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.235,
+      "lift": 2.65,
+      "distance": 6.3,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-upper-natural-history",
+    "name": "American Museum of Natural History",
+    "path": "/upper-natural-history",
+    "start": {
+      "view": {
+        "lat": 40.780773525,
+        "lon": -73.972465166
+      },
+      "heading": 287
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.2,
+      "lift": 2.67,
+      "distance": 5.4,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-upper-beresford",
+    "name": "The Beresford · West 81st Street",
+    "path": "/upper-beresford",
+    "start": {
+      "view": {
+        "lat": 40.781820801,
+        "lon": -73.971568957
+      },
+      "heading": 341
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.375,
+      "lift": 2.96,
+      "distance": 5.67,
+      "fov": 1.32
+    }
+  },
+  {
+    "id": "nyc-upper-broadway-market",
+    "name": "Broadway · West 80th Street",
+    "path": "/upper-broadway-market",
+    "start": {
+      "view": {
+        "lat": 40.784760828,
+        "lon": -73.979550592
+      },
+      "heading": 358
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.025,
+      "lift": 1.86,
+      "distance": 3.19,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-upper-carnegie-garden",
+    "name": "Cooper Hewitt · Carnegie Mansion",
+    "path": "/upper-carnegie-garden",
+    "start": {
+      "view": {
+        "lat": 40.784409995,
+        "lon": -73.958466114
+      },
+      "heading": 91
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.152,
+      "lift": 2.8,
+      "distance": 4.62,
+      "fov": 1.11
+    }
+  },
+  {
+    "id": "nyc-upper-warburg",
+    "name": "Jewish Museum · Warburg Mansion",
+    "path": "/upper-warburg",
+    "start": {
+      "view": {
+        "lat": 40.785451148,
+        "lon": -73.957706635
+      },
+      "heading": 93
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.343,
+      "lift": 2.77,
+      "distance": 5.3,
+      "fov": 1.23
+    }
+  },
+  {
+    "id": "nyc-upper-kerbs-boathouse",
+    "name": "Conservatory Water · Kerbs Boathouse",
+    "path": "/upper-kerbs-boathouse",
+    "start": {
+      "view": {
+        "lat": 40.774166952,
+        "lon": -73.966684716
+      },
+      "heading": 154
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.108,
+      "lift": 2.43,
+      "distance": 3.6,
+      "fov": 1.16
+    }
+  },
+  {
+    "id": "nyc-upper-strawberry-fields",
+    "name": "Strawberry Fields · Central Park",
+    "path": "/upper-strawberry-fields",
+    "start": {
+      "view": {
+        "lat": 40.77565421,
+        "lon": -73.975302725
+      },
+      "heading": 45
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.152,
+      "lift": 1.84,
+      "distance": 3.17,
+      "fov": 1.02
+    }
+  },
+  {
+    "id": "nyc-upper-museum-castle",
+    "name": "Natural History · West 77th Street",
+    "path": "/upper-museum-castle",
+    "start": {
+      "view": {
+        "lat": 40.780308149,
+        "lon": -73.974926303
+      },
+      "heading": 41
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.295,
+      "lift": 2.94,
+      "distance": 5.69,
+      "fov": 1.21
+    }
+  },
+  {
+    "id": "nyc-upper-rose-center",
+    "name": "Rose Center · West 81st Street",
+    "path": "/upper-rose-center",
+    "start": {
+      "view": {
+        "lat": 40.782074021,
+        "lon": -73.972934834
+      },
+      "heading": 201
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.304,
+      "lift": 2.8,
+      "distance": 4.38,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-harlem-apollo",
+    "name": "Apollo Theater",
+    "path": "/harlem-apollo",
+    "start": {
+      "view": {
+        "lat": 40.809591535,
+        "lon": -73.950084953
+      },
+      "heading": 351.8
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.181,
+      "lift": 2.42,
+      "distance": 2.12,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-harlem-ticket-bay",
+    "name": "Apollo box office",
+    "path": "/harlem-ticket-bay",
+    "start": {
+      "view": {
+        "lat": 40.809820982,
+        "lon": -73.950061019
+      },
+      "heading": 317.8
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.16,
+      "lift": 2.17,
+      "distance": 2.3,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-harlem-mintons",
+    "name": "Minton’s Playhouse",
+    "path": "/harlem-mintons",
+    "start": {
+      "view": {
+        "lat": 40.80485466,
+        "lon": -73.952177962
+      },
+      "heading": 235.04
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.138,
+      "lift": 2.58,
+      "distance": 1.63,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-harlem-rooster",
+    "name": "Red Rooster Harlem",
+    "path": "/harlem-rooster",
+    "start": {
+      "view": {
+        "lat": 40.808085547,
+        "lon": -73.945052725
+      },
+      "heading": 153.04
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.058,
+      "lift": 2.07,
+      "distance": 1.85,
+      "fov": 1.03
+    }
+  },
+  {
+    "id": "nyc-harlem-sylvias",
+    "name": "Sylvia’s Restaurant",
+    "path": "/harlem-sylvias",
+    "start": {
+      "view": {
+        "lat": 40.80876425,
+        "lon": -73.944556872
+      },
+      "heading": 164.09
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.087,
+      "lift": 2.22,
+      "distance": 2.1,
+      "fov": 1.17
+    }
+  },
+  {
+    "id": "nyc-harlem-schomburg",
+    "name": "Schomburg Center",
+    "path": "/harlem-schomburg",
+    "start": {
+      "view": {
+        "lat": 40.81439919,
+        "lon": -73.940651303
+      },
+      "heading": 322.48
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.251,
+      "lift": 2.45,
+      "distance": 1.54,
+      "fov": 1.16
+    }
+  },
+  {
+    "id": "nyc-harlem-brownstones",
+    "name": "West 138th brownstones",
+    "path": "/harlem-brownstones",
+    "start": {
+      "view": {
+        "lat": 40.817932103,
+        "lon": -73.944127133
+      },
+      "heading": 142
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.071,
+      "lift": 2.17,
+      "distance": 2.75,
+      "fov": 1.28
+    }
+  },
+  {
+    "id": "nyc-harlem-limestone",
+    "name": "Strivers’ Row limestone",
+    "path": "/harlem-limestone",
+    "start": {
+      "view": {
+        "lat": 40.817793156,
+        "lon": -73.943787559
+      },
+      "heading": 358
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.14,
+      "lift": 2.56,
+      "distance": 2.26,
+      "fov": 1.25
+    }
+  },
+  {
+    "id": "nyc-harlem-balconies",
+    "name": "West 139th balconies",
+    "path": "/harlem-balconies",
+    "start": {
+      "view": {
+        "lat": 40.818574966,
+        "lon": -73.943719787
+      },
+      "heading": 65.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.141,
+      "lift": 2.4,
+      "distance": 2.24,
+      "fov": 1.11
+    }
+  },
+  {
+    "id": "nyc-harlem-abyssinian",
+    "name": "Abyssinian Baptist Church",
+    "path": "/harlem-abyssinian",
+    "start": {
+      "view": {
+        "lat": 40.816932193,
+        "lon": -73.941455569
+      },
+      "heading": 183.14
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.344,
+      "lift": 2.86,
+      "distance": 1.92,
+      "fov": 1.35
+    }
+  },
+  {
+    "id": "nyc-harlem-threshold",
+    "name": "Abyssinian visitor entrance",
+    "path": "/harlem-threshold",
+    "start": {
+      "view": {
+        "lat": 40.816752004,
+        "lon": -73.941328199
+      },
+      "heading": 229.54
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.094,
+      "lift": 1.79,
+      "distance": 2.23,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-harlem-aisle",
+    "name": "Abyssinian side aisle",
+    "path": "/harlem-aisle",
+    "start": {
+      "view": {
+        "lat": 40.816604142,
+        "lon": -73.941454976
+      },
+      "heading": 262.14
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.17,
+      "lift": 1.85,
+      "distance": 1.17,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-harlem-nave",
+    "name": "Abyssinian nave",
+    "path": "/harlem-nave",
+    "start": {
+      "view": {
+        "lat": 40.816725709,
+        "lon": -73.941513507
+      },
+      "heading": 209.14
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.21,
+      "lift": 1.94,
+      "distance": 1.57,
+      "fov": 1.21
+    }
+  },
+  {
+    "id": "nyc-harlem-canopy",
+    "name": "Under the Apollo lights",
+    "path": "/harlem-canopy",
+    "start": {
+      "view": {
+        "lat": 40.80990968,
+        "lon": -73.950258294
+      },
+      "heading": 100.8
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.092,
+      "lift": 1.91,
+      "distance": 1.43,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-harlem-glass",
+    "name": "Schomburg at 135th",
+    "path": "/harlem-glass",
+    "start": {
+      "view": {
+        "lat": 40.814203242,
+        "lon": -73.941334242
+      },
+      "heading": 47.64
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.237,
+      "lift": 2.44,
+      "distance": 1.67,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-harlem-ymca",
+    "name": "Harlem YMCA",
+    "path": "/harlem-ymca",
+    "start": {
+      "view": {
+        "lat": 40.814871409,
+        "lon": -73.942369905
+      },
+      "heading": 257.37
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.448,
+      "lift": 2.62,
+      "distance": 1.36,
+      "fov": 1.29
+    }
+  },
+  {
+    "id": "nyc-harlem-studio",
+    "name": "Studio Museum in Harlem",
+    "path": "/harlem-studio",
+    "start": {
+      "view": {
+        "lat": 40.808684737,
+        "lon": -73.947290758
+      },
+      "heading": 211.7
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.29,
+      "lift": 1.91,
+      "distance": 1.87,
+      "fov": 1.24
+    }
+  },
+  {
+    "id": "nyc-harlem-jazz",
+    "name": "National Jazz Museum in Harlem",
+    "path": "/harlem-jazz",
+    "start": {
+      "view": {
+        "lat": 40.810134534,
+        "lon": -73.943005213
+      },
+      "heading": 188.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.047,
+      "lift": 1.98,
+      "distance": 1.13,
+      "fov": 1.01
+    }
+  },
+  {
+    "id": "nyc-harlem-shrine",
+    "name": "Shrine and Yatenga",
+    "path": "/harlem-shrine",
+    "start": {
+      "view": {
+        "lat": 40.814384782,
+        "lon": -73.944157464
+      },
+      "heading": 169.04
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.085,
+      "lift": 2.07,
+      "distance": 1.73,
+      "fov": 1.14
+    }
+  },
+  {
+    "id": "nyc-harlem-watchtower",
+    "name": "Mount Morris Fire Watchtower",
+    "path": "/harlem-watchtower",
+    "start": {
+      "view": {
+        "lat": 40.804043674,
+        "lon": -73.943766114
+      },
+      "heading": 63.32
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.246,
+      "lift": 2.21,
+      "distance": 1.64,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-brooklyn-washington",
+    "name": "DUMBO · Washington Street",
+    "path": "/brooklyn-washington",
+    "start": {
+      "view": {
+        "lat": 40.702244034,
+        "lon": -73.989643128
+      },
+      "heading": 2.72
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.064,
+      "lift": 3,
+      "distance": 7.5,
+      "fov": 1.06
+    }
+  },
+  {
+    "id": "nyc-brooklyn-water",
+    "name": "DUMBO · Water Street",
+    "path": "/brooklyn-water",
+    "start": {
+      "view": {
+        "lat": 40.702792796,
+        "lon": -73.98966718
+      },
+      "heading": 26
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.045,
+      "lift": 2.55,
+      "distance": 5.1,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-brooklyn-carousel",
+    "name": "Jane’s Carousel",
+    "path": "/brooklyn-carousel",
+    "start": {
+      "view": {
+        "lat": 40.7042371,
+        "lon": -73.992233649
+      },
+      "heading": 329.9
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.028,
+      "lift": 2.21,
+      "distance": 4.15,
+      "fov": 0.97
+    }
+  },
+  {
+    "id": "nyc-brooklyn-warehouse",
+    "name": "St Ann’s Warehouse",
+    "path": "/brooklyn-warehouse",
+    "start": {
+      "view": {
+        "lat": 40.703266817,
+        "lon": -73.992562085
+      },
+      "heading": 313.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.096,
+      "lift": 2.49,
+      "distance": 5.06,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-brooklyn-bowl",
+    "name": "Williamsburg · Wythe Avenue",
+    "path": "/brooklyn-bowl",
+    "start": {
+      "view": {
+        "lat": 40.722026925,
+        "lon": -73.957833886
+      },
+      "heading": 119.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.04,
+      "lift": 2.11,
+      "distance": 2.37,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-brooklyn-music",
+    "name": "Music Hall of Williamsburg",
+    "path": "/brooklyn-music",
+    "start": {
+      "view": {
+        "lat": 40.719343719,
+        "lon": -73.961538744
+      },
+      "heading": 228.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.037,
+      "lift": 2.3,
+      "distance": 3.3,
+      "fov": 1.09
+    }
+  },
+  {
+    "id": "nyc-brooklyn-market",
+    "name": "Smorgasburg · Williamsburg",
+    "path": "/brooklyn-market",
+    "start": {
+      "view": {
+        "lat": 40.720773525,
+        "lon": -73.962013863
+      },
+      "heading": 309.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.078,
+      "lift": 1.95,
+      "distance": 4.8,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-brooklyn-marsha",
+    "name": "Marsha P. Johnson State Park",
+    "path": "/brooklyn-marsha",
+    "start": {
+      "view": {
+        "lat": 40.721735975,
+        "lon": -73.962536848
+      },
+      "heading": 314
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.1,
+      "lift": 2.38,
+      "distance": 4.7,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-brooklyn-domino",
+    "name": "The Refinery at Domino",
+    "path": "/brooklyn-domino",
+    "start": {
+      "view": {
+        "lat": 40.714650158,
+        "lon": -73.968173341
+      },
+      "heading": 110
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.24,
+      "lift": 3,
+      "distance": 7.9,
+      "fov": 1.34
+    }
+  },
+  {
+    "id": "nyc-brooklyn-tanks",
+    "name": "Domino Park · river walk",
+    "path": "/brooklyn-tanks",
+    "start": {
+      "view": {
+        "lat": 40.714032238,
+        "lon": -73.968434953
+      },
+      "heading": 33
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.048,
+      "lift": 2.49,
+      "distance": 5.18,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-brooklyn-arch",
+    "name": "Grand Army Plaza",
+    "path": "/brooklyn-arch",
+    "start": {
+      "view": {
+        "lat": 40.67278208,
+        "lon": -73.969850237
+      },
+      "heading": 349
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.026,
+      "lift": 3,
+      "distance": 10.2,
+      "fov": 1.39
+    }
+  },
+  {
+    "id": "nyc-brooklyn-museum",
+    "name": "Brooklyn Museum",
+    "path": "/brooklyn-museum",
+    "start": {
+      "view": {
+        "lat": 40.671646826,
+        "lon": -73.96357654
+      },
+      "heading": 195.1
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.258,
+      "lift": 3,
+      "distance": 5.7,
+      "fov": 1.34
+    }
+  },
+  {
+    "id": "nyc-brooklyn-paul",
+    "name": "St Paul’s · Carroll Gardens",
+    "path": "/brooklyn-paul",
+    "start": {
+      "view": {
+        "lat": 40.681765421,
+        "lon": -73.998358768
+      },
+      "heading": 109.7
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.125,
+      "lift": 2.22,
+      "distance": 4.45,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-brooklyn-carroll",
+    "name": "Carroll Street gardens",
+    "path": "/brooklyn-carroll",
+    "start": {
+      "view": {
+        "lat": 40.681285367,
+        "lon": -73.997182464
+      },
+      "heading": 307
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.045,
+      "lift": 2.02,
+      "distance": 3.8,
+      "fov": 1.29
+    }
+  },
+  {
+    "id": "nyc-brooklyn-nave",
+    "name": "St Paul’s · the nave",
+    "path": "/brooklyn-nave",
+    "start": {
+      "view": {
+        "lat": 40.681723908,
+        "lon": -73.998206398
+      },
+      "heading": 109.7
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.174,
+      "lift": 1.97,
+      "distance": 1.94,
+      "fov": 1.07
+    }
+  },
+  {
+    "id": "nyc-brooklyn-pebble",
+    "name": "Pebble Beach · Brooklyn Bridge",
+    "path": "/brooklyn-pebble",
+    "start": {
+      "view": {
+        "lat": 40.704334984,
+        "lon": -73.990440521
+      },
+      "heading": 280.8
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.058,
+      "lift": 2.36,
+      "distance": 3.04,
+      "fov": 0.85
+    }
+  },
+  {
+    "id": "nyc-brooklyn-clinton",
+    "name": "Clinton Street · St Paul’s",
+    "path": "/brooklyn-clinton",
+    "start": {
+      "view": {
+        "lat": 40.681594957,
+        "lon": -73.99860545
+      },
+      "heading": 71.2
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.158,
+      "lift": 2.54,
+      "distance": 3.4,
+      "fov": 1.03
+    }
+  },
+  {
+    "id": "nyc-brooklyn-library",
+    "name": "Brooklyn Public Library · Central",
+    "path": "/brooklyn-library",
+    "start": {
+      "view": {
+        "lat": 40.672624584,
+        "lon": -73.96868128
+      },
+      "heading": 121
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.282,
+      "lift": 2.89,
+      "distance": 4.84,
+      "fov": 1.22
+    }
+  },
+  {
+    "id": "nyc-brooklyn-court",
+    "name": "Court Street · Carroll Park",
+    "path": "/brooklyn-court",
+    "start": {
+      "view": {
+        "lat": 40.681534174,
+        "lon": -73.99620154
+      },
+      "heading": 282.2
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.127,
+      "lift": 2.38,
+      "distance": 2.74,
+      "fov": 1.14
+    }
+  },
+  {
+    "id": "nyc-brooklyn-sawdust",
+    "name": "National Sawdust · North Sixth",
+    "path": "/brooklyn-sawdust",
+    "start": {
+      "view": {
+        "lat": 40.718989374,
+        "lon": -73.960932938
+      },
+      "heading": 258.1
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.066,
+      "lift": 2.12,
+      "distance": 2.21,
+      "fov": 0.94
+    }
+  },
+  {
+    "id": "nyc-queens-bowne",
+    "name": "Sri Maha Vallabha Ganapati Devasthanam",
+    "path": "/queens-bowne",
+    "start": {
+      "view": {
+        "lat": 40.752710401,
+        "lon": -73.817046564
+      },
+      "heading": 48.7
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.065,
+      "lift": 2.09,
+      "distance": 5.85,
+      "fov": 1.16
+    }
+  },
+  {
+    "id": "nyc-queens-mandapa",
+    "name": "Bowne Street · Public prayer hall",
+    "path": "/queens-mandapa",
+    "start": {
+      "view": {
+        "lat": 40.752789554,
+        "lon": -73.816925
+      },
+      "heading": 47
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.033,
+      "lift": 1.64,
+      "distance": 1.58,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-queens-ganesh-temple",
+    "name": "Hindu Temple Society of North America",
+    "path": "/queens-ganesh-temple",
+    "start": {
+      "view": {
+        "lat": 40.752577398,
+        "lon": -73.817115995
+      },
+      "heading": 42
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.086,
+      "lift": 1.89,
+      "distance": 2.72,
+      "fov": 1.01
+    }
+  },
+  {
+    "id": "nyc-queens-shore",
+    "name": "Astoria Park · Shore Boulevard",
+    "path": "/queens-shore",
+    "start": {
+      "view": {
+        "lat": 40.779561369,
+        "lon": -73.923484005
+      },
+      "heading": 32
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.115,
+      "lift": 1.8,
+      "distance": 4.25,
+      "fov": 1
+    }
+  },
+  {
+    "id": "nyc-queens-pool",
+    "name": "Astoria Play Center",
+    "path": "/queens-pool",
+    "start": {
+      "view": {
+        "lat": 40.77939973,
+        "lon": -73.922655806
+      },
+      "heading": 154
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.086,
+      "lift": 2.65,
+      "distance": 5.14,
+      "fov": 0.87
+    }
+  },
+  {
+    "id": "nyc-queens-31st",
+    "name": "31st Street · Astoria–Ditmars",
+    "path": "/queens-31st",
+    "start": {
+      "view": {
+        "lat": 40.775241333,
+        "lon": -73.91198128
+      },
+      "heading": 33
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.008,
+      "lift": 1.99,
+      "distance": 3.55,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-queens-ditmars",
+    "name": "Ditmars Boulevard · 36th Street",
+    "path": "/queens-ditmars",
+    "start": {
+      "view": {
+        "lat": 40.774376047,
+        "lon": -73.908074052
+      },
+      "heading": 94
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.012,
+      "lift": 1.79,
+      "distance": 3.54,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-queens-saris",
+    "name": "74th Street · 37th Avenue",
+    "path": "/queens-saris",
+    "start": {
+      "view": {
+        "lat": 40.74872715,
+        "lon": -73.891720735
+      },
+      "heading": 134
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.014,
+      "lift": 1.76,
+      "distance": 3.32,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-queens-produce",
+    "name": "74th Street · Patel Brothers",
+    "path": "/queens-produce",
+    "start": {
+      "view": {
+        "lat": 40.747993967,
+        "lon": -73.891575829
+      },
+      "heading": 26
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.018,
+      "lift": 1.71,
+      "distance": 2.87,
+      "fov": 1
+    }
+  },
+  {
+    "id": "nyc-queens-momos",
+    "name": "37th Road · Jackson Heights",
+    "path": "/queens-momos",
+    "start": {
+      "view": {
+        "lat": 40.747304007,
+        "lon": -73.891309242
+      },
+      "heading": 48
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.011,
+      "lift": 1.73,
+      "distance": 2.78,
+      "fov": 1
+    }
+  },
+  {
+    "id": "nyc-queens-bhanchha",
+    "name": "Roosevelt Avenue · Nepali Bhanchha Ghar",
+    "path": "/queens-bhanchha",
+    "start": {
+      "view": {
+        "lat": 40.746975056,
+        "lon": -73.890870024
+      },
+      "heading": 50
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.004,
+      "lift": 1.81,
+      "distance": 3.28,
+      "fov": 1.05
+    }
+  },
+  {
+    "id": "nyc-queens-delicias",
+    "name": "82nd Street · Delicias Colombianas",
+    "path": "/queens-delicias",
+    "start": {
+      "view": {
+        "lat": 40.749571274,
+        "lon": -73.884215166
+      },
+      "heading": 136
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.012,
+      "lift": 1.75,
+      "distance": 3.35,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-queens-roosevelt",
+    "name": "82nd Street · Roosevelt Avenue",
+    "path": "/queens-roosevelt",
+    "start": {
+      "view": {
+        "lat": 40.747859793,
+        "lon": -73.88388981
+      },
+      "heading": 168
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.068,
+      "lift": 2.02,
+      "distance": 4.18,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-queens-main",
+    "name": "Flushing · New World Mall",
+    "path": "/queens-main",
+    "start": {
+      "view": {
+        "lat": 40.759095633,
+        "lon": -73.830036019
+      },
+      "heading": 96
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.063,
+      "lift": 2.17,
+      "distance": 4.34,
+      "fov": 1.2
+    }
+  },
+  {
+    "id": "nyc-queens-bakery",
+    "name": "Flushing · Main Street bakeries",
+    "path": "/queens-bakery",
+    "start": {
+      "view": {
+        "lat": 40.759388384,
+        "lon": -73.830178318
+      },
+      "heading": 190
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.062,
+      "lift": 1.91,
+      "distance": 3.18,
+      "fov": 1
+    }
+  },
+  {
+    "id": "nyc-queens-bohemian",
+    "name": "Astoria · Bohemian Hall",
+    "path": "/queens-bohemian",
+    "start": {
+      "view": {
+        "lat": 40.772585232,
+        "lon": -73.915965995
+      },
+      "heading": 48
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.137,
+      "lift": 1.83,
+      "distance": 2.36,
+      "fov": 0.94
+    }
+  },
+  {
+    "id": "nyc-queens-steinway",
+    "name": "Steinway Street · Little Egypt",
+    "path": "/queens-steinway",
+    "start": {
+      "view": {
+        "lat": 40.768080054,
+        "lon": -73.911469905
+      },
+      "heading": 165.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.018,
+      "lift": 1.63,
+      "distance": 1.29,
+      "fov": 1.19
+    }
+  },
+  {
+    "id": "nyc-queens-diversity",
+    "name": "Diversity Plaza · Former Eagle Theater",
+    "path": "/queens-diversity",
+    "start": {
+      "view": {
+        "lat": 40.747160108,
+        "lon": -73.892133649
+      },
+      "heading": 16
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.243,
+      "lift": 1.88,
+      "distance": 3.72,
+      "fov": 1.19
+    }
+  },
+  {
+    "id": "nyc-queens-birria",
+    "name": "Roosevelt Avenue · 77th Street",
+    "path": "/queens-birria",
+    "start": {
+      "view": {
+        "lat": 40.747234219,
+        "lon": -73.888446209
+      },
+      "heading": 263
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.012,
+      "lift": 1.65,
+      "distance": 1.69,
+      "fov": 1.15
+    }
+  },
+  {
+    "id": "nyc-queens-town-hall",
+    "name": "Flushing Town Hall · Northern Boulevard",
+    "path": "/queens-town-hall",
+    "start": {
+      "view": {
+        "lat": 40.76349005,
+        "lon": -73.830042654
+      },
+      "heading": 357
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.175,
+      "lift": 1.87,
+      "distance": 3.64,
+      "fov": 0.95
+    }
+  },
+  {
+    "id": "nyc-bronx-yankee-stadium",
+    "name": "Yankee Stadium · Gate 6",
+    "path": "/bronx-yankee-stadium",
+    "start": {
+      "view": {
+        "lat": 40.828210896,
+        "lon": -73.926353555
+      },
+      "heading": 31
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.291,
+      "lift": 3,
+      "distance": 4.16,
+      "fov": 1.36
+    }
+  },
+  {
+    "id": "nyc-bronx-river-avenue",
+    "name": "River Avenue · the elevated 4",
+    "path": "/bronx-river-avenue",
+    "start": {
+      "view": {
+        "lat": 40.827682305,
+        "lon": -73.926469076
+      },
+      "heading": 70
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.119,
+      "lift": 2.4,
+      "distance": 3.8,
+      "fov": 1.091
+    }
+  },
+  {
+    "id": "nyc-bronx-under-the-el",
+    "name": "161st Street · under the tracks",
+    "path": "/bronx-under-the-el",
+    "start": {
+      "view": {
+        "lat": 40.828282575,
+        "lon": -73.925808531
+      },
+      "heading": 187
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.125,
+      "lift": 2.21,
+      "distance": 3.1,
+      "fov": 1.037
+    }
+  },
+  {
+    "id": "nyc-bronx-sedgwick",
+    "name": "1520 Sedgwick Avenue · hip-hop",
+    "path": "/bronx-sedgwick",
+    "start": {
+      "view": {
+        "lat": 40.847044575,
+        "lon": -73.924705687
+      },
+      "heading": 56
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.245,
+      "lift": 2.62,
+      "distance": 2.63,
+      "fov": 1.158
+    }
+  },
+  {
+    "id": "nyc-bronx-arthur-market",
+    "name": "Arthur Avenue Retail Market",
+    "path": "/bronx-arthur-market",
+    "start": {
+      "view": {
+        "lat": 40.854415489,
+        "lon": -73.888640047
+      },
+      "heading": 132
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.091,
+      "lift": 2.16,
+      "distance": 1.37,
+      "fov": 0.942
+    }
+  },
+  {
+    "id": "nyc-bronx-madonia",
+    "name": "Madonia Bakery · Arthur Avenue",
+    "path": "/bronx-madonia",
+    "start": {
+      "view": {
+        "lat": 40.854495633,
+        "lon": -73.888374408
+      },
+      "heading": 179
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.018,
+      "lift": 1.81,
+      "distance": 1.92,
+      "fov": 1.046
+    }
+  },
+  {
+    "id": "nyc-bronx-belmont",
+    "name": "Belmont · restaurants and walk-ups",
+    "path": "/bronx-belmont",
+    "start": {
+      "view": {
+        "lat": 40.854142638,
+        "lon": -73.888678436
+      },
+      "heading": 342
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.151,
+      "lift": 2.54,
+      "distance": 1.54,
+      "fov": 1.043
+    }
+  },
+  {
+    "id": "nyc-bronx-grocers",
+    "name": "Arthur Avenue · Teitel Brothers",
+    "path": "/bronx-grocers",
+    "start": {
+      "view": {
+        "lat": 40.854910131,
+        "lon": -73.888215403
+      },
+      "heading": 133
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.143,
+      "lift": 2.28,
+      "distance": 1.35,
+      "fov": 0.974
+    }
+  },
+  {
+    "id": "nyc-bronx-mount-carmel",
+    "name": "Our Lady of Mount Carmel",
+    "path": "/bronx-mount-carmel",
+    "start": {
+      "view": {
+        "lat": 40.854849167,
+        "lon": -73.886336967
+      },
+      "heading": 10
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.23,
+      "lift": 3,
+      "distance": 1.85,
+      "fov": 1.32
+    }
+  },
+  {
+    "id": "nyc-bronx-carmel-entrance",
+    "name": "Mount Carmel · public vestibule",
+    "path": "/bronx-carmel-entrance",
+    "start": {
+      "view": {
+        "lat": 40.855024674,
+        "lon": -73.886315403
+      },
+      "heading": 33.12
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.028,
+      "lift": 1.95,
+      "distance": 3.64,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-bronx-garden-gate",
+    "name": "New York Botanical Garden · gate",
+    "path": "/bronx-garden-gate",
+    "start": {
+      "view": {
+        "lat": 40.862137956,
+        "lon": -73.88044372
+      },
+      "heading": 8
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.036,
+      "lift": 2.13,
+      "distance": 3.03,
+      "fov": 1.099
+    }
+  },
+  {
+    "id": "nyc-bronx-haupt",
+    "name": "Haupt Conservatory · Southern Boulevard",
+    "path": "/bronx-haupt",
+    "start": {
+      "view": {
+        "lat": 40.863386763,
+        "lon": -73.882974526
+      },
+      "heading": 55.1
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.092,
+      "lift": 2.74,
+      "distance": 1.63,
+      "fov": 0.723
+    }
+  },
+  {
+    "id": "nyc-bronx-carmel-nave",
+    "name": "Mount Carmel · rear pews",
+    "path": "/bronx-carmel-nave",
+    "start": {
+      "view": {
+        "lat": 40.855154885,
+        "lon": -73.886203081
+      },
+      "heading": 33.12
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.229,
+      "lift": 2.05,
+      "distance": 2.05,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-bronx-station-irons",
+    "name": "River Avenue · station ironwork",
+    "path": "/bronx-station-irons",
+    "start": {
+      "view": {
+        "lat": 40.827498604,
+        "lon": -73.926524052
+      },
+      "heading": 97
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.12,
+      "lift": 2.46,
+      "distance": 3.35,
+      "fov": 1.11
+    }
+  },
+  {
+    "id": "nyc-bronx-teitel-corner",
+    "name": "East 186th · grocery corner",
+    "path": "/bronx-teitel-corner",
+    "start": {
+      "view": {
+        "lat": 40.854771274,
+        "lon": -73.888118602
+      },
+      "heading": 49
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.044,
+      "lift": 1.78,
+      "distance": 2.37,
+      "fov": 1.11
+    }
+  },
+  {
+    "id": "nyc-bronx-county-building",
+    "name": "Bronx County Courthouse",
+    "path": "/bronx-county-building",
+    "start": {
+      "view": {
+        "lat": 40.82690896,
+        "lon": -73.923135545
+      },
+      "heading": 227.9
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.351,
+      "lift": 2.96,
+      "distance": 2.86,
+      "fov": 1.18
+    }
+  },
+  {
+    "id": "nyc-bronx-poe-cottage",
+    "name": "Poe Cottage · Poe Park",
+    "path": "/bronx-poe-cottage",
+    "start": {
+      "view": {
+        "lat": 40.865364791,
+        "lon": -73.894387085
+      },
+      "heading": 38.8
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.076,
+      "lift": 2.07,
+      "distance": 1.99,
+      "fov": 0.942
+    }
+  },
+  {
+    "id": "nyc-bronx-borgattis",
+    "name": "Borgatti’s · East 187th Street",
+    "path": "/bronx-borgattis",
+    "start": {
+      "view": {
+        "lat": 40.855107789,
+        "lon": -73.886492773
+      },
+      "heading": 192.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.143,
+      "lift": 2.39,
+      "distance": 1.31,
+      "fov": 0.882
+    }
+  },
+  {
+    "id": "nyc-bronx-east-187th",
+    "name": "East 187th · pastry and cheese",
+    "path": "/bronx-east-187th",
+    "start": {
+      "view": {
+        "lat": 40.855255471,
+        "lon": -73.887163626
+      },
+      "heading": 267.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.057,
+      "lift": 1.912,
+      "distance": 1.814,
+      "fov": 1.03
+    }
+  },
+  {
+    "id": "nyc-bronx-game-day",
+    "name": "East 161st · game day",
+    "path": "/bronx-game-day",
+    "start": {
+      "view": {
+        "lat": 40.827442053,
+        "lon": -73.925504384
+      },
+      "heading": 260
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.139,
+      "lift": 2.27,
+      "distance": 2.11,
+      "fov": 1.061
+    }
+  },
+  {
+    "id": "nyc-staten-terminal",
+    "name": "St George Ferry Terminal",
+    "path": "/staten-terminal",
+    "start": {
+      "view": {
+        "lat": 40.64470959,
+        "lon": -74.073535427
+      },
+      "heading": 201
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.234,
+      "lift": 2.42,
+      "distance": 7.48,
+      "fov": 1.31
+    }
+  },
+  {
+    "id": "nyc-staten-concourse",
+    "name": "St George · ferry concourse",
+    "path": "/staten-concourse",
+    "start": {
+      "view": {
+        "lat": 40.644415038,
+        "lon": -74.073311967
+      },
+      "heading": 146.35
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.016,
+      "lift": 1.83,
+      "distance": 2.81,
+      "fov": 1.12
+    }
+  },
+  {
+    "id": "nyc-staten-promenade",
+    "name": "North Shore promenade",
+    "path": "/staten-promenade",
+    "start": {
+      "view": {
+        "lat": 40.64601828,
+        "lon": -74.075463626
+      },
+      "heading": 138
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.083,
+      "lift": 1.82,
+      "distance": 4.6,
+      "fov": 1.04
+    }
+  },
+  {
+    "id": "nyc-staten-borough-hall",
+    "name": "Staten Island Borough Hall",
+    "path": "/staten-borough-hall",
+    "start": {
+      "view": {
+        "lat": 40.642570464,
+        "lon": -74.075683768
+      },
+      "heading": 239.27
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.237,
+      "lift": 2.45,
+      "distance": 5.6,
+      "fov": 1.24
+    }
+  },
+  {
+    "id": "nyc-staten-hyatt",
+    "name": "St George Theatre",
+    "path": "/staten-hyatt",
+    "start": {
+      "view": {
+        "lat": 40.641786312,
+        "lon": -74.07726019
+      },
+      "heading": 332
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.227,
+      "lift": 2.35,
+      "distance": 4.71,
+      "fov": 1.21
+    }
+  },
+  {
+    "id": "nyc-staten-stuyvesant",
+    "name": "Hyatt & Stuyvesant",
+    "path": "/staten-stuyvesant",
+    "start": {
+      "view": {
+        "lat": 40.642134624,
+        "lon": -74.076630332
+      },
+      "heading": 300
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.038,
+      "lift": 1.77,
+      "distance": 3.38,
+      "fov": 1.03
+    }
+  },
+  {
+    "id": "nyc-staten-st-marks",
+    "name": "St Mark’s Place",
+    "path": "/staten-st-marks",
+    "start": {
+      "view": {
+        "lat": 40.646761639,
+        "lon": -74.084622038
+      },
+      "heading": 317.6
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.293,
+      "lift": 2.52,
+      "distance": 7.12,
+      "fov": 1.27
+    }
+  },
+  {
+    "id": "nyc-staten-st-peter",
+    "name": "St Peter’s Roman Catholic Church",
+    "path": "/staten-st-peter",
+    "start": {
+      "view": {
+        "lat": 40.646928501,
+        "lon": -74.084910782
+      },
+      "heading": 12.18
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.114,
+      "lift": 1.89,
+      "distance": 3.16,
+      "fov": 1.19
+    }
+  },
+  {
+    "id": "nyc-staten-nave",
+    "name": "St Peter’s · center aisle",
+    "path": "/staten-nave",
+    "start": {
+      "view": {
+        "lat": 40.647087708,
+        "lon": -74.084865521
+      },
+      "heading": 12.18
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.216,
+      "lift": 1.83,
+      "distance": 2.23,
+      "fov": 1.26
+    }
+  },
+  {
+    "id": "nyc-staten-north-gate",
+    "name": "Snug Harbor · North Gate",
+    "path": "/staten-north-gate",
+    "start": {
+      "view": {
+        "lat": 40.645075912,
+        "lon": -74.101832938
+      },
+      "heading": 198
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.11,
+      "lift": 2.06,
+      "distance": 4.61,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-staten-snug-harbor",
+    "name": "Snug Harbor Cultural Center",
+    "path": "/staten-snug-harbor",
+    "start": {
+      "view": {
+        "lat": 40.644756866,
+        "lon": -74.101976185
+      },
+      "heading": 195
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.137,
+      "lift": 2.32,
+      "distance": 5.42,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-staten-museum-row",
+    "name": "Sailors’ Snug Harbor · Museum Row",
+    "path": "/staten-museum-row",
+    "start": {
+      "view": {
+        "lat": 40.644807204,
+        "lon": -74.10260391
+      },
+      "heading": 146
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.166,
+      "lift": 2.04,
+      "distance": 4.7,
+      "fov": 1.17
+    }
+  },
+  {
+    "id": "nyc-staten-glass-house",
+    "name": "Carl Grillo Glass House",
+    "path": "/staten-glass-house",
+    "start": {
+      "view": {
+        "lat": 40.643314903,
+        "lon": -74.103329147
+      },
+      "heading": 264
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.022,
+      "lift": 2.01,
+      "distance": 3.32,
+      "fov": 1.13
+    }
+  },
+  {
+    "id": "nyc-staten-scholars-garden",
+    "name": "New York Chinese Scholar’s Garden",
+    "path": "/staten-scholars-garden",
+    "start": {
+      "view": {
+        "lat": 40.642063665,
+        "lon": -74.104631398
+      },
+      "heading": 81
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.03,
+      "lift": 1.82,
+      "distance": 2.31,
+      "fov": 1.06
+    }
+  },
+  {
+    "id": "nyc-staten-wadsworth",
+    "name": "Fort Wadsworth overlook",
+    "path": "/staten-wadsworth",
+    "start": {
+      "view": {
+        "lat": 40.604869878,
+        "lon": -74.055427133
+      },
+      "heading": 60
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.18,
+      "lift": 2.63,
+      "distance": 4.72,
+      "fov": 0.85
+    }
+  },
+  {
+    "id": "nyc-staten-new-brighton",
+    "name": "New Brighton · St Mark’s Place",
+    "path": "/staten-new-brighton",
+    "start": {
+      "view": {
+        "lat": 40.646813057,
+        "lon": -74.085580569
+      },
+      "heading": 345
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.134,
+      "lift": 2.09,
+      "distance": 4.28,
+      "fov": 1.1
+    }
+  },
+  {
+    "id": "nyc-staten-westervelt",
+    "name": "Westervelt Avenue",
+    "path": "/staten-westervelt",
+    "start": {
+      "view": {
+        "lat": 40.645812697,
+        "lon": -74.085876777
+      },
+      "heading": 282
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.035,
+      "lift": 1.95,
+      "distance": 3.54,
+      "fov": 1.06
+    }
+  },
+  {
+    "id": "nyc-staten-music-hall",
+    "name": "Snug Harbor · Music Hall",
+    "path": "/staten-music-hall",
+    "start": {
+      "view": {
+        "lat": 40.644030707,
+        "lon": -74.101226777
+      },
+      "heading": 176.4
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.182,
+      "lift": 2.24,
+      "distance": 4.48,
+      "fov": 1.14
+    }
+  },
+  {
+    "id": "nyc-staten-weissglass",
+    "name": "Snug Harbor · Weissglass Gazebo",
+    "path": "/staten-weissglass",
+    "start": {
+      "view": {
+        "lat": 40.643210266,
+        "lon": -74.103230687
+      },
+      "heading": 109
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": -0.101,
+      "lift": 1.82,
+      "distance": 2.57,
+      "fov": 1.03
+    }
+  },
+  {
+    "id": "nyc-staten-tompkinsville",
+    "name": "Tompkinsville Park",
+    "path": "/staten-tompkinsville",
+    "start": {
+      "view": {
+        "lat": 40.637488339,
+        "lon": -74.076395498
+      },
+      "heading": 337.5
+    },
+    "icon": "landmark",
+    "camera": {
+      "pitch": 0.034,
+      "lift": 1.83,
+      "distance": 2.65,
+      "fov": 1.08
+    }
+  },
+  {
+    "id": "nyc-whitehall",
+    "name": "Whitehall Terminal",
+    "path": "/whitehall",
+    "start": {
+      "view": {
+        "lat": 40.700619289,
+        "lon": -74.013042109
+      },
+      "heading": 185.9
+    },
+    "icon": "water",
+    "camera": {
+      "pitch": 0.035,
+      "lift": 1.83,
+      "distance": 3.4,
+      "fov": 1.21
+    }
+  },
+  {
+    "id": "nyc-south-ferry",
+    "name": "Peter Minuit Plaza",
+    "path": "/south-ferry",
+    "start": {
+      "view": {
+        "lat": 40.701718955,
+        "lon": -74.013067654
+      },
+      "heading": 185.9
+    },
+    "icon": "water",
+    "camera": {
+      "pitch": -0.11,
+      "lift": 2,
+      "distance": 4.3,
+      "fov": 1.28
+    }
+  },
+  {
+    "id": "nyc-st-george",
+    "name": "St. George",
+    "path": "/st-george",
+    "start": {
+      "view": {
+        "lat": 40.644748312,
+        "lon": -74.0732891
+      },
+      "heading": 36.87
+    },
+    "icon": "water",
+    "camera": {
+      "pitch": 0.027,
+      "lift": 1.64,
+      "distance": 3.2,
+      "fov": 1.15
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "schema":1,"frame":"new-london-streets-v1","ways":{},"groups":{},
+  "trails":{"walk":{"center":{"x":555,"z":731},"range":215,"closed":false,
+    "paths":[[608450360,608450365]],"offsets":[],"ends":{"from":20696,"to":20723}}},
+  "elevation":{"schema":1,"grade":[],
+    "paint":{"land":11644299,"park":9355620,"water":5274497,"bank":8879476,"sea":4026758},
+    "view":{"seaExtent":7600,"treeDetail":198},
+    "shore":{"schema":1,"range":1500,"cut":0.055,"drop":0.6,"slope":8823652,
+      "sand":14337964,"dune":13086103,"beaches":[],"shades":[]}}
+}

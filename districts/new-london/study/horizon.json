@@ -1,0 +1,7 @@
+{
+  "schema":1,
+  "mass":{"sky":[1250,48,4350],"cell":45,"half":8,"growth":1.25,"cap":18,
+    "high":32,"low":8,"min":555,"facade":835,"middle":1480,"far":3150,"land":4350},
+  "faces":{"skirt":11,"foundation":4,"bay":3.15,"floor":3.05},
+  "paint":{"roof":"#585753","stucco":["#d8d1bf","#dfe0d9","#c1bbb0","#a07864","#e6ded0","#8e9c9e","#d6c8ac"]}
+}

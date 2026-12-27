@@ -1,0 +1,4125 @@
+[
+ {
+  "id": "chicago-loop-st-peters",
+  "name": "St. Peter’s in the Loop",
+  "path": "/loop-st-peters",
+  "start": {
+   "view": {
+    "lat": 41.88205402,
+    "lon": -87.63147108
+   },
+   "heading": 358.8541
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.103,
+   "lift": 1.52,
+   "distance": 1.28,
+   "fov": 1.04
+  }
+ },
+ {
+  "id": "chicago-loop-chicago-theatre",
+  "name": "Chicago Theatre entrance",
+  "path": "/loop-chicago-theatre",
+  "start": {
+   "view": {
+    "lat": 41.88509237,
+    "lon": -87.62777217
+   },
+   "heading": 6
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.394,
+   "lift": 1.78,
+   "distance": 1.45,
+   "fov": 1.178
+  }
+ },
+ {
+  "id": "chicago-loop-great-clock",
+  "name": "State and Washington",
+  "path": "/loop-great-clock",
+  "start": {
+   "view": {
+    "lat": 41.88342519,
+    "lon": -87.62770867
+   },
+   "heading": 173
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.407,
+   "lift": 1.68,
+   "distance": 1.54,
+   "fov": 1.108
+  }
+ },
+ {
+  "id": "chicago-loop-sullivan",
+  "name": "Sullivan Center",
+  "path": "/loop-sullivan",
+  "start": {
+   "view": {
+    "lat": 41.88210308,
+    "lon": -87.62796205
+   },
+   "heading": 120
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.237,
+   "lift": 1.75,
+   "distance": 1.41,
+   "fov": 0.914
+  }
+ },
+ {
+  "id": "chicago-loop-rookery",
+  "name": "The Rookery",
+  "path": "/loop-rookery",
+  "start": {
+   "view": {
+    "lat": 41.87915988,
+    "lon": -87.63239446
+   },
+   "heading": 114
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.29,
+   "lift": 1.7,
+   "distance": 1.51,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-loop-lasalle",
+  "name": "LaSalle at the Federal Reserve",
+  "path": "/loop-lasalle",
+  "start": {
+   "view": {
+    "lat": 41.87839071,
+    "lon": -87.63214193
+   },
+   "heading": 197.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.38,
+   "lift": 1.78,
+   "distance": 1.64,
+   "fov": 1.172
+  }
+ },
+ {
+  "id": "chicago-loop-wrigley-square",
+  "name": "Wrigley Square",
+  "path": "/loop-wrigley-square",
+  "start": {
+   "view": {
+    "lat": 41.88376539,
+    "lon": -87.6238247
+   },
+   "heading": 349
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.178,
+   "lift": 1.62,
+   "distance": 1.9,
+   "fov": 1.117
+  }
+ },
+ {
+  "id": "chicago-loop-fine-arts",
+  "name": "Fine Arts Building",
+  "path": "/loop-fine-arts",
+  "start": {
+   "view": {
+    "lat": 41.87640547,
+    "lon": -87.62408
+   },
+   "heading": 281
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.327,
+   "lift": 1.7,
+   "distance": 1.65,
+   "fov": 1.04
+  }
+ },
+ {
+  "id": "chicago-loop-library",
+  "name": "Harold Washington Library",
+  "path": "/loop-library",
+  "start": {
+   "view": {
+    "lat": 41.87643986,
+    "lon": -87.62751217
+   },
+   "heading": 244
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.445,
+   "lift": 1.68,
+   "distance": 1.53,
+   "fov": 1.234
+  }
+ },
+ {
+  "id": "chicago-loop-terrace",
+  "name": "Millennium Park terrace",
+  "path": "/loop-terrace",
+  "start": {
+   "view": {
+    "lat": 41.88269968,
+    "lon": -87.62349747
+   },
+   "heading": 93
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.176,
+   "lift": 1.58,
+   "distance": 1.63,
+   "fov": 1.21
+  }
+ },
+ {
+  "id": "chicago-loop-lurie",
+  "name": "Lurie Garden Light Plate",
+  "path": "/loop-lurie",
+  "start": {
+   "view": {
+    "lat": 41.88133156,
+    "lon": -87.6219006
+   },
+   "heading": 336
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.136,
+   "lift": 1.54,
+   "distance": 1.42,
+   "fov": 1.086
+  }
+ },
+ {
+  "id": "chicago-loop-basin",
+  "name": "Buckingham Fountain north rim",
+  "path": "/loop-basin",
+  "start": {
+   "view": {
+    "lat": 41.87620436,
+    "lon": -87.61873759
+   },
+   "heading": 204
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.186,
+   "lift": 1.67,
+   "distance": 1.62,
+   "fov": 1.146
+  }
+ },
+ {
+  "id": "chicago-loop-nederlander",
+  "name": "Nederlander Theatre",
+  "path": "/loop-nederlander",
+  "start": {
+   "view": {
+    "lat": 41.88441538,
+    "lon": -87.62885133
+   },
+   "heading": 36
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.416,
+   "lift": 1.74,
+   "distance": 1.37,
+   "fov": 1.167
+  }
+ },
+ {
+  "id": "chicago-loop-palmer-house",
+  "name": "Palmer House shops",
+  "path": "/loop-palmer-house",
+  "start": {
+   "view": {
+    "lat": 41.88051206,
+    "lon": -87.62789554
+   },
+   "heading": 92
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.236,
+   "lift": 1.7,
+   "distance": 1.49,
+   "fov": 1.095
+  }
+ },
+ {
+  "id": "chicago-loop-monadnock",
+  "name": "Monadnock Building",
+  "path": "/loop-monadnock",
+  "start": {
+   "view": {
+    "lat": 41.87787234,
+    "lon": -87.62919458
+   },
+   "heading": 302
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.369,
+   "lift": 1.79,
+   "distance": 1.39,
+   "fov": 1.181
+  }
+ },
+ {
+  "id": "chicago-loop-printers-row",
+  "name": "Printers Row bookshop",
+  "path": "/loop-printers-row",
+  "start": {
+   "view": {
+    "lat": 41.87294968,
+    "lon": -87.6290459
+   },
+   "heading": 287
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.197,
+   "lift": 1.67,
+   "distance": 1.43,
+   "fov": 1.089
+  }
+ },
+ {
+  "id": "chicago-loop-west-adams",
+  "name": "The Berghoff on West Adams",
+  "path": "/loop-west-adams",
+  "start": {
+   "view": {
+    "lat": 41.87953376,
+    "lon": -87.62821229
+   },
+   "heading": 232
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.214,
+   "lift": 1.73,
+   "distance": 1.41,
+   "fov": 1.042
+  }
+ },
+ {
+  "id": "chicago-loop-jewelers-row",
+  "name": "Jewelers Row",
+  "path": "/loop-jewelers-row",
+  "start": {
+   "view": {
+    "lat": 41.88157355,
+    "lon": -87.62603904
+   },
+   "heading": 24
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.153,
+   "lift": 1.63,
+   "distance": 1.31,
+   "fov": 1.162
+  }
+ },
+ {
+  "id": "chicago-river-holy-name",
+  "name": "Holy Name Cathedral",
+  "path": "/river-holy-name",
+  "start": {
+   "view": {
+    "lat": 41.8959756,
+    "lon": -87.62805482
+   },
+   "heading": 88.81
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.108,
+   "lift": 1.63,
+   "distance": 1.59,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-river-state-spire",
+  "name": "State and Superior",
+  "path": "/river-state-spire",
+  "start": {
+   "view": {
+    "lat": 41.89579834,
+    "lon": -87.6283141
+   },
+   "heading": 62.6
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.51,
+   "lift": 1.84,
+   "distance": 1.81,
+   "fov": 1.29
+  }
+ },
+ {
+  "id": "chicago-river-huron",
+  "name": "West Huron Galleries",
+  "path": "/river-huron",
+  "start": {
+   "view": {
+    "lat": 41.89469598,
+    "lon": -87.63647759
+   },
+   "heading": 243.2
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.168,
+   "lift": 1.68,
+   "distance": 1.67,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-river-green-door",
+  "name": "Green Door Tavern",
+  "path": "/river-green-door",
+  "start": {
+   "view": {
+    "lat": 41.89455266,
+    "lon": -87.63701072
+   },
+   "heading": 282.6
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.121,
+   "lift": 1.71,
+   "distance": 1.34,
+   "fov": 0.957
+  }
+ },
+ {
+  "id": "chicago-river-franklin",
+  "name": "Huron at Franklin",
+  "path": "/river-franklin",
+  "start": {
+   "view": {
+    "lat": 41.89471345,
+    "lon": -87.63489855
+   },
+   "heading": 314.2
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.216,
+   "lift": 1.74,
+   "distance": 1.81,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-river-wells",
+  "name": "North Wells Art Windows",
+  "path": "/river-wells",
+  "start": {
+   "view": {
+    "lat": 41.89542618,
+    "lon": -87.63424747
+   },
+   "heading": 206.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.143,
+   "lift": 1.62,
+   "distance": 1.51,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-river-ohio-house",
+  "name": "Ohio House Motel",
+  "path": "/river-ohio-house",
+  "start": {
+   "view": {
+    "lat": 41.89249289,
+    "lon": -87.63323446
+   },
+   "heading": 46.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.193,
+   "lift": 1.68,
+   "distance": 1.71,
+   "fov": 1.183
+  }
+ },
+ {
+  "id": "chicago-river-clark",
+  "name": "Clark Street Restaurants",
+  "path": "/river-clark",
+  "start": {
+   "view": {
+    "lat": 41.8907022,
+    "lon": -87.63102867
+   },
+   "heading": 167.9
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.117,
+   "lift": 1.83,
+   "distance": 1.49,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-river-hubbard",
+  "name": "Hubbard Street Patios",
+  "path": "/river-hubbard",
+  "start": {
+   "view": {
+    "lat": 41.89009669,
+    "lon": -87.63140578
+   },
+   "heading": 282.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.143,
+   "lift": 1.72,
+   "distance": 1.63,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-river-kinzie",
+  "name": "Kinzie Hotel",
+  "path": "/river-kinzie",
+  "start": {
+   "view": {
+    "lat": 41.88916943,
+    "lon": -87.62915337
+   },
+   "heading": 49.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.263,
+   "lift": 1.76,
+   "distance": 1.76,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-river-mart-plaza",
+  "name": "Merchandise Mart Plaza",
+  "path": "/river-mart-plaza",
+  "start": {
+   "view": {
+    "lat": 41.88803889,
+    "lon": -87.63543241
+   },
+   "heading": 74.6
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.323,
+   "lift": 1.79,
+   "distance": 1.43,
+   "fov": 1.18
+  }
+ },
+ {
+  "id": "chicago-river-marina-court",
+  "name": "Marina City Court",
+  "path": "/river-marina-court",
+  "start": {
+   "view": {
+    "lat": 41.88867033,
+    "lon": -87.62977482
+   },
+   "heading": 132.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.549,
+   "lift": 1.73,
+   "distance": 1.41,
+   "fov": 1.31
+  }
+ },
+ {
+  "id": "chicago-river-medinah",
+  "name": "Medinah Temple on Wabash",
+  "path": "/river-medinah",
+  "start": {
+   "view": {
+    "lat": 41.89269914,
+    "lon": -87.6266541
+   },
+   "heading": 313.6
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.378,
+   "lift": 1.78,
+   "distance": 1.43,
+   "fov": 1.2
+  }
+ },
+ {
+  "id": "chicago-river-society",
+  "name": "Dearborn and Ontario",
+  "path": "/river-society",
+  "start": {
+   "view": {
+    "lat": 41.893157,
+    "lon": -87.62958566
+   },
+   "heading": 313.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.234,
+   "lift": 1.75,
+   "distance": 1.41,
+   "fov": 1.08
+  }
+ },
+ {
+  "id": "chicago-river-counter",
+  "name": "Clark and Ontario",
+  "path": "/river-counter",
+  "start": {
+   "view": {
+    "lat": 41.89340394,
+    "lon": -87.63104747
+   },
+   "heading": 252.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.145,
+   "lift": 1.69,
+   "distance": 1.37,
+   "fov": 1.03
+  }
+ },
+ {
+  "id": "chicago-river-larrabee",
+  "name": "The Ward Buildings",
+  "path": "/river-larrabee",
+  "start": {
+   "view": {
+    "lat": 41.89670247,
+    "lon": -87.64284783
+   },
+   "heading": 240.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.344,
+   "lift": 1.81,
+   "distance": 1.64,
+   "fov": 1.24
+  }
+ },
+ {
+  "id": "chicago-river-bush",
+  "name": "Bush Temple of Music",
+  "path": "/river-bush",
+  "start": {
+   "view": {
+    "lat": 41.89652359,
+    "lon": -87.63110518
+   },
+   "heading": 311.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.307,
+   "lift": 1.77,
+   "distance": 1.53,
+   "fov": 1.104
+  }
+ },
+ {
+  "id": "chicago-river-studios",
+  "name": "Tree Studios on State",
+  "path": "/river-studios",
+  "start": {
+   "view": {
+    "lat": 41.89290538,
+    "lon": -87.62801964
+   },
+   "heading": 154.3
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.124,
+   "lift": 1.68,
+   "distance": 1.42,
+   "fov": 1.122
+  }
+ },
+ {
+  "id": "chicago-gold-fourth",
+  "name": "Fourth Presbyterian Church",
+  "path": "/gold-fourth",
+  "start": {
+   "view": {
+    "lat": 41.89899766,
+    "lon": -87.62432759
+   },
+   "heading": 268.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.11,
+   "lift": 1.65,
+   "distance": 1.44,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-gold-cloister",
+  "name": "Fourth Church Cloister",
+  "path": "/gold-cloister",
+  "start": {
+   "view": {
+    "lat": 41.89872092,
+    "lon": -87.62432181
+   },
+   "heading": 276
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.15,
+   "lift": 1.66,
+   "distance": 1.61,
+   "fov": 1.19
+  }
+ },
+ {
+  "id": "chicago-gold-byrne",
+  "name": "Jane M. Byrne Plaza",
+  "path": "/gold-byrne",
+  "start": {
+   "view": {
+    "lat": 41.8969377,
+    "lon": -87.62456735
+   },
+   "heading": 22.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.49,
+   "lift": 1.86,
+   "distance": 2.08,
+   "fov": 1.28
+  }
+ },
+ {
+  "id": "chicago-gold-waterworks",
+  "name": "Chicago Avenue Pumping Station",
+  "path": "/gold-waterworks",
+  "start": {
+   "view": {
+    "lat": 41.89727269,
+    "lon": -87.62434265
+   },
+   "heading": 109
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.25,
+   "lift": 1.91,
+   "distance": 1.82,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-gold-hancock",
+  "name": "Hancock Plaza",
+  "path": "/gold-hancock",
+  "start": {
+   "view": {
+    "lat": 41.89857958,
+    "lon": -87.62394084
+   },
+   "heading": 49
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.458,
+   "lift": 1.89,
+   "distance": 2.11,
+   "fov": 1.26
+  }
+ },
+ {
+  "id": "chicago-gold-oak-rush",
+  "name": "Oak Street at Rush",
+  "path": "/gold-oak-rush",
+  "start": {
+   "view": {
+    "lat": 41.90069346,
+    "lon": -87.62711807
+   },
+   "heading": 108
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.16,
+   "lift": 1.63,
+   "distance": 1.61,
+   "fov": 1.13
+  }
+ },
+ {
+  "id": "chicago-gold-esquire",
+  "name": "Esquire Theater Building",
+  "path": "/gold-esquire",
+  "start": {
+   "view": {
+    "lat": 41.90069031,
+    "lon": -87.62641036
+   },
+   "heading": 43
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.173,
+   "lift": 1.82,
+   "distance": 1.65,
+   "fov": 1.03
+  }
+ },
+ {
+  "id": "chicago-gold-boutiques",
+  "name": "East Oak Street",
+  "path": "/gold-boutiques",
+  "start": {
+   "view": {
+    "lat": 41.90087541,
+    "lon": -87.62525614
+   },
+   "heading": 285
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.12,
+   "lift": 1.65,
+   "distance": 1.42,
+   "fov": 1.11
+  }
+ },
+ {
+  "id": "chicago-gold-charnley",
+  "name": "Charnley-Persky House",
+  "path": "/gold-charnley",
+  "start": {
+   "view": {
+    "lat": 41.90764152,
+    "lon": -87.62781108
+   },
+   "heading": 82
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.23,
+   "lift": 1.74,
+   "distance": 1.71,
+   "fov": 1.18
+  }
+ },
+ {
+  "id": "chicago-gold-astor",
+  "name": "North Astor Street",
+  "path": "/gold-astor",
+  "start": {
+   "view": {
+    "lat": 41.90859345,
+    "lon": -87.62747976
+   },
+   "heading": 15
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.21,
+   "lift": 1.72,
+   "distance": 1.78,
+   "fov": 1.21
+  }
+ },
+ {
+  "id": "chicago-gold-patterson",
+  "name": "Patterson-McCormick Mansion",
+  "path": "/gold-patterson",
+  "start": {
+   "view": {
+    "lat": 41.90942753,
+    "lon": -87.6277812
+   },
+   "heading": 336
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.29,
+   "lift": 1.76,
+   "distance": 1.86,
+   "fov": 1.18
+  }
+ },
+ {
+  "id": "chicago-gold-madlener",
+  "name": "Madlener House",
+  "path": "/gold-madlener",
+  "start": {
+   "view": {
+    "lat": 41.90941862,
+    "lon": -87.62896241
+   },
+   "heading": 321
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.22,
+   "lift": 1.72,
+   "distance": 1.54,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-gold-mariano",
+  "name": "Mariano Park",
+  "path": "/gold-mariano",
+  "start": {
+   "view": {
+    "lat": 41.90183949,
+    "lon": -87.62817277
+   },
+   "heading": 173
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.104,
+   "lift": 1.52,
+   "distance": 1.36,
+   "fov": 1.02
+  }
+ },
+ {
+  "id": "chicago-gold-three-arts",
+  "name": "Three Arts Club",
+  "path": "/gold-three-arts",
+  "start": {
+   "view": {
+    "lat": 41.90603034,
+    "lon": -87.62992639
+   },
+   "heading": 270
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.232,
+   "lift": 1.83,
+   "distance": 1.94,
+   "fov": 1.03
+  }
+ },
+ {
+  "id": "chicago-gold-countiss",
+  "name": "Eleanor Robinson Countiss House",
+  "path": "/gold-countiss",
+  "start": {
+   "view": {
+    "lat": 41.91028745,
+    "lon": -87.62634687
+   },
+   "heading": 278
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.34,
+   "lift": 1.76,
+   "distance": 2.17,
+   "fov": 1.186
+  }
+ },
+ {
+  "id": "chicago-gold-state",
+  "name": "Archbishop’s House",
+  "path": "/gold-state",
+  "start": {
+   "view": {
+    "lat": 41.91115349,
+    "lon": -87.62859807
+   },
+   "heading": 139
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.234,
+   "lift": 1.76,
+   "distance": 1.8,
+   "fov": 1.128
+  }
+ },
+ {
+  "id": "chicago-gold-division",
+  "name": "Division Street Farmers Market",
+  "path": "/gold-division",
+  "start": {
+   "view": {
+    "lat": 41.90399271,
+    "lon": -87.63164108
+   },
+   "heading": 251
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.109,
+   "lift": 1.54,
+   "distance": 1.34,
+   "fov": 1.124
+  }
+ },
+ {
+  "id": "chicago-gold-newberry",
+  "name": "The Newberry Library",
+  "path": "/gold-newberry",
+  "start": {
+   "view": {
+    "lat": 41.89964134,
+    "lon": -87.63048566
+   },
+   "heading": 344
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.285,
+   "lift": 1.78,
+   "distance": 1.89,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-west-old-st-pats",
+  "name": "Old St. Patrick’s Church",
+  "path": "/west-old-st-pats",
+  "start": {
+   "view": {
+    "lat": 41.8794531,
+    "lon": -87.64416904
+   },
+   "heading": 268.95
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.64,
+   "distance": 1.51,
+   "fov": 1.11
+  }
+ },
+ {
+  "id": "chicago-west-twin-towers",
+  "name": "Adams and Desplaines",
+  "path": "/west-twin-towers",
+  "start": {
+   "view": {
+    "lat": 41.879407,
+    "lon": -87.64392699
+   },
+   "heading": 282
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.465,
+   "lift": 1.83,
+   "distance": 1.67,
+   "fov": 1.18
+  }
+ },
+ {
+  "id": "chicago-west-cold-storage",
+  "name": "Fulton Cold Storage",
+  "path": "/west-cold-storage",
+  "start": {
+   "view": {
+    "lat": 41.88664908,
+    "lon": -87.65284892
+   },
+   "heading": 44
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.416,
+   "lift": 1.75,
+   "distance": 2.46,
+   "fov": 1.27
+  }
+ },
+ {
+  "id": "chicago-west-morgan",
+  "name": "Fulton Market at Morgan",
+  "path": "/west-morgan",
+  "start": {
+   "view": {
+    "lat": 41.88667636,
+    "lon": -87.6521059
+   },
+   "heading": 112
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.162,
+   "lift": 1.72,
+   "distance": 1.82,
+   "fov": 1.17
+  }
+ },
+ {
+  "id": "chicago-west-sangamon",
+  "name": "Fulton Market at Sangamon",
+  "path": "/west-sangamon",
+  "start": {
+   "view": {
+    "lat": 41.88669869,
+    "lon": -87.65084169
+   },
+   "heading": 34
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.217,
+   "lift": 1.77,
+   "distance": 1.52,
+   "fov": 1.064
+  }
+ },
+ {
+  "id": "chicago-west-publican",
+  "name": "Fulton Market at Green",
+  "path": "/west-publican",
+  "start": {
+   "view": {
+    "lat": 41.88671039,
+    "lon": -87.64882663
+   },
+   "heading": 243
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.147,
+   "lift": 1.7,
+   "distance": 1.72,
+   "fov": 1.19
+  }
+ },
+ {
+  "id": "chicago-west-butcher",
+  "name": "Fulton Market Butcher Shop",
+  "path": "/west-butcher",
+  "start": {
+   "view": {
+    "lat": 41.88671273,
+    "lon": -87.64856422
+   },
+   "heading": 129
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.154,
+   "lift": 1.66,
+   "distance": 1.74,
+   "fov": 1.17
+  }
+ },
+ {
+  "id": "chicago-west-restaurant-row",
+  "name": "Randolph Restaurant Row",
+  "path": "/west-restaurant-row",
+  "start": {
+   "view": {
+    "lat": 41.88421066,
+    "lon": -87.65051169
+   },
+   "heading": 244
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.109,
+   "lift": 1.62,
+   "distance": 1.39,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-west-peoria",
+  "name": "Randolph at Peoria",
+  "path": "/west-peoria",
+  "start": {
+   "view": {
+    "lat": 41.88421237,
+    "lon": -87.64987807
+   },
+   "heading": 246
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.116,
+   "lift": 1.66,
+   "distance": 1.61,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-west-green-lofts",
+  "name": "Green Street Lofts",
+  "path": "/west-green-lofts",
+  "start": {
+   "view": {
+    "lat": 41.88348947,
+    "lon": -87.64852422
+   },
+   "heading": 350
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.278,
+   "lift": 1.74,
+   "distance": 1.96,
+   "fov": 1.21
+  }
+ },
+ {
+  "id": "chicago-west-greektown",
+  "name": "Greektown on Halsted",
+  "path": "/west-greektown",
+  "start": {
+   "view": {
+    "lat": 41.87876062,
+    "lon": -87.64716807
+   },
+   "heading": 279
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.13,
+   "lift": 1.74,
+   "distance": 1.54,
+   "fov": 1.011
+  }
+ },
+ {
+  "id": "chicago-west-jackson",
+  "name": "Halsted at Jackson",
+  "path": "/west-jackson",
+  "start": {
+   "view": {
+    "lat": 41.87785686,
+    "lon": -87.64732024
+   },
+   "heading": 204
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.102,
+   "lift": 1.59,
+   "distance": 1.42,
+   "fov": 1.124
+  }
+ },
+ {
+  "id": "chicago-west-gateway",
+  "name": "Fulton Market Gateway",
+  "path": "/west-gateway",
+  "start": {
+   "view": {
+    "lat": 41.88674001,
+    "lon": -87.64769687
+   },
+   "heading": 285
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.164,
+   "lift": 1.8,
+   "distance": 1.61,
+   "fov": 0.924
+  }
+ },
+ {
+  "id": "chicago-west-winery",
+  "name": "City Winery on Randolph",
+  "path": "/west-winery",
+  "start": {
+   "view": {
+    "lat": 41.88438585,
+    "lon": -87.65737904
+   },
+   "heading": 56
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.142,
+   "lift": 1.66,
+   "distance": 1.49,
+   "fov": 1.082
+  }
+ },
+ {
+  "id": "chicago-west-mitchells",
+  "name": "Lou Mitchell’s on Jackson",
+  "path": "/west-mitchells",
+  "start": {
+   "view": {
+    "lat": 41.87795742,
+    "lon": -87.64203217
+   },
+   "heading": 246
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.209,
+   "lift": 1.67,
+   "distance": 1.46,
+   "fov": 1.08
+  }
+ },
+ {
+  "id": "chicago-west-grand",
+  "name": "Grand Avenue at May",
+  "path": "/west-grand",
+  "start": {
+   "view": {
+    "lat": 41.89102368,
+    "lon": -87.65570133
+   },
+   "heading": 23
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.124,
+   "lift": 1.63,
+   "distance": 1.43,
+   "fov": 0.958
+  }
+ },
+ {
+  "id": "chicago-west-madison",
+  "name": "Madison Street Books",
+  "path": "/west-madison",
+  "start": {
+   "view": {
+    "lat": 41.88158048,
+    "lon": -87.65531398
+   },
+   "heading": 239
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.128,
+   "lift": 1.7,
+   "distance": 1.54,
+   "fov": 1.116
+  }
+ },
+ {
+  "id": "chicago-west-showrooms",
+  "name": "Fulton Market West",
+  "path": "/west-showrooms",
+  "start": {
+   "view": {
+    "lat": 41.88675297,
+    "lon": -87.65628337
+   },
+   "heading": 65
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.171,
+   "lift": 1.67,
+   "distance": 1.6,
+   "fov": 1.13
+  }
+ },
+ {
+  "id": "chicago-wicker-angels",
+  "name": "St. Mary of the Angels",
+  "path": "/wicker-angels",
+  "start": {
+   "view": {
+    "lat": 41.91574631,
+    "lon": -87.67159434
+   },
+   "heading": 269.442
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.233,
+   "lift": 1.63,
+   "distance": 1.52,
+   "fov": 1.237
+  }
+ },
+ {
+  "id": "chicago-wicker-cortland",
+  "name": "Hermitage and Cortland",
+  "path": "/wicker-cortland",
+  "start": {
+   "view": {
+    "lat": 41.91591268,
+    "lon": -87.67139482
+   },
+   "heading": 238
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.486,
+   "lift": 1.85,
+   "distance": 2.15,
+   "fov": 1.19
+  }
+ },
+ {
+  "id": "chicago-wicker-six-corners",
+  "name": "Six Corners and the Robey",
+  "path": "/wicker-six-corners",
+  "start": {
+   "view": {
+    "lat": 41.9104233,
+    "lon": -87.67781735
+   },
+   "heading": 348
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.535,
+   "lift": 1.85,
+   "distance": 1.18,
+   "fov": 1.31
+  }
+ },
+ {
+  "id": "chicago-wicker-flat-iron",
+  "name": "Flat Iron Arts Building",
+  "path": "/wicker-flat-iron",
+  "start": {
+   "view": {
+    "lat": 41.9105605,
+    "lon": -87.67738518
+   },
+   "heading": 132
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.223,
+   "lift": 1.72,
+   "distance": 1.37,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-wicker-subterranean",
+  "name": "Subterranean on North Avenue",
+  "path": "/wicker-subterranean",
+  "start": {
+   "view": {
+    "lat": 41.91055131,
+    "lon": -87.67810711
+   },
+   "heading": 155
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.179,
+   "lift": 1.75,
+   "distance": 1.64,
+   "fov": 1.02
+  }
+ },
+ {
+  "id": "chicago-wicker-myopic",
+  "name": "Myopic Books on Milwaukee",
+  "path": "/wicker-myopic",
+  "start": {
+   "view": {
+    "lat": 41.90985551,
+    "lon": -87.67675494
+   },
+   "heading": 260
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.189,
+   "lift": 1.66,
+   "distance": 1.35,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-wicker-quimbys",
+  "name": "Quimby's on North Avenue",
+  "path": "/wicker-quimbys",
+  "start": {
+   "view": {
+    "lat": 41.91046516,
+    "lon": -87.67475277
+   },
+   "heading": 352
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.118,
+   "lift": 1.69,
+   "distance": 1.3,
+   "fov": 0.96
+  }
+ },
+ {
+  "id": "chicago-wicker-vintage",
+  "name": "Milwaukee Avenue Vintage Shops",
+  "path": "/wicker-vintage",
+  "start": {
+   "view": {
+    "lat": 41.90875027,
+    "lon": -87.67506506
+   },
+   "heading": 25
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.19,
+   "lift": 1.66,
+   "distance": 1.56,
+   "fov": 1.02
+  }
+ },
+ {
+  "id": "chicago-wicker-wormhole",
+  "name": "Wormhole Coffee",
+  "path": "/wicker-wormhole",
+  "start": {
+   "view": {
+    "lat": 41.90849073,
+    "lon": -87.67438169
+   },
+   "heading": 244
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.17,
+   "lift": 1.63,
+   "distance": 1.58,
+   "fov": 0.91
+  }
+ },
+ {
+  "id": "chicago-wicker-reckless",
+  "name": "Reckless Records",
+  "path": "/wicker-reckless",
+  "start": {
+   "view": {
+    "lat": 41.90681122,
+    "lon": -87.67203108
+   },
+   "heading": 22
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.14,
+   "lift": 1.64,
+   "distance": 1.82,
+   "fov": 0.95
+  }
+ },
+ {
+  "id": "chicago-wicker-fountain",
+  "name": "Gurgoyle Fountain in Wicker Park",
+  "path": "/wicker-fountain",
+  "start": {
+   "view": {
+    "lat": 41.90749946,
+    "lon": -87.67672916
+   },
+   "heading": 359.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.102,
+   "lift": 1.62,
+   "distance": 2.35,
+   "fov": 0.91
+  }
+ },
+ {
+  "id": "chicago-wicker-hoyne",
+  "name": "Beer Barons' Row on Hoyne",
+  "path": "/wicker-hoyne",
+  "start": {
+   "view": {
+    "lat": 41.90890862,
+    "lon": -87.67995807
+   },
+   "heading": 103
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.207,
+   "lift": 1.77,
+   "distance": 1.46,
+   "fov": 1.05
+  }
+ },
+ {
+  "id": "chicago-wicker-market",
+  "name": "Wicker Park Farmers Market",
+  "path": "/wicker-market",
+  "start": {
+   "view": {
+    "lat": 41.90787459,
+    "lon": -87.67716651
+   },
+   "heading": 171
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.11,
+   "lift": 1.61,
+   "distance": 1.32,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-wicker-olivias",
+  "name": "Olivia's Market on Wabansia",
+  "path": "/wicker-olivias",
+  "start": {
+   "view": {
+    "lat": 41.91222542,
+    "lon": -87.67808241
+   },
+   "heading": 349
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.16,
+   "lift": 1.65,
+   "distance": 1.46,
+   "fov": 0.93
+  }
+ },
+ {
+  "id": "chicago-wicker-guitars",
+  "name": "Ave N Guitars",
+  "path": "/wicker-guitars",
+  "start": {
+   "view": {
+    "lat": 41.91062225,
+    "lon": -87.67351494
+   },
+   "heading": 185
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.127,
+   "lift": 1.71,
+   "distance": 1.47,
+   "fov": 0.93
+  }
+ },
+ {
+  "id": "chicago-wicker-pierce",
+  "name": "Porches on West Pierce Avenue",
+  "path": "/wicker-pierce",
+  "start": {
+   "view": {
+    "lat": 41.90923596,
+    "lon": -87.68146337
+   },
+   "heading": 9
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.199,
+   "lift": 1.65,
+   "distance": 1.76,
+   "fov": 1.03
+  }
+ },
+ {
+  "id": "chicago-wicker-den",
+  "name": "The Den Theatre on Milwaukee",
+  "path": "/wicker-den",
+  "start": {
+   "view": {
+    "lat": 41.90603295,
+    "lon": -87.67075289
+   },
+   "heading": 68
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.147,
+   "lift": 1.62,
+   "distance": 1.55,
+   "fov": 1.05
+  }
+ },
+ {
+  "id": "chicago-wicker-division",
+  "name": "Alliance Bakery on Division",
+  "path": "/wicker-division",
+  "start": {
+   "view": {
+    "lat": 41.90335884,
+    "lon": -87.67151855
+   },
+   "heading": 47
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.133,
+   "lift": 1.65,
+   "distance": 1.38,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-logan-berchmans",
+  "name": "St John Berchmans Church",
+  "path": "/logan-berchmans",
+  "start": {
+   "view": {
+    "lat": 41.92808066,
+    "lon": -87.69118325
+   },
+   "heading": 177.94
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.56,
+   "distance": 1.36,
+   "fov": 1.04
+  }
+ },
+ {
+  "id": "chicago-logan-centennial",
+  "name": "Illinois Centennial Monument",
+  "path": "/logan-centennial",
+  "start": {
+   "view": {
+    "lat": 41.92839782,
+    "lon": -87.70699289
+   },
+   "heading": 268.39
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.29,
+   "lift": 1.64,
+   "distance": 2.45,
+   "fov": 0.95
+  }
+ },
+ {
+  "id": "chicago-logan-theatre",
+  "name": "Logan Theatre",
+  "path": "/logan-theatre",
+  "start": {
+   "view": {
+    "lat": 41.92987676,
+    "lon": -87.70860639
+   },
+   "heading": 253.48
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.3,
+   "lift": 1.87,
+   "distance": 1.44,
+   "fov": 0.97
+  }
+ },
+ {
+  "id": "chicago-logan-prairie",
+  "name": "Blue Line and Prairie Garden",
+  "path": "/logan-prairie",
+  "start": {
+   "view": {
+    "lat": 41.92894797,
+    "lon": -87.70793542
+   },
+   "heading": 351.2
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.59,
+   "distance": 1.51,
+   "fov": 1.08
+  }
+ },
+ {
+  "id": "chicago-logan-minnekirken",
+  "name": "Minnekirken",
+  "path": "/logan-minnekirken",
+  "start": {
+   "view": {
+    "lat": 41.92873299,
+    "lon": -87.70783795
+   },
+   "heading": 282.45
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.407,
+   "lift": 1.61,
+   "distance": 1.48,
+   "fov": 1.19
+  }
+ },
+ {
+  "id": "chicago-logan-inn",
+  "name": "Longman and Eagle",
+  "path": "/logan-inn",
+  "start": {
+   "view": {
+    "lat": 41.93014548,
+    "lon": -87.70735301
+   },
+   "heading": 132.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.19,
+   "lift": 1.62,
+   "distance": 1.63,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-logan-lula",
+  "name": "Lula Cafe on Kedzie",
+  "path": "/logan-lula",
+  "start": {
+   "view": {
+    "lat": 41.92760776,
+    "lon": -87.70692542
+   },
+   "heading": 41.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.15,
+   "lift": 1.57,
+   "distance": 1.44,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-logan-market",
+  "name": "Logan Square Farmers Market",
+  "path": "/logan-market",
+  "start": {
+   "view": {
+    "lat": 41.92826017,
+    "lon": -87.70465819
+   },
+   "heading": 75.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.51,
+   "distance": 1.27,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-logan-albany",
+  "name": "Logan Boulevard at Albany",
+  "path": "/logan-albany",
+  "start": {
+   "view": {
+    "lat": 41.92869815,
+    "lon": -87.70506675
+   },
+   "heading": 326.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.29,
+   "lift": 1.71,
+   "distance": 1.38,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-logan-francisco",
+  "name": "Francisco Avenue greystones",
+  "path": "/logan-francisco",
+  "start": {
+   "view": {
+    "lat": 41.92876116,
+    "lon": -87.69983277
+   },
+   "heading": 49.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.31,
+   "lift": 1.71,
+   "distance": 1.82,
+   "fov": 1.21
+  }
+ },
+ {
+  "id": "chicago-logan-tocaya",
+  "name": "Mi Tocaya Antojeria",
+  "path": "/logan-tocaya",
+  "start": {
+   "view": {
+    "lat": 41.92878295,
+    "lon": -87.69762795
+   },
+   "heading": 315.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.23,
+   "lift": 1.67,
+   "distance": 1.41,
+   "fov": 1.11
+  }
+ },
+ {
+  "id": "chicago-logan-palmer",
+  "name": "Palmer Square Park",
+  "path": "/logan-palmer",
+  "start": {
+   "view": {
+    "lat": 41.92102665,
+    "lon": -87.70393627
+   },
+   "heading": 315.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.54,
+   "distance": 1.57,
+   "fov": 1.1
+  }
+ },
+ {
+  "id": "chicago-logan-comfort",
+  "name": "Comfort Station",
+  "path": "/logan-comfort",
+  "start": {
+   "view": {
+    "lat": 41.92847668,
+    "lon": -87.70640747
+   },
+   "heading": 32.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.15,
+   "lift": 1.61,
+   "distance": 1.51,
+   "fov": 1.06
+  }
+ },
+ {
+  "id": "chicago-logan-bikes",
+  "name": "Boulevard Bikes on Milwaukee",
+  "path": "/logan-bikes",
+  "start": {
+   "view": {
+    "lat": 41.93156779,
+    "lon": -87.71136988
+   },
+   "heading": 103.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.22,
+   "lift": 1.59,
+   "distance": 1.53,
+   "fov": 1.13
+  }
+ },
+ {
+  "id": "chicago-logan-parsons",
+  "name": "Parson’s at Humboldt Boulevard",
+  "path": "/logan-parsons",
+  "start": {
+   "view": {
+    "lat": 41.91779438,
+    "lon": -87.70144205
+   },
+   "heading": 88.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.69,
+   "distance": 1.32,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-logan-hairpin",
+  "name": "Hairpin Arts Center",
+  "path": "/logan-hairpin",
+  "start": {
+   "view": {
+    "lat": 41.93189593,
+    "lon": -87.71253554
+   },
+   "heading": 325.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.37,
+   "lift": 1.72,
+   "distance": 1.31,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-logan-mikos",
+  "name": "Miko’s Italian Ice",
+  "path": "/logan-mikos",
+  "start": {
+   "view": {
+    "lat": 41.92272146,
+    "lon": -87.70231627
+   },
+   "heading": 211.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.137,
+   "lift": 1.61,
+   "distance": 1.31,
+   "fov": 1.13
+  }
+ },
+ {
+  "id": "chicago-logan-press",
+  "name": "Steel Petal Press",
+  "path": "/logan-press",
+  "start": {
+   "view": {
+    "lat": 41.92335479,
+    "lon": -87.69826048
+   },
+   "heading": 60.2
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.83,
+   "distance": 1.35,
+   "fov": 0.89
+  }
+ },
+ {
+  "id": "chicago-pilsen-pius",
+  "name": "St. Pius V Church",
+  "path": "/pilsen-pius",
+  "start": {
+   "view": {
+    "lat": 41.85575567,
+    "lon": -87.66593349
+   },
+   "heading": 89.08
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.136,
+   "lift": 1.63,
+   "distance": 1.52,
+   "fov": 1.21
+  }
+ },
+ {
+  "id": "chicago-pilsen-ashland",
+  "name": "Ashland and 19th",
+  "path": "/pilsen-ashland",
+  "start": {
+   "view": {
+    "lat": 41.85567681,
+    "lon": -87.66626699
+   },
+   "heading": 72
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.434,
+   "lift": 1.78,
+   "distance": 1.75,
+   "fov": 1.17
+  }
+ },
+ {
+  "id": "chicago-pilsen-mexican-art",
+  "name": "National Museum of Mexican Art",
+  "path": "/pilsen-mexican-art",
+  "start": {
+   "view": {
+    "lat": 41.85580402,
+    "lon": -87.67308241
+   },
+   "heading": 344
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.152,
+   "lift": 1.64,
+   "distance": 1.89,
+   "fov": 1.016
+  }
+ },
+ {
+  "id": "chicago-pilsen-harrison",
+  "name": "Harrison Park Fieldhouse",
+  "path": "/pilsen-harrison",
+  "start": {
+   "view": {
+    "lat": 41.85675405,
+    "lon": -87.67136349
+   },
+   "heading": 281
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.115,
+   "lift": 1.83,
+   "distance": 2.34,
+   "fov": 1.148
+  }
+ },
+ {
+  "id": "chicago-pilsen-wood",
+  "name": "18th and Wood",
+  "path": "/pilsen-wood",
+  "start": {
+   "view": {
+    "lat": 41.85763738,
+    "lon": -87.67123988
+   },
+   "heading": 46
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.122,
+   "lift": 1.82,
+   "distance": 2.17,
+   "fov": 0.94
+  }
+ },
+ {
+  "id": "chicago-pilsen-carnitas",
+  "name": "Carnitas on 18th Street",
+  "path": "/pilsen-carnitas",
+  "start": {
+   "view": {
+    "lat": 41.85781923,
+    "lon": -87.66956
+   },
+   "heading": 210
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.141,
+   "lift": 1.67,
+   "distance": 1.55,
+   "fov": 0.925
+  }
+ },
+ {
+  "id": "chicago-pilsen-pan-dulce",
+  "name": "Panaderia Nuevo Leon",
+  "path": "/pilsen-pan-dulce",
+  "start": {
+   "view": {
+    "lat": 41.85783741,
+    "lon": -87.66763398
+   },
+   "heading": 60
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.039,
+   "lift": 1.56,
+   "distance": 1.07,
+   "fov": 1.053
+  }
+ },
+ {
+  "id": "chicago-pilsen-books",
+  "name": "Pilsen Community Books",
+  "path": "/pilsen-books",
+  "start": {
+   "view": {
+    "lat": 41.85788765,
+    "lon": -87.66513108
+   },
+   "heading": 152
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.122,
+   "lift": 1.68,
+   "distance": 1.41,
+   "fov": 0.906
+  }
+ },
+ {
+  "id": "chicago-pilsen-market",
+  "name": "La Casa del Pueblo",
+  "path": "/pilsen-market",
+  "start": {
+   "view": {
+    "lat": 41.85723956,
+    "lon": -87.66184506
+   },
+   "heading": 342
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.086,
+   "lift": 1.61,
+   "distance": 1.2,
+   "fov": 1.143
+  }
+ },
+ {
+  "id": "chicago-pilsen-paint",
+  "name": "Loomis and 18th",
+  "path": "/pilsen-paint",
+  "start": {
+   "view": {
+    "lat": 41.85794508,
+    "lon": -87.66168892
+   },
+   "heading": 194
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.117,
+   "lift": 1.68,
+   "distance": 1.49,
+   "fov": 1.016
+  }
+ },
+ {
+  "id": "chicago-pilsen-tacos",
+  "name": "Taquerias near Throop",
+  "path": "/pilsen-tacos",
+  "start": {
+   "view": {
+    "lat": 41.85784246,
+    "lon": -87.65957578
+   },
+   "heading": 342
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.208,
+   "lift": 1.61,
+   "distance": 1.06,
+   "fov": 1.023
+  }
+ },
+ {
+  "id": "chicago-pilsen-thalia",
+  "name": "Thalia Hall",
+  "path": "/pilsen-thalia",
+  "start": {
+   "view": {
+    "lat": 41.85800945,
+    "lon": -87.65735578
+   },
+   "heading": 193
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.363,
+   "lift": 1.72,
+   "distance": 1.36,
+   "fov": 1.162
+  }
+ },
+ {
+  "id": "chicago-pilsen-patio",
+  "name": "La Vaca on 18th Street",
+  "path": "/pilsen-patio",
+  "start": {
+   "view": {
+    "lat": 41.85807301,
+    "lon": -87.65574048
+   },
+   "heading": 11
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.015,
+   "lift": 1.62,
+   "distance": 1.16,
+   "fov": 1.168
+  }
+ },
+ {
+  "id": "chicago-pilsen-sabinas",
+  "name": "Tortilleria Sabinas",
+  "path": "/pilsen-sabinas",
+  "start": {
+   "view": {
+    "lat": 41.85776548,
+    "lon": -87.66415169
+   },
+   "heading": 231
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.096,
+   "lift": 1.53,
+   "distance": 1.06,
+   "fov": 1.153
+  }
+ },
+ {
+  "id": "chicago-pilsen-milagro",
+  "name": "Blue Island at Cullerton",
+  "path": "/pilsen-milagro",
+  "start": {
+   "view": {
+    "lat": 41.85534039,
+    "lon": -87.66323241
+   },
+   "heading": 86
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.107,
+   "lift": 1.67,
+   "distance": 1.19,
+   "fov": 1.133
+  }
+ },
+ {
+  "id": "chicago-pilsen-art-house",
+  "name": "19th Street at Wood",
+  "path": "/pilsen-art-house",
+  "start": {
+   "view": {
+    "lat": 41.85584516,
+    "lon": -87.67065651
+   },
+   "heading": 331
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.157,
+   "lift": 1.62,
+   "distance": 1.24,
+   "fov": 1.039
+  }
+ },
+ {
+  "id": "chicago-pilsen-paulina",
+  "name": "Paleteria at 19th and Paulina",
+  "path": "/pilsen-paulina",
+  "start": {
+   "view": {
+    "lat": 41.85613,
+    "lon": -87.66850566
+   },
+   "heading": 241
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.189,
+   "lift": 1.69,
+   "distance": 1.44,
+   "fov": 1.038
+  }
+ },
+ {
+  "id": "chicago-pilsen-21st",
+  "name": "West 21st Street",
+  "path": "/pilsen-21st",
+  "start": {
+   "view": {
+    "lat": 41.85401773,
+    "lon": -87.66968
+   },
+   "heading": 48
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.154,
+   "lift": 1.58,
+   "distance": 1.24,
+   "fov": 1.047
+  }
+ },
+ {
+  "id": "chicago-lincoln-vincent",
+  "name": "St. Vincent de Paul Church",
+  "path": "/lincoln-vincent",
+  "start": {
+   "view": {
+    "lat": 41.92187324,
+    "lon": -87.65389976
+   },
+   "heading": 359.39
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.11,
+   "lift": 1.64,
+   "distance": 1.53,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-lincoln-burling",
+  "name": "Burling Street greystones",
+  "path": "/lincoln-burling",
+  "start": {
+   "view": {
+    "lat": 41.92237315,
+    "lon": -87.64754048
+   },
+   "heading": 329
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.29,
+   "lift": 1.68,
+   "distance": 1.62,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-lincoln-menomonee",
+  "name": "Old Town · Menomonee Street",
+  "path": "/lincoln-menomonee",
+  "start": {
+   "view": {
+    "lat": 41.91473154,
+    "lon": -87.63729349
+   },
+   "heading": 251
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.22,
+   "lift": 1.65,
+   "distance": 1.72,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-lincoln-palm",
+  "name": "Lincoln Park Conservatory",
+  "path": "/lincoln-palm",
+  "start": {
+   "view": {
+    "lat": 41.92363864,
+    "lon": -87.63520783
+   },
+   "heading": 353
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.15,
+   "lift": 1.65,
+   "distance": 2.17,
+   "fov": 1.08
+  }
+ },
+ {
+  "id": "chicago-lincoln-bates",
+  "name": "Eli Bates Fountain",
+  "path": "/lincoln-bates",
+  "start": {
+   "view": {
+    "lat": 41.92290052,
+    "lon": -87.63520108
+   },
+   "heading": 184
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.76,
+   "distance": 2.18,
+   "fov": 1.03
+  }
+ },
+ {
+  "id": "chicago-lincoln-caldwell",
+  "name": "Alfred Caldwell Lily Pool",
+  "path": "/lincoln-caldwell",
+  "start": {
+   "view": {
+    "lat": 41.92508381,
+    "lon": -87.6342441
+   },
+   "heading": 114
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.71,
+   "distance": 1.52,
+   "fov": 1.11
+  }
+ },
+ {
+  "id": "chicago-lincoln-north-pond",
+  "name": "North Pond Rustic Shelter",
+  "path": "/lincoln-north-pond",
+  "start": {
+   "view": {
+    "lat": 41.92903781,
+    "lon": -87.63833012
+   },
+   "heading": 280
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.16,
+   "lift": 1.67,
+   "distance": 1.96,
+   "fov": 1.05
+  }
+ },
+ {
+  "id": "chicago-lincoln-west-gate",
+  "name": "Lincoln Park Zoo · West Gate",
+  "path": "/lincoln-west-gate",
+  "start": {
+   "view": {
+    "lat": 41.92172506,
+    "lon": -87.63510663
+   },
+   "heading": 102
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.11,
+   "lift": 1.64,
+   "distance": 1.83,
+   "fov": 1.05
+  }
+ },
+ {
+  "id": "chicago-lincoln-lion-house",
+  "name": "Pepper Family Wildlife Center",
+  "path": "/lincoln-lion-house",
+  "start": {
+   "view": {
+    "lat": 41.92109705,
+    "lon": -87.63347361
+   },
+   "heading": 27
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.24,
+   "lift": 1.71,
+   "distance": 1.64,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-lincoln-brauer",
+  "name": "Café Brauer",
+  "path": "/lincoln-brauer",
+  "start": {
+   "view": {
+    "lat": 41.91912252,
+    "lon": -87.63298096
+   },
+   "heading": 268
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.98,
+   "distance": 2.27,
+   "fov": 0.9
+  }
+ },
+ {
+  "id": "chicago-lincoln-boardwalk",
+  "name": "Nature Boardwalk pavilion",
+  "path": "/lincoln-boardwalk",
+  "start": {
+   "view": {
+    "lat": 41.9179368,
+    "lon": -87.63241855
+   },
+   "heading": 159
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.17,
+   "lift": 1.54,
+   "distance": 1.58,
+   "fov": 1.07
+  }
+ },
+ {
+  "id": "chicago-lincoln-farm",
+  "name": "Farm-in-the-Zoo",
+  "path": "/lincoln-farm",
+  "start": {
+   "view": {
+    "lat": 41.91750702,
+    "lon": -87.63356518
+   },
+   "heading": 345
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.106,
+   "lift": 1.64,
+   "distance": 1.98,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-lincoln-biograph",
+  "name": "Biograph Theatre",
+  "path": "/lincoln-biograph",
+  "start": {
+   "view": {
+    "lat": 41.92622929,
+    "lon": -87.64999253
+   },
+   "heading": 40
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.144,
+   "lift": 1.72,
+   "distance": 1.59,
+   "fov": 0.99
+  }
+ },
+ {
+  "id": "chicago-lincoln-halsted",
+  "name": "Steppenwolf on Halsted",
+  "path": "/lincoln-halsted",
+  "start": {
+   "view": {
+    "lat": 41.91288018,
+    "lon": -87.64822747
+   },
+   "heading": 229
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.28,
+   "lift": 1.69,
+   "distance": 1.55,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-lincoln-floriole",
+  "name": "Floriole · West Webster Avenue",
+  "path": "/lincoln-floriole",
+  "start": {
+   "view": {
+    "lat": 41.92171669,
+    "lon": -87.65913807
+   },
+   "heading": 303
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.23,
+   "lift": 1.64,
+   "distance": 1.33,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-lincoln-grandmothers",
+  "name": "Grandmother’s Garden",
+  "path": "/lincoln-grandmothers",
+  "start": {
+   "view": {
+    "lat": 41.92395751,
+    "lon": -87.63598699
+   },
+   "heading": 339
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.67,
+   "distance": 1.65,
+   "fov": 1.04
+  }
+ },
+ {
+  "id": "chicago-lincoln-belden",
+  "name": "McCormick Row Houses · Belden",
+  "path": "/lincoln-belden",
+  "start": {
+   "view": {
+    "lat": 41.92368707,
+    "lon": -87.65059181
+   },
+   "heading": 297
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.31,
+   "lift": 1.68,
+   "distance": 1.66,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-lincoln-armitage",
+  "name": "Armitage Avenue · Fremont",
+  "path": "/lincoln-armitage",
+  "start": {
+   "view": {
+    "lat": 41.91822443,
+    "lon": -87.65125434
+   },
+   "heading": 218
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.18,
+   "lift": 1.67,
+   "distance": 1.65,
+   "fov": 1.02
+  }
+ },
+ {
+  "id": "chicago-lake-carmel",
+  "name": "Our Lady of Mount Carmel",
+  "path": "/lake-carmel",
+  "start": {
+   "view": {
+    "lat": 41.94009138,
+    "lon": -87.64703422
+   },
+   "heading": 359.31245
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.105,
+   "lift": 1.59,
+   "distance": 1.49,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-lake-marquee",
+  "name": "Wrigley Field Marquee",
+  "path": "/lake-marquee",
+  "start": {
+   "view": {
+    "lat": 41.94733255,
+    "lon": -87.65649675
+   },
+   "heading": 18.3
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.35,
+   "lift": 1.75,
+   "distance": 2.26,
+   "fov": 1.2
+  }
+ },
+ {
+  "id": "chicago-lake-clark",
+  "name": "Wrigleyville on Clark",
+  "path": "/lake-clark",
+  "start": {
+   "view": {
+    "lat": 41.94666529,
+    "lon": -87.65597157
+   },
+   "heading": 252
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.18,
+   "lift": 1.68,
+   "distance": 2.08,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-lake-rooftops",
+  "name": "Sheffield Avenue Rooftops",
+  "path": "/lake-rooftops",
+  "start": {
+   "view": {
+    "lat": 41.94786496,
+    "lon": -87.65439434
+   },
+   "heading": 118
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.38,
+   "lift": 1.73,
+   "distance": 1.27,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-lake-waveland",
+  "name": "Murphy’s Bleachers",
+  "path": "/lake-waveland",
+  "start": {
+   "view": {
+    "lat": 41.94911496,
+    "lon": -87.6542547
+   },
+   "heading": 158
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.125,
+   "lift": 1.65,
+   "distance": 1.64,
+   "fov": 0.92
+  }
+ },
+ {
+  "id": "chicago-lake-legacy",
+  "name": "Legacy Walk at Sidetrack",
+  "path": "/lake-legacy",
+  "start": {
+   "view": {
+    "lat": 41.94301981,
+    "lon": -87.64945988
+   },
+   "heading": 32
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.23,
+   "lift": 1.62,
+   "distance": 1.24,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-lake-roscoe",
+  "name": "Northalsted at Roscoe",
+  "path": "/lake-roscoe",
+  "start": {
+   "view": {
+    "lat": 41.94374514,
+    "lon": -87.64928663
+   },
+   "heading": 217
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.18,
+   "lift": 1.77,
+   "distance": 1.98,
+   "fov": 1.08
+  }
+ },
+ {
+  "id": "chicago-lake-center",
+  "name": "Center on Halsted",
+  "path": "/lake-center",
+  "start": {
+   "view": {
+    "lat": 41.94888927,
+    "lon": -87.64944867
+   },
+   "heading": 284
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.246,
+   "lift": 1.73,
+   "distance": 1.75,
+   "fov": 1.08
+  }
+ },
+ {
+  "id": "chicago-lake-cornelia",
+  "name": "Northalsted at Cornelia",
+  "path": "/lake-cornelia",
+  "start": {
+   "view": {
+    "lat": 41.94540718,
+    "lon": -87.64952325
+   },
+   "heading": 36
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.26,
+   "lift": 1.69,
+   "distance": 1.41,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-lake-wilton",
+  "name": "Belmont at Wilton",
+  "path": "/lake-wilton",
+  "start": {
+   "view": {
+    "lat": 41.94000288,
+    "lon": -87.6527259
+   },
+   "heading": 217
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.22,
+   "lift": 1.87,
+   "distance": 1.85,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-lake-belmont",
+  "name": "The Belmont on Sheridan",
+  "path": "/lake-belmont",
+  "start": {
+   "view": {
+    "lat": 41.93970157,
+    "lon": -87.63943747
+   },
+   "heading": 261
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.25,
+   "lift": 1.63,
+   "distance": 2.18,
+   "fov": 1.21
+  }
+ },
+ {
+  "id": "chicago-lake-apartments",
+  "name": "Harbor House and Bel Harbour",
+  "path": "/lake-apartments",
+  "start": {
+   "view": {
+    "lat": 41.94002503,
+    "lon": -87.64054988
+   },
+   "heading": 43
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.396,
+   "lift": 1.93,
+   "distance": 1.87,
+   "fov": 1.185
+  }
+ },
+ {
+  "id": "chicago-lake-zachary",
+  "name": "Hotel Zachary on Clark",
+  "path": "/lake-zachary",
+  "start": {
+   "view": {
+    "lat": 41.94801891,
+    "lon": -87.65697145
+   },
+   "heading": 237
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.258,
+   "lift": 1.85,
+   "distance": 1.84,
+   "fov": 1.218
+  }
+ },
+ {
+  "id": "chicago-lake-unabridged",
+  "name": "Unabridged Bookstore",
+  "path": "/lake-unabridged",
+  "start": {
+   "view": {
+    "lat": 41.94148506,
+    "lon": -87.6445347
+   },
+   "heading": 72
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.225,
+   "lift": 1.64,
+   "distance": 1.33,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-lake-resale",
+  "name": "Brown Elephant on Belmont",
+  "path": "/lake-resale",
+  "start": {
+   "view": {
+    "lat": 41.93991304,
+    "lon": -87.64969145
+   },
+   "heading": 318
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.135,
+   "lift": 1.74,
+   "distance": 1.19,
+   "fov": 0.977
+  }
+ },
+ {
+  "id": "chicago-lake-music-box",
+  "name": "Music Box Theatre on Southport",
+  "path": "/lake-music-box",
+  "start": {
+   "view": {
+    "lat": 41.94964629,
+    "lon": -87.66419434
+   },
+   "heading": 52
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.248,
+   "lift": 1.71,
+   "distance": 1.28,
+   "fov": 1.048
+  }
+ },
+ {
+  "id": "chicago-lake-bradley",
+  "name": "Halsted at Bradley Place",
+  "path": "/lake-bradley",
+  "start": {
+   "view": {
+    "lat": 41.95001972,
+    "lon": -87.64967325
+   },
+   "heading": 93
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.168,
+   "lift": 1.72,
+   "distance": 1.34,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-lake-gallagher",
+  "name": "Game day at Gallagher Way",
+  "path": "/lake-gallagher",
+  "start": {
+   "view": {
+    "lat": 41.94826683,
+    "lon": -87.65713819
+   },
+   "heading": 85
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.14,
+   "lift": 1.76,
+   "distance": 1.75,
+   "fov": 1.015
+  }
+ },
+ {
+  "id": "chicago-swede-ebenezer",
+  "name": "Ebenezer Lutheran Church",
+  "path": "/swede-ebenezer",
+  "start": {
+   "view": {
+    "lat": 41.97622965,
+    "lon": -87.67185
+   },
+   "heading": 358.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.1,
+   "lift": 1.58,
+   "distance": 1.32,
+   "fov": 1.04
+  }
+ },
+ {
+  "id": "chicago-swede-paulina",
+  "name": "Paulina and Foster",
+  "path": "/swede-paulina",
+  "start": {
+   "view": {
+    "lat": 41.97606959,
+    "lon": -87.6721894
+   },
+   "heading": 46.1
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.36,
+   "lift": 1.74,
+   "distance": 1.92,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-swede-farragut",
+  "name": "Farragut Avenue two-flats",
+  "path": "/swede-farragut",
+  "start": {
+   "view": {
+    "lat": 41.97698623,
+    "lon": -87.67133229
+   },
+   "heading": 207.6
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.18,
+   "lift": 1.51,
+   "distance": 1.45,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-swede-hopleaf",
+  "name": "Clark south of Foster",
+  "path": "/swede-hopleaf",
+  "start": {
+   "view": {
+    "lat": 41.97578943,
+    "lon": -87.66845976
+   },
+   "heading": 302.1
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.127,
+   "lift": 1.59,
+   "distance": 1.45,
+   "fov": 1.13
+  }
+ },
+ {
+  "id": "chicago-swede-bakery",
+  "name": "Foster Avenue bakery",
+  "path": "/swede-bakery",
+  "start": {
+   "view": {
+    "lat": 41.97625054,
+    "lon": -87.66879084
+   },
+   "heading": 31.6
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.128,
+   "lift": 1.58,
+   "distance": 1.51,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-swede-water-tower",
+  "name": "Swedish American Museum",
+  "path": "/swede-water-tower",
+  "start": {
+   "view": {
+    "lat": 41.97656536,
+    "lon": -87.66850265
+   },
+   "heading": 59.3
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.35,
+   "lift": 1.78,
+   "distance": 1.48,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-swede-first",
+  "name": "Women & Children First",
+  "path": "/swede-first",
+  "start": {
+   "view": {
+    "lat": 41.97724199,
+    "lon": -87.66830663
+   },
+   "heading": 115.9
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.11,
+   "lift": 1.36,
+   "distance": 1.31,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-swede-antiques",
+  "name": "Andersonville Antiques",
+  "path": "/swede-antiques",
+  "start": {
+   "view": {
+    "lat": 41.9774106,
+    "lon": -87.66829566
+   },
+   "heading": 223.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.113,
+   "lift": 1.68,
+   "distance": 1.28,
+   "fov": 0.9
+  }
+ },
+ {
+  "id": "chicago-swede-berwyn",
+  "name": "Clark and Berwyn",
+  "path": "/swede-berwyn",
+  "start": {
+   "view": {
+    "lat": 41.97786586,
+    "lon": -87.66845277
+   },
+   "heading": 233.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.11,
+   "lift": 1.35,
+   "distance": 1.32,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-swede-larson",
+  "name": "Lost Larson on Clark",
+  "path": "/swede-larson",
+  "start": {
+   "view": {
+    "lat": 41.97863018,
+    "lon": -87.66841434
+   },
+   "heading": 284.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.105,
+   "lift": 1.03,
+   "distance": 1.54,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-swede-bank",
+  "name": "Swedish State Bank Building",
+  "path": "/swede-bank",
+  "start": {
+   "view": {
+    "lat": 41.98008669,
+    "lon": -87.66822663
+   },
+   "heading": 235.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.156,
+   "lift": 1.63,
+   "distance": 1.19,
+   "fov": 0.92
+  }
+ },
+ {
+  "id": "chicago-swede-understudy",
+  "name": "The Understudy",
+  "path": "/swede-understudy",
+  "start": {
+   "view": {
+    "lat": 41.98269752,
+    "lon": -87.66851639
+   },
+   "heading": 45
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.106,
+   "lift": 1.43,
+   "distance": 1.39,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-swede-lounge",
+  "name": "Chicago Magic Lounge",
+  "path": "/swede-lounge",
+  "start": {
+   "view": {
+    "lat": 41.974037,
+    "lon": -87.66824325
+   },
+   "heading": 246.3
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.14,
+   "lift": 1.49,
+   "distance": 1.37,
+   "fov": 1.04
+  }
+ },
+ {
+  "id": "chicago-swede-pie",
+  "name": "First Slice at Balmoral",
+  "path": "/swede-pie",
+  "start": {
+   "view": {
+    "lat": 41.97970184,
+    "lon": -87.66958145
+   },
+   "heading": 101.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.105,
+   "lift": 1.36,
+   "distance": 1.26,
+   "fov": 0.99
+  }
+ },
+ {
+  "id": "chicago-swede-filmmakers",
+  "name": "Chicago Filmmakers",
+  "path": "/swede-filmmakers",
+  "start": {
+   "view": {
+    "lat": 41.98557562,
+    "lon": -87.66422542
+   },
+   "heading": 42.4
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.304,
+   "lift": 1.67,
+   "distance": 1.58,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-swede-balmoral",
+  "name": "Balmoral courtyard apartments",
+  "path": "/swede-balmoral",
+  "start": {
+   "view": {
+    "lat": 41.97980636,
+    "lon": -87.66673157
+   },
+   "heading": 179.1
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.215,
+   "lift": 1.53,
+   "distance": 1.42,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-swede-bryn-mawr",
+  "name": "Bryn Mawr Avenue dining rooms",
+  "path": "/swede-bryn-mawr",
+  "start": {
+   "view": {
+    "lat": 41.9834305,
+    "lon": -87.66908867
+   },
+   "heading": 143.9
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.113,
+   "lift": 1.42,
+   "distance": 1.48,
+   "fov": 1.095
+  }
+ },
+ {
+  "id": "chicago-swede-henry",
+  "name": "Breakfast on North Clark",
+  "path": "/swede-henry",
+  "start": {
+   "view": {
+    "lat": 41.98564602,
+    "lon": -87.66916771
+   },
+   "heading": 73.8
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.139,
+   "lift": 1.51,
+   "distance": 1.37,
+   "fov": 1.172
+  }
+ },
+ {
+  "id": "chicago-hyde-chapel",
+  "name": "Rockefeller Chapel",
+  "path": "/hyde-chapel",
+  "start": {
+   "view": {
+    "lat": 41.78811343,
+    "lon": -87.59704181
+   },
+   "heading": 358.883
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.18,
+   "lift": 1.63,
+   "distance": 1.32,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-hyde-carillon",
+  "name": "Rockefeller Carillon",
+  "path": "/hyde-carillon",
+  "start": {
+   "view": {
+    "lat": 41.78789809,
+    "lon": -87.59650337
+   },
+   "heading": 331
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.37,
+   "lift": 1.78,
+   "distance": 2.54,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-hyde-robie",
+  "name": "Frederick C. Robie House",
+  "path": "/hyde-robie",
+  "start": {
+   "view": {
+    "lat": 41.78966484,
+    "lon": -87.59621253
+   },
+   "heading": 58
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.165,
+   "lift": 1.6,
+   "distance": 1.81,
+   "fov": 1.05
+  }
+ },
+ {
+  "id": "chicago-hyde-isac",
+  "name": "Ancient Cultures Museum",
+  "path": "/hyde-isac",
+  "start": {
+   "view": {
+    "lat": 41.78967303,
+    "lon": -87.59770373
+   },
+   "heading": 179
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.296,
+   "lift": 1.71,
+   "distance": 1.99,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-hyde-harper",
+  "name": "Harper Memorial Library",
+  "path": "/hyde-harper",
+  "start": {
+   "view": {
+    "lat": 41.78743707,
+    "lon": -87.59960867
+   },
+   "heading": 0.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.286,
+   "lift": 1.81,
+   "distance": 2.32,
+   "fov": 1.07
+  }
+ },
+ {
+  "id": "chicago-hyde-main-quad",
+  "name": "Main Quadrangle",
+  "path": "/hyde-main-quad",
+  "start": {
+   "view": {
+    "lat": 41.78967618,
+    "lon": -87.59966253
+   },
+   "heading": 359
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.12,
+   "lift": 1.74,
+   "distance": 2.76,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-hyde-cobb",
+  "name": "Cobb Gate",
+  "path": "/hyde-cobb",
+  "start": {
+   "view": {
+    "lat": 41.79098893,
+    "lon": -87.59966313
+   },
+   "heading": 358.94
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.156,
+   "lift": 1.67,
+   "distance": 2.29,
+   "fov": 1.06
+  }
+ },
+ {
+  "id": "chicago-hyde-mitchell",
+  "name": "Mitchell Tower",
+  "path": "/hyde-mitchell",
+  "start": {
+   "view": {
+    "lat": 41.79152116,
+    "lon": -87.59828542
+   },
+   "heading": 201
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.433,
+   "lift": 1.76,
+   "distance": 2.51,
+   "fov": 1.24
+  }
+ },
+ {
+  "id": "chicago-hyde-mansueto",
+  "name": "Mansueto Library",
+  "path": "/hyde-mansueto",
+  "start": {
+   "view": {
+    "lat": 41.79152305,
+    "lon": -87.60110229
+   },
+   "heading": 20
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.13,
+   "lift": 1.63,
+   "distance": 1.83,
+   "fov": 1.02
+  }
+ },
+ {
+  "id": "chicago-hyde-records",
+  "name": "Records on 53rd Street",
+  "path": "/hyde-records",
+  "start": {
+   "view": {
+    "lat": 41.7994386,
+    "lon": -87.5921288
+   },
+   "heading": 143
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.127,
+   "lift": 1.63,
+   "distance": 1.59,
+   "fov": 1.1
+  }
+ },
+ {
+  "id": "chicago-hyde-theater",
+  "name": "Harper Theater",
+  "path": "/hyde-theater",
+  "start": {
+   "view": {
+    "lat": 41.7998014,
+    "lon": -87.58902217
+   },
+   "heading": 298
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.182,
+   "lift": 1.71,
+   "distance": 1.3,
+   "fov": 1.02
+  }
+ },
+ {
+  "id": "chicago-hyde-griffin",
+  "name": "Griffin Museum North Portico",
+  "path": "/hyde-griffin",
+  "start": {
+   "view": {
+    "lat": 41.79144986,
+    "lon": -87.58302229
+   },
+   "heading": 171
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.33,
+   "lift": 1.69,
+   "distance": 2.08,
+   "fov": 1.19
+  }
+ },
+ {
+  "id": "chicago-hyde-ida-noyes",
+  "name": "Ida Noyes Hall",
+  "path": "/hyde-ida-noyes",
+  "start": {
+   "view": {
+    "lat": 41.78823812,
+    "lon": -87.59617494
+   },
+   "heading": 89.3
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.245,
+   "lift": 1.71,
+   "distance": 2.17,
+   "fov": 1.19
+  }
+ },
+ {
+  "id": "chicago-hyde-medici",
+  "name": "Medici on 57th",
+  "path": "/hyde-medici",
+  "start": {
+   "view": {
+    "lat": 41.7915469,
+    "lon": -87.59381145
+   },
+   "heading": 158
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.136,
+   "lift": 1.64,
+   "distance": 1.48,
+   "fov": 0.93
+  }
+ },
+ {
+  "id": "chicago-hyde-dusable",
+  "name": "DuSable Black History Museum",
+  "path": "/hyde-dusable",
+  "start": {
+   "view": {
+    "lat": 41.79245841,
+    "lon": -87.60729096
+   },
+   "heading": 181
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.114,
+   "lift": 1.69,
+   "distance": 2.38,
+   "fov": 0.97
+  }
+ },
+ {
+  "id": "chicago-hyde-heller",
+  "name": "Heller House on Woodlawn",
+  "path": "/hyde-heller",
+  "start": {
+   "view": {
+    "lat": 41.80131284,
+    "lon": -87.59679892
+   },
+   "heading": 305.2
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.26,
+   "lift": 1.67,
+   "distance": 2.01,
+   "fov": 1.09
+  }
+ },
+ {
+  "id": "chicago-hyde-cornell",
+  "name": "55th and Cornell",
+  "path": "/hyde-cornell",
+  "start": {
+   "view": {
+    "lat": 41.79529627,
+    "lon": -87.58493096
+   },
+   "heading": 192.9
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.107,
+   "lift": 1.62,
+   "distance": 1.31,
+   "fov": 1.03
+  }
+ },
+ {
+  "id": "chicago-hyde-powell",
+  "name": "Powell’s Books Chicago",
+  "path": "/hyde-powell",
+  "start": {
+   "view": {
+    "lat": 41.79158741,
+    "lon": -87.58910675
+   },
+   "heading": 136.7
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.114,
+   "lift": 1.66,
+   "distance": 1.85,
+   "fov": 0.97
+  }
+ },
+ {
+  "id": "chicago-bridges-wells",
+  "name": "Wells Street Bridge",
+  "path": "/bridges-wells",
+  "start": {
+   "view": {
+    "lat": 41.8877635,
+    "lon": -87.63389494
+   },
+   "heading": 189
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.15,
+   "lift": 0.93,
+   "distance": 1.96,
+   "fov": 1.21
+  }
+ },
+ {
+  "id": "chicago-bridges-dusable",
+  "name": "DuSable Bridge flags",
+  "path": "/bridges-dusable",
+  "start": {
+   "view": {
+    "lat": 41.88896444,
+    "lon": -87.62420169
+   },
+   "heading": 185
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.17,
+   "lift": 1.09,
+   "distance": 2.65,
+   "fov": 1.15
+  }
+ },
+ {
+  "id": "chicago-rail-quincy",
+  "name": "Quincy at Wells",
+  "path": "/rail-quincy",
+  "start": {
+   "view": {
+    "lat": 41.87876179,
+    "lon": -87.63399349
+   },
+   "heading": 112
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.438,
+   "lift": 1.65,
+   "distance": 1.45,
+   "fov": 1.257
+  }
+ },
+ {
+  "id": "chicago-rail-damen",
+  "name": "Damen Blue Line",
+  "path": "/rail-damen",
+  "start": {
+   "view": {
+    "lat": 41.90980131,
+    "lon": -87.67755855
+   },
+   "heading": 312
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.164,
+   "lift": 1.64,
+   "distance": 1.36,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-rail-lake",
+  "name": "Lake Street at Peoria",
+  "path": "/rail-lake",
+  "start": {
+   "view": {
+    "lat": 41.88553871,
+    "lon": -87.64991843
+   },
+   "heading": 295
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.361,
+   "lift": 2.12,
+   "distance": 1.35,
+   "fov": 0.975
+  }
+ },
+ {
+  "id": "chicago-shore-belmont",
+  "name": "Belmont Harbor",
+  "path": "/shore-belmont",
+  "start": {
+   "view": {
+    "lat": 41.94394689,
+    "lon": -87.63643542
+   },
+   "heading": 234
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.066,
+   "lift": 1.72,
+   "distance": 2.18,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-shore-north-avenue",
+  "name": "North Avenue Beach",
+  "path": "/shore-north-avenue",
+  "start": {
+   "view": {
+    "lat": 41.91372371,
+    "lon": -87.62342759
+   },
+   "heading": 246
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.066,
+   "lift": 1.71,
+   "distance": 2.18,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-shore-point",
+  "name": "Promontory Point",
+  "path": "/shore-point",
+  "start": {
+   "view": {
+    "lat": 41.79668725,
+    "lon": -87.57542313
+   },
+   "heading": 253
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.068,
+   "lift": 1.77,
+   "distance": 2.14,
+   "fov": 1.12
+  }
+ },
+ {
+  "id": "chicago-campus-field",
+  "name": "Field Museum steps",
+  "path": "/campus-field",
+  "start": {
+   "view": {
+    "lat": 41.86726053,
+    "lon": -87.61706024
+   },
+   "heading": 179.1
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.22,
+   "lift": 1.87,
+   "distance": 1.84,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-campus-adler",
+  "name": "Adler Planetarium",
+  "path": "/campus-adler",
+  "start": {
+   "view": {
+    "lat": 41.86637829,
+    "lon": -87.60765904
+   },
+   "heading": 91
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.18,
+   "lift": 1.87,
+   "distance": 1.84,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-pier-wheel",
+  "name": "Centennial Wheel",
+  "path": "/pier-wheel",
+  "start": {
+   "view": {
+    "lat": 41.89142393,
+    "lon": -87.60809458
+   },
+   "heading": 60
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.355,
+   "lift": 1.87,
+   "distance": 1.84,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-river-cafes",
+  "name": "Marina Plaza",
+  "path": "/river-cafes",
+  "start": {
+   "view": {
+    "lat": 41.88713945,
+    "lon": -87.62920916
+   },
+   "heading": 111
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.074,
+   "lift": 1.87,
+   "distance": 1.84,
+   "fov": 1.14
+  }
+ },
+ {
+  "id": "chicago-crown-pool",
+  "name": "Crown Fountain pool",
+  "path": "/crown-pool",
+  "start": {
+   "view": {
+    "lat": 41.88117933,
+    "lon": -87.62390361
+   },
+   "heading": 23
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.224,
+   "lift": 1.76,
+   "distance": 1.58,
+   "fov": 1.22
+  }
+ },
+ {
+  "id": "chicago-campus-shedd",
+  "name": "Shedd Aquarium",
+  "path": "/campus-shedd",
+  "start": {
+   "view": {
+    "lat": 41.86760803,
+    "lon": -87.615
+   },
+   "heading": 90.5
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.242,
+   "lift": 1.78,
+   "distance": 1.53,
+   "fov": 1.16
+  }
+ },
+ {
+  "id": "chicago-wentworth",
+  "name": "Pui Tak Center",
+  "path": "/wentworth",
+  "start": {
+   "view": {
+    "lat": 41.85220022,
+    "lon": -87.63192771
+   },
+   "heading": 317
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.377,
+   "lift": 1.74,
+   "distance": 1.56,
+   "fov": 1.22
+  }
+ },
+ {
+  "id": "chicago-pier-gardens",
+  "name": "The glass vault at Navy Pier",
+  "path": "/pier-gardens",
+  "start": {
+   "view": {
+    "lat": 41.89170292,
+    "lon": -87.60784723
+   },
+   "heading": 264
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.227,
+   "lift": 1.72,
+   "distance": 1.33,
+   "fov": 1.17
+  }
+ },
+ {
+  "id": "chicago-wentworth-bakery",
+  "name": "Chiu Quon Bakery",
+  "path": "/wentworth-bakery",
+  "start": {
+   "view": {
+    "lat": 41.85148902,
+    "lon": -87.63207229
+   },
+   "heading": 127
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.142,
+   "lift": 1.74,
+   "distance": 1.56,
+   "fov": 1.13
+  }
+ },
+ {
+  "id": "chicago-river-terrace",
+  "name": "Terraces by State Street",
+  "path": "/river-terrace",
+  "start": {
+   "view": {
+    "lat": 41.88713,
+    "lon": -87.62854217
+   },
+   "heading": 247
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.086,
+   "lift": 1.74,
+   "distance": 1.56,
+   "fov": 1.17
+  }
+ },
+ {
+  "id": "chicago-wacker-quay",
+  "name": "East Wacker promenade",
+  "path": "/wacker-quay",
+  "start": {
+   "view": {
+    "lat": 41.88845337,
+    "lon": -87.62271084
+   },
+   "heading": 284
+  },
+  "icon": "landmark",
+  "camera": {
+   "pitch": -0.106,
+   "lift": 1.74,
+   "distance": 1.56,
+   "fov": 1.175
+  }
+ }
+]

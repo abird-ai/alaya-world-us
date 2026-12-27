@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "hardscape": [
+    [-40000,4435,40000,40000], [285,300,40000,940],
+    [70,-1530,810,260], [-40000,-2260,-1030,-1360]
+  ],
+  "forest": {
+    "schema": 1, "seed": 641, "step": 13, "jitter": 5,
+    "range": 342, "detail": 72, "minBoundsArea": 600,
+    "zones": [{
+      "boxes": [{"west":-2850,"east":1100,"north":-4900,"south":5200}],
+      "height": 13.3, "variation": 3.7, "forms": [0,2,0,0,2], "threshold": -0.68
+    }],
+    "clearings": []
+  }
+}

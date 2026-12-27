@@ -1,0 +1,16 @@
+{
+  "schema":1, "id":"new-london", "key":"new-london", "region":"earth/us",
+  "canonical":"/us/new-london", "timeZone":"America/New_York",
+  "scene":"streets", "traffic":"right", "speed":"mph", "walkFrame":"new-london/walk-v1",
+  "center":{"lat":41.3541,"lon":-72.095},
+  "bounds":{"south":41.298,"north":41.399,"west":-72.15,"east":-72.052},
+  "chart":{"x":-610,"z":430,"width":6100,"height":10400},
+  "walks":[], "labelScale":1.05,
+  "roadLabels":[["State","State Street"],["Bank","Bank Street"],["Water","Water Street"],
+    ["Broad","Broad Street"],["Pequot","Pequot Avenue"],["Montauk","Montauk Avenue"],
+    ["Williams","Williams Street"],["Huntington","Huntington Street"],["Ocean","Ocean Avenue"]],
+  "visit":{"range":4350,"panorama":"open","waters":"none","trails":"follow",
+    "climate":{"cloud":[0.41,-0.13],"mist":[0.18,-0.04],"warm":0.43,"evergreen":0.23}},
+  "layout":"layout.json", "art":{"horizon":"horizon.json"},
+  "areas":{"estuary":["layout.elevation","layout.trails","art.horizon"]}
+}

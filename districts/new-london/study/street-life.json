@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "camera": "framed",
+  "walkers": "harbour",
+  "trim": true,
+  "traffic": ["saloon","wagon","saloon","saloon","wagon","saloon","wagon","wagon","saloon","saloon"]
+}

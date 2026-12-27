@@ -22,3 +22,33 @@ a fictional kite display on ordinary streets. Local study only.
 
 [Windward Strand](windward-strand/README.md) uses the same survey with
 a sand line and three offshore sailboats. No crossing kit.
+
+## Local walking editions
+
+- [New London, Connecticut](new-london/README.md) has its own preparation.
+- [Chicago](chicago/study/) · [input sources](chicago/SOURCES.md).
+- [New York](new-york/study/) · [input sources](new-york/SOURCES.md).
+  Put both USGS DEM tiles beside the outer rows.
+
+For the expanded maps with outer rows, run from this root in an isolated
+offline environment with the verified inputs, separate scratch directory
+and `d=districts/<district>/study`:
+
+```sh
+python3 -B "$d/extract.py" . "$pbf" "$work/outer.jsonl.gz"
+python3 -B "$d/prepare.py" . "$work" "$work/edition" "$d/places.json"
+```
+
+Use World dev.108 `--workspace "$work/edition/source" assemble` with
+`"$work/edition/inputs"` and a fresh destination. The local guide and
+`gatherings.json` select viewpoints and fictional groups in district
+metres. `street-life.json` selects vehicle mix, lighting and link framing.
+Keep mapped data under its original licence. These editions
+still need matching client drawings. No public selection or Live grant.
+
+[Chicago](chicago/study/railway.json) owns elevated and surface lines,
+grade transitions, platforms, trains, stair and lift fits and mezzanines.
+[New London](new-london/study/railway.json) owns the coastal railway
+and the parallel bridge surveys. These are
+static interpretations, not timetables or grants of access. Retain the
+district source notices and ODbL attribution with all map-derived rows.

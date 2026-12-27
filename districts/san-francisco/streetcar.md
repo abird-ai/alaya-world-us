@@ -1,6 +1,6 @@
 # F Market & Wharves · San Francisco
 
-[Streetcar 1](streetcar.json) is a local study of the surface electric
+[Streetcar 2](streetcar.json) is a local study of the surface electric
 streetcar. No cable cars, subway tracks, depots or live service data.
 
 - **Geography:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
@@ -28,3 +28,20 @@ streetcar. No cable cars, subway tracks, depots or live service data.
   approximately 16.29 km around the circuit. `kph` is an illustrative
   straight-line speed ceiling for the following leg, not a posted limit.
   No timetable, accessibility or navigation claim.
+
+## Editing the service
+
+World dev.107 and a matching client. Keep the walking frame, mapped
+relations, licence and stop order intact. Edit `service` with the track.
+
+- `termini`: pairs of stop ID and destination, in travel order. The
+  first is the circuit origin; at the second the rollsign changes back.
+  `shared` identifies the two Ferry Building stops with existing shelters.
+- `median`: directed pairs of stop IDs along the Embarcadero. The
+  worker keeps boarding approaches in concrete. `closeView` brings the
+  camera inward along the tight Beach Street frontage. Use ordered,
+  non-overlapping spans within each list; no wrap past the origin.
+- `name` starts with the line letter. `via`, `operator`, `car` and the two
+  `cards` supply the coach signs and lettering. The consumer draws the
+  PCC model, fits overhead wires and controls boarding, speed and braking.
+  This is not a general streetcar provider for other walking frames.
