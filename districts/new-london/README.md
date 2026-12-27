@@ -15,12 +15,13 @@
   owns track and bridge surveys, grades, crossings, platforms and fencing.
   Train: [visibility X, Z, nose station, married pairs]; `null` leaves the
   siding empty. [Street life](study/street-life.json) sets vehicle mix,
-  ordinary walkers and camera links. Landmark and station construction
-  still require a matching client.
+  ordinary walkers and camera links. The [depot](study/depot.json)
+  owns the surveyed station and plaza. Keep the curved platform on
+  the railway grade. Other landmarks still need client support.
 
 Run in an isolated, unprivileged environment from this regional root.
 Use a read-only copy of [World](https://github.com/abird-ai/alaya-world)
-dev.108 (`WORLD`), Python 3.13, pyosmium 4.3.1, Shapely 2.1.2 and Bun
+dev.119 (`WORLD`), Python 3.13, pyosmium 4.3.1, Shapely 2.1.2 and Bun
 1.4.5. Use verified local inputs and a fresh `work` directory. No
 application source or other region required. Also install NumPy in the preparation environment.
 

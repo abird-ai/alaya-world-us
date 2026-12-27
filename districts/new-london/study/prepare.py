@@ -145,6 +145,7 @@ def prepare(us, maps, dest, places=None, reuse=False):
     spec['visit']['arrivalCaption'] = arrival
     spec['art']['streetLife'] = json.loads(Path(__file__).with_name('street-life.json').read_text())
     spec['art']['gatherings'] = json.loads((HERE/'gatherings.json').read_text())
+    spec['art']['depot'] = json.loads((HERE/'depot.json').read_text())
     shutil.copyfile(Path(__file__).with_name('railway.json'), source/'railway.json')
     spec['art']['railway'] = 'railway.json'
     grounds = json.loads((HERE/'grounds.json').read_text())

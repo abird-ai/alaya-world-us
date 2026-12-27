@@ -124,6 +124,8 @@ def prepare(region, maps, dest, places=None, reuse=False):
         city['areas']['river-and-parks'].remove('art.details.'+key)
     write(source/'details.json', details)
     write(source/'layout.json', layout)
+    shutil.copyfile(Path(__file__).with_name('exposition.json'), source/'exposition.json')
+    city['art']['exposition'] = 'exposition.json'
     city['art']['streetLife'] = json.loads(Path(__file__).with_name('street-life.json').read_text())
     city['art']['gatherings'] = json.loads(Path(__file__).with_name('gatherings.json').read_text())
     shutil.copyfile(Path(__file__).with_name('railway.json'), source/'railway.json')

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "frame": "sf-streets-v1",
+  "walk": "cypress/walk-v1",
+  "seating": {"hall":[[-5,6,3],[6,6]]}
+}

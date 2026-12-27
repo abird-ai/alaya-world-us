@@ -20,6 +20,12 @@ contacts matched at eleven sampled windows. A train and an empty siding
 ran on the same client. No new shared selection. Landmark construction
 remains open.
 
+World dev.119: [three fitted drawings](../../../districts/README.md#local-walking-editions)
+matched the previous views on retained geography. Cypress Gallery uses
+explicit seating. Removing one copper fan and its pier allowed another
+11.55 m of walking. One installed Solo client, including offline return
+and restoration. No new geographic access or sharing.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,

@@ -39,7 +39,12 @@ python3 -B "$d/extract.py" . "$pbf" "$work/outer.jsonl.gz"
 python3 -B "$d/prepare.py" . "$work" "$work/edition" "$d/places.json"
 ```
 
-Use World dev.108 `--workspace "$work/edition/source" assemble` with
+The [station and plaza](new-london/study/depot.json),
+[High Line](new-york/study/greenway.json) and
+[Museum Campus](chicago/study/exposition.json) own their fitted drawings.
+Keep the last two as named components, not inline city data.
+
+Use World dev.119 `--workspace "$work/edition/source" assemble` with
 `"$work/edition/inputs"` and a fresh destination. The local guide and
 `gatherings.json` select viewpoints and fictional groups in district
 metres. `street-life.json` selects vehicle mix, lighting and link framing.

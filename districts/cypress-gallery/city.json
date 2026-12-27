@@ -34,5 +34,5 @@
   },
   "layout": "layout.json",
   "areas": {"hall":["layout.landing"]},
-  "art": {"details":"details.json"}
+  "art": {"details":"details.json","leisure":"leisure.json"}
 }

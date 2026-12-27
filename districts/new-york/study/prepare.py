@@ -143,6 +143,8 @@ def prepare(region, maps, dest, places=None, reuse=False):
             shutil.copyfile(path, source/path.name)
     write(source/'layout.json', layout)
     city['art']['streetLife'] = json.loads(Path(__file__).with_name('street-life.json').read_text())
+    shutil.copyfile(Path(__file__).with_name('greenway.json'), source/'greenway.json')
+    city['art']['greenway'] = 'greenway.json'
     city['art']['gatherings'] = json.loads(Path(__file__).with_name('gatherings.json').read_text())
     write(source/'city.json', city)
     write(source/'places.json', guide)

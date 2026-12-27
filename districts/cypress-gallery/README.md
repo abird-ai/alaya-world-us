@@ -8,6 +8,8 @@ Five copper fans shelter an off-centre arcade. Two return walls frame
 seats inside the gallery. A planted bank rises on each side.
 From `/cypress/front`, walk straight to the lift; visit the lookout,
 return and choose a bench. `/cypress/alcove` enters beside one seat.
+[Seating](leisure.json) assigns a guest to the first bench and keeps the
+other usable. Removing the programme’s seating leaves both solids in place.
 
 - Original layout, finishes, fan model, names and text: Ālaya contributors,
   MIT. The [model](details.json) repeats at the [front piers](layout.json).
@@ -21,7 +23,7 @@ return and choose a bench. `/cypress/alcove` enters beside one seat.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.106, its matching Solo client and
+- At the regional root, use World dev.119, its matching Solo client and
   the approved four-pack directory:
   `alaya-world --workspace . assemble cypress-gallery "$inputs" "$new"`.
   This does not register a destination or authorize publication.
