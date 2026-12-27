@@ -81,6 +81,28 @@ def write(path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(',', ':'))+'\n', encoding='utf8')
 
 
+def add_riverwalk(region, workspace, details, area):
+    sites = read(workspace/DISTRICT/'stands.json')['sites']
+    library = Path('library/riverwalk')
+    (workspace/library).mkdir(parents=True)
+    for stand, key, count in [('quay-seat', 'quay-slats', 12), ('wacker-lamp', 'wacker-finial', 10),
+                              ('river-cafe', 'cafe-ribs', 5)]:
+        # All 27 stands are on the 2.2 m promenade of this survey.
+        instances = [dict(x=s['center']['x'], y=2.2, z=s['center']['z'], angle=s['angle'], range=104)
+                     for s in sites if s['model'] == stand]
+        if len(instances) != count:
+            raise ValueError('Unexpected Chicago stands: '+stand)
+        model = library/(key+'.json')
+        if key == 'cafe-ribs':
+            # Only run our own generator, never a program from the input workspace.
+            generator = Path(__file__).resolve().parents[3]/library/'cafe_ribs.py'
+            write(workspace/model, runpy.run_path(str(generator))['cafe_ribs']())
+        else:
+            shutil.copyfile(region/model, workspace/model)
+        details[key] = dict(place='chicago-riverwalk', model=model.as_posix(), instances=instances)
+        area.append('art.details.'+key)
+
+
 def prepare(region, maps, dest, places=None, reuse=False):
     district = region/DISTRICT
     city, layout = read(district/'city.json'), read(district/'layout.json')
@@ -118,10 +140,12 @@ def prepare(region, maps, dest, places=None, reuse=False):
     # Fitted steelwork takes over the old generic bridge and elevated
     # drawings. Leave the mounts, contacts, street and pedestrian data alone.
     details = read(district/'details.json')
+    area = city['areas']['river-and-parks']
     for key, count in [('elevated', 32), ('rail-car', 9), ('bascule', 22), ('michigan-span', 4)]:
         if len(details.pop(key)['instances']) != count:
             raise ValueError('Unexpected Chicago display: '+key)
-        city['areas']['river-and-parks'].remove('art.details.'+key)
+        area.remove('art.details.'+key)
+    add_riverwalk(region, workspace, details, area)
     write(source/'details.json', details)
     write(source/'layout.json', layout)
     shutil.copyfile(Path(__file__).with_name('exposition.json'), source/'exposition.json')

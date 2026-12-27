@@ -51,6 +51,24 @@ downloads together in the consumer. No registration or arrival grant implied.
   `/wicker-park`, `/west-loop`, `/united-center`, `/pilsen`, `/chinatown`,
   `/hyde-park` and `/jackson-park`. These are not extra follow routes.
 
+## Riverwalk furniture · walking edition
+
+The [v2 study](study/prepare.py) adds close details to the existing
+[stands](stands.json) in `river-and-parks`. The v1 build above is unchanged.
+
+- Edit the [five slats and armrests](../../library/riverwalk/quay-slats.json)
+  on 12 benches, [twin lanterns](../../library/riverwalk/wacker-finial.json)
+  on 10 posts, or [parasol ribs and chairs](../../library/riverwalk/cafe_ribs.py)
+  at five tables. Original Ālaya artwork, [MIT](../../LICENSE).
+- Keep these drawings paired with the stand centers, angles, 2.2 m grade
+  and inclusive 104 m range. The base stands own all contact. The details
+  use 1,656 units; 2,803 of 4,096 display units total.
+- Follow [walking edition preparation](../README.md#local-walking-editions)
+  with World dev.120. Preparation writes three Detail 4 drawings and 27
+  mounts. Only the JSON goes to the compiler. From `/chicago/wacker-quay`,
+  look west along the lamps. Removing both finial tips per post removed
+  32 triangles at this start. The original and edit reopened offline.
+
 ## Edit and check
 
 - [City](city.json) owns 12 directly bound structures and 29 tiered

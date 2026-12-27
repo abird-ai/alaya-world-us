@@ -22,6 +22,10 @@ This does not define a general asset interchange format.
 drawing for [Tideglass House](../districts/tideglass-house/README.md).
 One wave canopy, four mounts, two regional paint schemes.
 
+[Chicago Riverwalk](../districts/chicago/README.md#riverwalk-furniture--walking-edition)
+pairs two editable drawings with a café furniture generator. MIT.
+The walking edition derives the 27 mounts from the district's stands.
+
 [Sound ferries](sound-ferries/deckhouses.py) shares a generator between
 two ships. Original Ālaya art under the repository MIT license. See
 [New London](../districts/new-london/README.md) for offline preparation.

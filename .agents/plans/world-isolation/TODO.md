@@ -34,6 +34,12 @@ Removing 18 Race Point treads changed only the harbour area. The installed
 client lost 216 triangles, reopened offline and restored the original
 with the same camera and access. No fresh map extraction or boarding.
 
+[Chicago Riverwalk](../../../districts/chicago/README.md#riverwalk-furniture--walking-edition):
+14 signed, retained and regional v2 views matched across the 104 m
+limit, including all 27 stands. The installed finial edit and rollback
+changed only the river-and-parks area. Same survey, fixtures and clearance.
+Reused the four retained packs; no new extraction or shared-room change.
+
 [Tideglass House](../../../districts/tideglass-house/README.md) compiled in
 isolation with World dev.120 and no new SDK or application provider.
 The four breakers share one library drawing. On the 4.2 m pad, the
