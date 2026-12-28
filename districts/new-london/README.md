@@ -18,6 +18,12 @@
   ordinary walkers and camera links. The [depot](study/depot.json)
   owns the surveyed station and plaza. Keep the curved platform on
   the railway grade.
+- [Benches](../../library/platform/platform-bench.json) and
+  [bins](../../library/platform/platform-bin.json) are Detail 4 drawings
+  for the station area. Railway 2 owns nine bench and six bin mounts and
+  their contacts. Edit timber slats, uprights or panels in the drawings;
+  changing the stops, grade or mounts requires a new reviewed fit.
+  Both sides follow the covered bays, not a terrain sample. No new access.
 - [Fishers Island deckhouses](../../library/sound-ferries/deckhouses.py)
   are original artistic interpretations, not vessel plans. Edit the shared
   cabins, railings and bridge or one ship’s stair and fittings. The two
@@ -27,7 +33,7 @@
 
 Run in an isolated, unprivileged environment from this regional root.
 Use a read-only copy of [World](https://github.com/abird-ai/alaya-world)
-dev.119 (`WORLD`), Python 3.13, pyosmium 4.3.1, Shapely 2.1.2 and Bun
+dev.127 (`WORLD`), Python 3.13, pyosmium 4.3.1, Shapely 2.1.2 and Bun
 1.4.5. Use verified local inputs and a fresh `work` directory. No
 application source or other region required. Also install NumPy in the preparation environment.
 
@@ -44,10 +50,11 @@ bun --no-env-file --no-install "$WORLD/src/cli.ts" --workspace "$work/edition/so
 jq -s '{schema:1,cities:.}' "$work/row.json" > "$work/world/selection.json"
 ```
 
-For guide, group or deckhouse edits run
+For guide, group, platform or deckhouse edits run
 `python3 -B "$d/prepare.py" --reuse . PREVIOUS_EDITION NEW_EDITION`
 with the same `PYTHONPATH`. Keep the regional directory layout. Reuse
 checks the four prior packs and needs no extraction dependencies. Assembly
 reads only the new workspace, including seven generated Detail 4 drawings
-in the harbour area. Do not commit the generated JSON. An empty `groups`
-array removes these gatherings, not ordinary walkers.
+in the harbour area and both copied station drawings. Do not commit
+the generated JSON. An empty `groups` array removes these gatherings,
+not ordinary walkers.

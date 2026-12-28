@@ -123,7 +123,7 @@ def write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':'))+'\n', encoding='utf-8')
 
 
-def write_deckhouses(root, district):
+def write_deckhouses(root):
     library = Path('library/sound-ferries')
     # Load only the generator beside this study, never code from a CLI input.
     spec = spec_from_file_location('sound_ferries', HERE.resolve().parents[2]/library/'deckhouses.py')
@@ -141,7 +141,7 @@ def write_deckhouses(root, district):
         model = library/(name+'.json')
         write(root/model, models[name])
         details[name] = dict(place='new-london-port-ferries', model=model.as_posix(), instances=[pose])
-    write(district/'deckhouses.json', details)
+    return details
 
 
 def prepare(us, maps, dest, places=None, reuse=False):
@@ -168,7 +168,14 @@ def prepare(us, maps, dest, places=None, reuse=False):
     spec['art']['streetLife'] = json.loads(Path(__file__).with_name('street-life.json').read_text())
     spec['art']['gatherings'] = json.loads((HERE/'gatherings.json').read_text())
     spec['art']['depot'] = json.loads((HERE/'depot.json').read_text())
-    write_deckhouses(dest/'source', source)
+    details = write_deckhouses(dest/'source')
+    library = Path('library/platform')
+    (dest/'source'/library).mkdir()
+    for name in ('platform-bench', 'platform-bin'):
+        model = library/(name+'.json')
+        shutil.copyfile(HERE.resolve().parents[2]/model, dest/'source'/model)
+        details[name] = dict(place='new-london-port-union', model=model.as_posix())
+    write(source/'details.json', details)
     shutil.copyfile(Path(__file__).with_name('railway.json'), source/'railway.json')
     spec['art']['railway'] = 'railway.json'
     grounds = json.loads((HERE/'grounds.json').read_text())

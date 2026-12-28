@@ -26,6 +26,12 @@ explicit seating. Removing one copper fan and its pier allowed another
 11.55 m of walking. One installed Solo client, including offline return
 and restoration. No new geographic access or sharing.
 
+[Union Station](../../../districts/new-london/README.md): World dev.127
+assembled both platform drawings on all four retained packs. Nine benches,
+six bins, ten matching views. Removing the top back slat changed only
+the station area. Installed Solo edit and rollback reopened offline with
+the same grade, camera and contacts. No new map extraction or access.
+
 [Fishers Island deckhouses](../../../library/sound-ferries/deckhouses.py):
 isolated reuse matched all four New London packs. Seven drawings shared
 by two views of each vessel. All 17 harbour and cutoff views matched the

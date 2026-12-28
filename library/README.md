@@ -30,6 +30,11 @@ The walking edition derives the 27 mounts from the district's stands.
 uprights and its rivets nine times. Original MIT-licensed Detail 4 art.
 See [New York](../districts/new-york/README.md#high-line--walking-edition).
 
+[Platform benches](platform/platform-bench.json) and [bins](platform/platform-bin.json)
+are original Ālaya Detail 4 art under the repository MIT license.
+[New London](../districts/new-london/study/railway.json) supplies the
+bay layout and contact dimensions separately.
+
 [Sound ferries](sound-ferries/deckhouses.py) shares a generator between
 two ships. Original Ālaya art under the repository MIT license. See
 [New London](../districts/new-london/README.md) for offline preparation.
