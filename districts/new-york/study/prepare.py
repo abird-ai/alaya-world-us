@@ -145,6 +145,16 @@ def prepare(region, maps, dest, places=None, reuse=False):
     city['art']['streetLife'] = json.loads(Path(__file__).with_name('street-life.json').read_text())
     shutil.copyfile(Path(__file__).with_name('greenway.json'), source/'greenway.json')
     city['art']['greenway'] = 'greenway.json'
+    # Last span at Gansevoort. Keep the short guide edition independent.
+    if any(place['id'] == 'nyc-chelsea-high-line' for place in guide):
+        model = Path('library/greenway/terminal-upright.json')
+        (workspace/model.parent).mkdir(parents=True)
+        shutil.copyfile(region/model, workspace/model)
+        details = read(source/'details.json')
+        mount = dict(x=-3230.792241061, y=11.76, z=5610.521046044, angle=.087612471, range=109)
+        details['terminal-upright'] = dict(place='nyc-chelsea-high-line', model=model.as_posix(), instances=[mount])
+        write(source/'details.json', details)
+        city['areas']['manhattan'].append('art.details.terminal-upright')
     city['art']['gatherings'] = json.loads(Path(__file__).with_name('gatherings.json').read_text())
     write(source/'city.json', city)
     write(source/'places.json', guide)

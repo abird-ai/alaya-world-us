@@ -48,6 +48,12 @@ lift trips and free bench visits passed on desktop GPU Solo.
 Same executable files before and after removing one pier and drawing.
 No new survey, shared-room or publication approval.
 
+[High Line screen](../../../districts/new-york/README.md#high-line--walking-edition):
+isolated World dev.125 assembly, four retained NYC packs. Six views
+matched through the 109 m cutoff. Removing a rivet per upright changed
+only Manhattan. Same installed Solo client, access and camera after
+edit, offline restart and rollback. No new survey or public selection.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,

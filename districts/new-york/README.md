@@ -63,6 +63,18 @@ to the **source** file ceiling (64 KiB); the Structure budget is full (32).
   Local GPU Solo views: Times Square, Bethesda, Bow, Gapstow and the reservoir.
   Not mobile, complete route, publication or real-world access validation.
 
+## High Line · walking edition
+
+The [expanded guide](../README.md#local-walking-editions) includes
+`/nyc/chelsea-high-line`. [Preparation](study/prepare.py) mounts the
+[screen](../../library/greenway/terminal-upright.json) at the last
+[span](study/greenway.json), 11.76 m above datum. Edit the two upright
+sections and seven rivets as one row member. Keep the fitted bounds,
+171-face budget and 1.13 m pitch. The matching NYC walk-v2 worker
+draws this inside 109 m of the span, **not** the terminal point.
+The end plate, glass and camera envelope stay with the viaduct.
+No upper walking level or new access. No change to the compact edition.
+
 ## Limits
 
 - Covers the principal island, not the borough's separate islands, other

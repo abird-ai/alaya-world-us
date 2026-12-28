@@ -26,6 +26,10 @@ One wave canopy, four mounts, two regional paint schemes.
 pairs two editable drawings with a café furniture generator. MIT.
 The walking edition derives the 27 mounts from the district's stands.
 
+[High Line screen](greenway/terminal-upright.json) repeats one pair of
+uprights and its rivets nine times. Original MIT-licensed Detail 4 art.
+See [New York](../districts/new-york/README.md#high-line--walking-edition).
+
 [Sound ferries](sound-ferries/deckhouses.py) shares a generator between
 two ships. Original Ālaya art under the repository MIT license. See
 [New London](../districts/new-london/README.md) for offline preparation.
