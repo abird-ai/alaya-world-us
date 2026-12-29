@@ -60,6 +60,12 @@ matched through the 109 m cutoff. Removing a rivet per upright changed
 only Manhattan. Same installed Solo client, access and camera after
 edit, offline restart and rollback. No new survey or public selection.
 
+[Upper Bay](../../../districts/new-york/README.md#upper-bay--private-solo-walking-edition):
+isolated World dev.156 preparation and assembly from four retained packs.
+33 places without the ferry; 256 with regional service. Changing the
+duration or suspending service changed only the city root. No new
+extraction, access or public selection.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,

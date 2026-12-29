@@ -130,6 +130,9 @@ def prepare(region, maps, dest, places=None, reuse=False):
         if not isinstance(additional, list):
             raise ValueError('Expected an array of additional places')
         guide.extend(additional)
+    terminals = {'nyc-whitehall', 'nyc-st-george'}.intersection(place['id'] for place in guide)
+    if len(terminals) == 1:
+        raise ValueError('Upper Bay requires both nyc-whitehall and nyc-st-george or neither')
     dest.mkdir()
     inputs, workspace = dest/'inputs', dest/'source'
     inputs.mkdir()
@@ -145,6 +148,9 @@ def prepare(region, maps, dest, places=None, reuse=False):
     city['art']['streetLife'] = json.loads(Path(__file__).with_name('street-life.json').read_text())
     shutil.copyfile(Path(__file__).with_name('greenway.json'), source/'greenway.json')
     city['art']['greenway'] = 'greenway.json'
+    if terminals:
+        shutil.copyfile(Path(__file__).with_name('upper-bay.json'), source/'upper-bay.json')
+        city['art']['upperBay'] = 'upper-bay.json'
     # Last span at Gansevoort. Keep the short guide edition independent.
     if any(place['id'] == 'nyc-chelsea-high-line' for place in guide):
         model = Path('library/greenway/terminal-upright.json')

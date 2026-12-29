@@ -75,6 +75,26 @@ draws this inside 109 m of the span, **not** the terminal point.
 The end plate, glass and camera envelope stay with the viaduct.
 No upper walking level or new access. No change to the compact edition.
 
+## Upper Bay · private Solo walking edition
+
+Use World dev.156 and the matching private Solo client for `nyc/walk-v2`.
+[Preparation](study/prepare.py) stages [upper-bay.json](study/upper-bay.json)
+as `art.upperBay` when the guide includes both `nyc-whitehall` and
+`nyc-st-george`. Keep both view starts within 17 m of their boarding
+points. With neither, the short guide has no crossing. One alone is
+invalid. To disable the ferry, set `"service": false`. Keep the component:
+omitting `art.upperBay` selects legacy behavior.
+
+- `seconds`: integer crossing duration, 60–120 seconds each way.
+- Each view uses four fractions of elapsed crossing time: ease-in start,
+  full start, full end, ease-out end. Each value after the first must be
+  at least 0.04 greater than the previous one. Inclusive bounds:
+  `libertyOutbound` 0.12–0.5, `libertyReturn` 0.4–0.8, `downtownReturn` 0.3–1.
+
+The trusted client controls the vessel, course, view targets, contacts and
+access. Only timing and service availability are editable. Restore the
+client and edition together on rollback. No publication.
+
 ## Limits
 
 - Covers the principal island, not the borough's separate islands, other

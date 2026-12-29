@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "frame": "nyc/walk-v2",
+  "service": {
+    "seconds": 78,
+    "libertyOutbound": [0.193, 0.293, 0.34, 0.44],
+    "libertyReturn": [0.469, 0.569, 0.616, 0.716],
+    "downtownReturn": [0.38, 0.68, 0.87, 0.98]
+  }
+}
