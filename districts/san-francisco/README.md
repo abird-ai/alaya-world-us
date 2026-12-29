@@ -300,6 +300,21 @@ from city → art. Seasonal haze and the local playlist live under city → visi
   photos inform the original geometry and finishes. No photos or plans
   embedded; details are interpretive, not a measured as-built survey.
 
+### Façade flags · local study only
+
+With World dev.162 and a supporting private Solo client, opt in **only in
+an isolated working copy**: add `"flags":"study/flags.json"` to
+`art/ferry-building.json` (Market Hall 1). Staging and Live stay unchanged.
+
+- [Flag slots](study/flags.json) follow local X in metres:
+  `[-17.45,-36,-64,-95,17.45,36,64,95]`. Each side repeats the original
+  solids from the centre out: cream, blue, gold, cream. A `null` slot
+  removes only the cloth, keeping the pole. The tower flag is separate.
+- Keep the two folds and their exact seams at local (ΔX, ΔZ) offsets
+  `(0, 0)`, `(1.27, 0.36)`, `(2.52, -0.19)` m from each pole. Use up to
+  16 named motifs, each with 1–12 bands and at most 24 expanded patches.
+  The last number in each band is the RGB paint as a decimal integer.
+
 ## Shore and harbor
 
 - [Elevation 1](elevation.json): the survey finish excludes trees

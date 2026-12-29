@@ -1,0 +1,8 @@
+{
+  "motifs": {
+    "cream": {"folds": 2, "bands": [[0, 2, 0, 0, 1, 1, 0, 15657178]]},
+    "blue": {"folds": 2, "bands": [[0, 2, 0, 0, 1, 1, 0, 3427957]]},
+    "gold": {"folds": 2, "bands": [[0, 2, 0, 0, 1, 1, 0, 14068325]]}
+  },
+  "slots": ["cream", "blue", "gold", "cream", "cream", "blue", "gold", "cream"]
+}

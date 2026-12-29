@@ -66,6 +66,12 @@ isolated World dev.156 preparation and assembly from four retained packs.
 duration or suspending service changed only the city root. No new
 extraction, access or public selection.
 
+[Ferry Building façade flags](../../../districts/san-francisco/README.md#façade-flags--local-study-only):
+World dev.162 in isolated copies. The selected city still compiled byte
+for byte. The two-fold solids matched the old mesh; a split flag and a
+bare pole changed only downtown. All three cross-passages stayed open.
+Installed private Solo edit, offline restart and rollback passed.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Scope the remaining coupling.** Trace grade overrides,
