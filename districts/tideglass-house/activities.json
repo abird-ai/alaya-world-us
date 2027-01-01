@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "frame": "sf-streets-v1",
+  "walk": "tideglass/walk-v1",
+  "nets": [{
+    "id": "tideglass-paperback",
+    "name": "Paperback Doubles",
+    "x": -934.25, "z": -3868.9, "angle": 1.5707963267948966,
+    "height": 2.24, "span": 9.2,
+    "program": {
+      "kind": "doubles",
+      "seed": 123881,
+      "players": [
+        {"id":"paperback-lark","name":"Lark","look":1,"skill":0.53,"stamina":0.91,"partner":"paperback-pip"},
+        {"id":"paperback-flint","name":"Flint","look":4,"skill":0.81,"stamina":0.52,"partner":"paperback-cove"},
+        {"id":"paperback-ash","name":"Ash","look":0,"skill":0.64,"stamina":0.77,"partner":"paperback-flint"},
+        {"id":"paperback-pip","name":"Pip","look":5,"skill":0.84,"stamina":0.49,"partner":"paperback-lark"},
+        {"id":"paperback-cove","name":"Cove","look":3,"skill":0.57,"stamina":0.92,"partner":"paperback-flint"},
+        {"id":"paperback-wren","name":"Wren","look":2,"skill":0.68,"stamina":0.73,"partner":"paperback-lark"}
+      ]
+    }
+  }],
+  "people": [
+    {"id":"last-page-rue","name":"Rue","look":2,"pace":1.18,"partner":"last-page-pearl"},
+    {"id":"last-page-orris","name":"Orris","look":5,"pace":1.02,"partner":"last-page-rue"},
+    {"id":"last-page-pearl","name":"Pearl","look":0,"pace":1.32,"partner":"last-page-orris"},
+    {"id":"fold-finch","name":"Finch","look":1,"pace":1.24,"partner":"fold-moss"},
+    {"id":"fold-moss","name":"Moss","look":3,"pace":1.27,"partner":"fold-finch"}
+  ],
+  "routines": [
+    {
+      "id":"tideglass-last-page", "name":"The Last Page Club",
+      "description":"Rue, Orris and Pearl have a rule for good endings. Leave the reading room and give the last page a little air.",
+      "x":-954, "z":-3882, "angle":-1.535,
+      "cast":["last-page-rue","last-page-orris","last-page-pearl"],
+      "days":[6,0], "hours":[14,18],
+      "spots":[
+        {"id":"margin","u":-1,"v":-3,"capacity":3},
+        {"id":"bookmark","u":0,"v":0,"capacity":3},
+        {"id":"court-view","u":0,"v":6.5,"capacity":1},
+        {"id":"next-chapter","u":3.5,"v":4,"capacity":3},
+        {"id":"arcade-side","u":4,"v":-2,"capacity":3}
+      ],
+      "steps":[
+        {"do":"meet","at":"margin","seconds":6},
+        {"do":"greet","when":"partner","otherwise":"wave","seconds":3},
+        {"do":"walk","at":"bookmark","seconds":5},
+        {"do":"watch","at":"court-view","seconds":6,"line":"A long look east in the quiet after the last word."},
+        {"do":"wave","who":"last-page-pearl","when":"visitor","otherwise":"wait","seconds":2,"line":"Room for one more."},
+        {"do":"walk","at":"arcade-side","when":"rain","otherwise":"rest","seconds":6,"line":"Rain sends the club back toward the arcade."},
+        {"do":"walk","at":"next-chapter","when":"clear","otherwise":"leave","seconds":8,"line":"The next chapter starts on foot."},
+        {"do":"greet","seconds":2},
+        {"do":"leave","at":"arcade-side","seconds":10}
+      ]
+    },
+    {
+      "id":"tideglass-fold", "name":"Fold and Unfold",
+      "description":"Finch and Moss stretch first. Then Rue and Orris join them to walk the pages of an imaginary book spread open on the lawn.",
+      "x":-931, "z":-3928, "angle":-0.1,
+      "cast":["last-page-rue","fold-finch","fold-moss","last-page-orris"],
+      "days":[2,4,6,0], "hours":[10,13],
+      "spots":[
+        {"id":"spine","u":0,"v":-2.5,"capacity":4},
+        {"id":"verso","u":-3.5,"v":0.5,"capacity":4},
+        {"id":"recto","u":3.5,"v":0.5,"capacity":4},
+        {"id":"flap","u":0,"v":2.5,"capacity":4},
+        {"id":"binding","u":0,"v":-5.5,"capacity":4}
+      ],
+      "steps":[
+        {"do":"meet","at":"spine","seconds":6,"line":"The book’s spine runs through the middle of the group."},
+        {"do":"stretch","who":"fold-finch","seconds":2},
+        {"do":"stretch","who":"fold-moss","seconds":2},
+        {"do":"walk","at":"verso","seconds":7,"line":"Out across the left page."},
+        {"do":"watch","at":"recto","seconds":2},
+        {"do":"walk","at":"spine","seconds":7},
+        {"do":"walk","at":"recto","seconds":7,"line":"From the fold to the right page."},
+        {"do":"watch","at":"verso","seconds":2},
+        {"do":"walk","at":"spine","seconds":7},
+        {"do":"walk","at":"flap","when":"visitor","otherwise":"rest","seconds":7},
+        {"do":"stretch","when":"visitor","otherwise":"wave","seconds":3},
+        {"do":"leave","at":"binding","seconds":11}
+      ]
+    },
+    {
+      "id":"tideglass-question", "name":"A Question in Footsteps",
+      "description":"Pearl writes a question mark with an evening walk. The space before the dot lasts two seconds.",
+      "x":-955, "z":-3925, "angle":0,
+      "cast":["last-page-pearl"],
+      "days":[2,4,6], "hours":[18,21],
+      "spots":[
+        {"id":"hook","u":-2.5,"v":-2,"capacity":1},
+        {"id":"crown","u":-1.25,"v":-3.75,"capacity":1},
+        {"id":"top","u":1.25,"v":-3.75,"capacity":1},
+        {"id":"turn","u":2.5,"v":-2,"capacity":1},
+        {"id":"curl","u":2.25,"v":-0.5,"capacity":1},
+        {"id":"neck","u":0,"v":0.75,"capacity":1},
+        {"id":"stem","u":0,"v":2,"capacity":1},
+        {"id":"dot","u":0,"v":4.25,"capacity":1},
+        {"id":"next-line","u":4.5,"v":4.25,"capacity":1}
+      ],
+      "steps":[
+        {"do":"meet","at":"hook","seconds":6},
+        {"do":"walk","at":"crown","seconds":2.5},
+        {"do":"walk","at":"top","seconds":2.5},
+        {"do":"walk","at":"turn","seconds":2.5},
+        {"do":"walk","at":"curl","seconds":2},
+        {"do":"walk","at":"neck","seconds":3,"line":"The hook curls back toward the middle."},
+        {"do":"walk","at":"stem","seconds":2},
+        {"do":"wait","seconds":2,"line":"A little blank space."},
+        {"do":"walk","at":"dot","seconds":2.5},
+        {"do":"watch","at":"crown","seconds":3,"line":"From the dot, Pearl looks back at the curve."},
+        {"do":"wave","when":"visitor","otherwise":"rest","seconds":2},
+        {"do":"leave","at":"next-line","seconds":6}
+      ]
+    }
+  ]
+}

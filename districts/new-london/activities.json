@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "frame": "new-london-streets-v1",
+  "walk": "new-london/walk-v1",
+  "nets": [{
+    "id": "west-end-soundside",
+    "name": "West End · Soundside Doubles",
+    "x": -43, "z": 4749, "angle": -1.02,
+    "height": 2.38, "span": 9.8,
+    "program": {
+      "kind": "doubles",
+      "seed": 413077,
+      "players": [
+        {"id":"soundside-elena","name":"Elena","look":3,"skill":0.91,"stamina":0.66,"partner":"soundside-jo"},
+        {"id":"soundside-quinn","name":"Quinn","look":0,"skill":0.78,"stamina":0.88,"partner":"soundside-tomas"},
+        {"id":"soundside-jo","name":"Jo","look":5,"skill":0.72,"stamina":0.97,"partner":"soundside-elena"},
+        {"id":"soundside-tomas","name":"Tomás","look":2,"skill":0.86,"stamina":0.73,"partner":"soundside-quinn"},
+        {"id":"soundside-tess","name":"Tess","look":4,"skill":0.65,"stamina":0.91,"partner":"soundside-jo"},
+        {"id":"soundside-wes","name":"Wes","look":1,"skill":0.83,"stamina":0.62,"partner":"soundside-quinn"}
+      ]
+    }
+  }],
+  "people": [
+    {"id":"sound-noor","name":"Noor","look":1,"pace":1.3},
+    {"id":"sound-iris","name":"Iris","look":3,"pace":1.06,"partner":"sound-cal"},
+    {"id":"sound-cal","name":"Cal","look":0,"pace":1.12,"partner":"sound-iris"},
+    {"id":"sound-mel","name":"Mel","look":4,"pace":1.24,"partner":"sound-finn"},
+    {"id":"sound-finn","name":"Finn","look":0,"pace":1.32,"partner":"sound-mel"},
+    {"id":"sound-bea","name":"Bea","look":2,"pace":1.16},
+    {"id":"sound-sam","name":"Sam","look":5,"pace":1.2},
+    {"id":"sound-joss","name":"Joss","look":2,"pace":1.22,"partner":"sound-kit"},
+    {"id":"sound-kit","name":"Kit","look":4,"pace":1.04,"partner":"sound-joss"},
+    {"id":"sound-nell","name":"Nell","look":1,"pace":1.18},
+    {"id":"sound-anton","name":"Anton","look":3,"pace":1.4}
+  ],
+  "routines": [
+    {
+      "id":"west-end-third-set", "name":"The Third Set",
+      "description":"Iris, Cal and Noor would rather watch shoulder to shoulder from the back row than split up for a better view.",
+      "x":-29, "z":4721, "angle":0.464,
+      "cast":["sound-iris","sound-cal","sound-noor"],
+      "days":[0,1,2,3,4,5,6], "hours":[14,19],
+      "spots":[
+        {"id":"rail-end","u":-1,"v":-3,"capacity":3},
+        {"id":"front-row","u":0,"v":3,"capacity":2},
+        {"id":"back-row","u":0,"v":0.5,"capacity":3},
+        {"id":"tape","u":0,"v":6.5,"capacity":1},
+        {"id":"up-beach","u":4.4,"v":3,"capacity":3}
+      ],
+      "steps":[
+        {"do":"meet","at":"rail-end","seconds":6},
+        {"do":"greet","when":"partner","otherwise":"wave","seconds":2},
+        {"do":"walk","at":"front-row","alternate":"back-row","seconds":7,"line":"Room for two up front, three a little farther back."},
+        {"do":"watch","at":"tape","seconds":6,"line":"All eyes on the pale strip along the top of the net."},
+        {"do":"clap","who":"sound-noor","seconds":1.5,"line":"For both sides!"},
+        {"do":"clap","when":"together","otherwise":"wait","seconds":2.5},
+        {"do":"watch","at":"tape","seconds":4,"line":"Hands still again. Eyes back on the tape."},
+        {"do":"leave","at":"up-beach","seconds":9}
+      ]
+    },
+    {
+      "id":"turn-of-the-tide", "name":"Turn of the Tide",
+      "description":"Noor leads a morning stretch on the high sand. Five people make a little tide of their own.",
+      "x":3, "z":4701, "angle":-0.84,
+      "cast":["sound-mel","sound-finn","sound-noor","sound-bea","sound-sam"],
+      "days":[0,1,2,3,4,5,6], "hours":[7,11],
+      "spots":[
+        {"id":"high-sand","u":0,"v":-3,"capacity":5},
+        {"id":"ebb","u":-2,"v":-0.5,"capacity":5},
+        {"id":"flood","u":2,"v":1,"capacity":5},
+        {"id":"cool-down","u":0,"v":2.5,"capacity":5},
+        {"id":"return","u":2,"v":-5,"capacity":5}
+      ],
+      "steps":[
+        {"do":"meet","at":"high-sand","seconds":7},
+        {"do":"wave","who":"sound-noor","seconds":1.5},
+        {"do":"stretch","who":"sound-noor","seconds":3,"line":"Reach up. Take your time."},
+        {"do":"stretch","seconds":3,"repeat":2},
+        {"do":"walk","at":"ebb","seconds":5},
+        {"do":"stretch","seconds":2.5},
+        {"do":"walk","at":"flood","seconds":6,"line":"The line sweeps sideways across the sand."},
+        {"do":"stretch","seconds":2.5},
+        {"do":"walk","at":"ebb","seconds":6},
+        {"do":"walk","at":"cool-down","when":"clear","otherwise":"leave","seconds":5},
+        {"do":"rest","seconds":4,"line":"Arms down. A moment to breathe."},
+        {"do":"clap","seconds":2},
+        {"do":"leave","at":"return","seconds":10}
+      ]
+    },
+    {
+      "id":"sound-signals", "name":"One Wave, Two Replies",
+      "description":"Joss and Kit have a beach code. One wave asks a question and two claps answer it.",
+      "x":111, "z":4632, "angle":-0.57,
+      "cast":["sound-joss","sound-kit"],
+      "days":[5,6,0], "hours":[13,18],
+      "spots":[
+        {"id":"first-mark","u":-1.5,"v":-1.5,"capacity":2},
+        {"id":"second-mark","u":1.5,"v":0,"capacity":2},
+        {"id":"east","u":4.5,"v":-4,"capacity":2}
+      ],
+      "steps":[
+        {"do":"meet","at":"first-mark","seconds":6},
+        {"do":"greet","when":"partner","otherwise":"leave","seconds":2},
+        {"do":"wave","who":"sound-joss","seconds":2,"line":"Ready, Kit?"},
+        {"do":"clap","who":"sound-kit","seconds":1,"repeat":2},
+        {"do":"wait","seconds":1},
+        {"do":"walk","at":"second-mark","seconds":5},
+        {"do":"wave","who":"sound-kit","seconds":2,"line":"My turn to ask."},
+        {"do":"clap","who":"sound-joss","seconds":1,"repeat":2},
+        {"do":"wave","when":"visitor","otherwise":"rest","seconds":3,"line":"This wave is for you."},
+        {"do":"clap","when":"visitor","otherwise":"wait","seconds":1.5,"repeat":2},
+        {"do":"leave","at":"east","seconds":8}
+      ]
+    },
+    {
+      "id":"tern-count", "name":"The Tern Count",
+      "description":"On spring and autumn mornings, Kit searches the Sound for terns, then reads the same stretch of water in reverse.",
+      "x":171, "z":4601, "angle":-0.4,
+      "cast":["sound-kit"],
+      "days":[0,1,2,3,4,5,6], "hours":[6,9], "months":[3,4,5,9,10,11],
+      "spots":[
+        {"id":"rise","u":-2.5,"v":-2,"capacity":1},
+        {"id":"left","u":-4.8,"v":5.5,"capacity":1},
+        {"id":"right","u":4.8,"v":5.5,"capacity":1},
+        {"id":"ridge","u":2.5,"v":1,"capacity":1},
+        {"id":"back","u":3,"v":-5.5,"capacity":1}
+      ],
+      "steps":[
+        {"do":"meet","at":"rise","seconds":6},
+        {"do":"watch","at":"left","seconds":4,"line":"Kit shades their eyes with one hand."},
+        {"do":"watch","at":"right","seconds":5,"line":"Kit looks for the flick of a forked tail."},
+        {"do":"walk","at":"ridge","seconds":8,"line":"A few paces along the sand change the angle."},
+        {"do":"rest","when":"rain","otherwise":"wait","seconds":2},
+        {"do":"watch","at":"right","seconds":4},
+        {"do":"watch","at":"left","seconds":6,"line":"Back to the patch of water where Kit began."},
+        {"do":"leave","at":"back","seconds":9}
+      ]
+    },
+    {
+      "id":"east-end-ripple", "name":"The East End Ripple",
+      "description":"A wave travels from Nell to Anton, one hand at a time. Then all six catch it together.",
+      "x":233, "z":4565, "angle":-0.16,
+      "cast":["sound-nell","sound-mel","sound-bea","sound-sam","sound-finn","sound-anton"],
+      "days":[6,0], "hours":[15,19], "months":[6,7,8],
+      "spots":[
+        {"id":"line","u":0,"v":-2,"capacity":6},
+        {"id":"crest","u":0,"v":1,"capacity":6},
+        {"id":"break","u":-2,"v":-5,"capacity":6}
+      ],
+      "steps":[
+        {"do":"meet","at":"line","seconds":7},
+        {"do":"clap","when":"together","otherwise":"leave","seconds":2},
+        {"do":"wave","who":"sound-nell","seconds":1.25,"line":"Pass it on!"},
+        {"do":"wave","who":"sound-mel","seconds":1.25},
+        {"do":"wave","who":"sound-bea","seconds":1.25},
+        {"do":"wave","who":"sound-sam","seconds":1.25},
+        {"do":"wave","who":"sound-finn","seconds":1.25},
+        {"do":"wave","who":"sound-anton","seconds":1.25,"line":"Got it!"},
+        {"do":"walk","at":"crest","seconds":5},
+        {"do":"wave","seconds":2.5,"line":"One wide wave along the whole line."},
+        {"do":"rest","seconds":2},
+        {"do":"leave","at":"break","seconds":9}
+      ]
+    }
+  ]
+}
